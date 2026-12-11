@@ -10,7 +10,7 @@ X2D · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](x2d-04-petg-matte.3mf)
 
-Matte · 1 盘 / plates · 2.19 h · 54.54 g · 支撑 / support 5.31 g
+Matte · 1 盘 / plates · 1.94 h · 51.95 g · 支撑 / support 3.63 g
 
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
 
@@ -19,15 +19,15 @@ Matte · 1 盘 / plates · 2.19 h · 54.54 g · 支撑 / support 5.31 g
 | Metric | Before | After |
 | --- | ---: | ---: |
 | Plates | 1 | 1 |
-| Estimated hours | 2.121 | 2.095 |
-| PETG g | 50.05 | 49.76 |
-| Support extrusion g | 4.954 | 4.842 |
+| Estimated hours | 2.095 | 1.879 |
+| PETG g | 49.76 | 47.4 |
+| Support extrusion g | 4.842 | 3.309 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](x2d-04-petg.3mf)
 
-预计 / Estimate: 2.1 h · 49.8 g PETG
+预计 / Estimate: 1.9 h · 47.4 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |

@@ -95,6 +95,6 @@ for loop in coupon.section(plane_origin=[0,0,2.5],plane_normal=[0,0,1]).discrete
     if np.allclose(np.ptp(xy,axis=0),[5,15],atol=.001):
         c=Polygon(xy).centroid;centers.append((round(c.x,4),round(c.y,4)))
 assert sorted(centers)==[(x,y) for x in [20,60] for y in [20,40,60]],('coupon grid',centers)
-print('PASS:',pairs,'exported stack pairs; 8 aligned seam pairs; 12/18 holes; straight-grid coupon; unchanged interfaces')
+print('PASS:',pairs,'exported stack pairs; 8 aligned seam pairs; 12/18 holes; straight-grid coupon; common sloped seats')
 (ROOT/'models/ams2pro/assembly-checks.json').write_text(json.dumps({'stack_pair_checks':pairs,'layer_pairings':20,
-    'common_interfaces':'unchanged','slot_dimensions_mm':[5,15],'panel_thickness_mm':5,'horizontal_pitch_mm':40,'vertical_pitch_mm':20,'aligned_seam_pairs':alignment_pairs,'physical_fit':'not_verified'},indent=2)+'\n')
+    'common_interfaces':'recessed_45_degree_seats','slot_dimensions_mm':[5,15],'panel_thickness_mm':5,'horizontal_pitch_mm':40,'vertical_pitch_mm':20,'aligned_seam_pairs':alignment_pairs,'physical_fit':'not_verified'},indent=2)+'\n')

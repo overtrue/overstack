@@ -1,16 +1,16 @@
 {
   "printer": "Bambu Lab X2D",
-  "project_sha256": "fd23dd5aae21c3cf4e3d5e92fd492c7df87a19ae8fc558d2074142bb07f2efd1",
-  "sliced_archive_sha256": "123d3c098cf988807bd3db1b91a333a5b949ffb9460e9601df64eda111ec4f00",
+  "project_sha256": "239cbac9ce29488fe3855e62d4569bcd73f10376cad8beecdd20dbf6dfdecdac",
+  "sliced_archive_sha256": "cad5dd30ad328dd19f2aaf299f3aba0b976fd896d30d2738e703f0d57a849035",
   "plates": [
     {
-      "file": "Metadata/plate_2.gcode",
-      "sha256": "ebb5b68fd5d594360baa4de08a6c0813771fbba993c2bd13df03a401c46cafbe",
+      "file": "Metadata/plate_3.gcode",
+      "sha256": "ffa45ac27e6dc429907cb1aff09c4fc633249ee165230c4236e3ee38d9d45e9d",
       "bbox_xy_mm": [
-        0.70759,
+        0.70757,
         0.7075800000000001,
-        253.39243000000002,
-        232.39242000000002
+        253.39242000000002,
+        226.39242000000002
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab X2D",
@@ -21,13 +21,13 @@
       "filament_map": "1"
     },
     {
-      "file": "Metadata/plate_3.gcode",
-      "sha256": "d97f81ad71b99234084c707bdd9a0f31698e770dfa4de7e3983bbb6c0ddefc1f",
+      "file": "Metadata/plate_2.gcode",
+      "sha256": "a237d47d16b0449644315459d202fa9b78571bd3fd60e814049dd7264335d7c2",
       "bbox_xy_mm": [
-        0.70757,
-        0.7075800000000001,
-        255.97853000000003,
-        241.47998
+        0.70759,
+        0.59824,
+        253.39243000000002,
+        246.39242000000002
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab X2D",
@@ -39,12 +39,12 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "a81035d91ee7ad117bfc3cf9950c78459c3797f27692cb88683caee775c7cdc7",
+      "sha256": "0cbd795af71fe745c80ead3d86648e720de7f6ddea3d105f92d3b44143f2f2c3",
       "bbox_xy_mm": [
-        0.7075800000000001,
-        0.7075800000000001,
+        0.7207,
+        0.70757,
         254.97528000000003,
-        246.39242000000002
+        241.89241
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab X2D",

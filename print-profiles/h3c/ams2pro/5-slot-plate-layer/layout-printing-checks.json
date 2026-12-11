@@ -1,7 +1,7 @@
 [
   {
     "id": "NA01",
-    "source_sha256": "43dba602caaf0be3ea9d66e9a6462360c6ecfc9bf2f0f9836e816d469e9361d4",
+    "source_sha256": "9fe0a67181b3a6ff5dc0523425760ecb63f1500ec556c7d9da96b119da4648ee",
     "assembly_to_print": [
       [
         1.0,
@@ -19,7 +19,7 @@
         0.0,
         0.0,
         1.0,
-        3.0
+        0.0
       ],
       [
         0.0,
@@ -37,7 +37,7 @@
   },
   {
     "id": "NA02",
-    "source_sha256": "b2c6ad40fc2bb2e57df84331c296cd1f169ac0ca8ffdbcdc79dc6a1484577085",
+    "source_sha256": "21afb964acffd1450c98171f2da7e9ec9bfbf7fe4e4e975f91373c6458f0d4eb",
     "assembly_to_print": [
       [
         1.0,
@@ -55,7 +55,7 @@
         0.0,
         0.0,
         1.0,
-        3.0
+        0.0
       ],
       [
         0.0,

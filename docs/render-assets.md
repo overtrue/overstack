@@ -29,9 +29,9 @@ uv run python tools/showcase_scene.py --no-ht
 cad run --no-project tools/render_showcase.py --no-ht --final
 ```
 
-The compact base uses the 40 mm five-slot layer, 60 mm double-drawer layer and device top (129 mm overall). The full base uses all four storage layers and the top (249 mm overall). Device STEP envelopes are 371 × 281 × 226.5 mm and 114.1 × 282.5 × 245.8 mm; they are not rescaled to the nominal product specifications.
+The compact base uses the 40 mm five-slot layer, 60 mm double-drawer layer and device top (126 mm overall). The full base uses all four storage layers and the top (246 mm overall). Device STEP envelopes are 371 × 281 × 226.5 mm and 114.1 × 282.5 × 245.8 mm; they are not rescaled to the nominal product specifications.
 
-紧凑组合为五槽板层、双抽屉层和顶件，总高 129 mm；完整组合包含四个收纳层和顶件，总高 249 mm。设备 STEP 外廓分别为 371 × 281 × 226.5 mm、114.1 × 282.5 × 245.8 mm，保留原模型尺寸，不强行缩放到产品标称值。
+紧凑组合为五槽板层、双抽屉层和顶件，总高 126 mm；完整组合包含四个收纳层和顶件，总高 246 mm。设备 STEP 外廓分别为 371 × 281 × 226.5 mm、114.1 × 282.5 × 245.8 mm，保留原模型尺寸，不强行缩放到产品标称值。
 
 ## Source checksums / 源文件校验
 
@@ -40,4 +40,4 @@ fbdf013fca02b9bcbe12bc3d0b5e8defd0f9c902144ceae2208dcd14f6288c9d  ams-2-pro.stp
 372a369c8f6470effdb5d8d14a66df865b62fa35e0c01ee4feed94fde89700f1  ams-ht.stp
 ```
 
-The AMS-only scene uses its own 399 mm-wide five-slot layer, double-drawer layer and top (129 mm overall); the AMS 2 Pro is centred on the single opening. / 无 HT 场景使用独立的 399 mm 宽五槽板层、双抽屉层和顶件，总高 129 mm，AMS 2 Pro 居中摆放于单设备开口上。
+The AMS-only scene uses its own 399 mm-wide five-slot layer, double-drawer layer and top (126 mm overall); the AMS 2 Pro is centred on the single opening. / 无 HT 场景使用独立的 399 mm 宽五槽板层、双抽屉层和顶件，总高 126 mm，AMS 2 Pro 居中摆放于单设备开口上。

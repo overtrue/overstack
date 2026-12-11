@@ -1,10 +1,12 @@
-"""Test the shipped 256 mm parts in assembly coordinates, including the old right top."""
+"""Test the shipped 256 mm parts in assembly coordinates, including the seating surfaces."""
 import json,sys
+from itertools import product
 from pathlib import Path
 from shapely import polygons,union_all,box as window
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src/overstack'))
 from geometry import box,cut,extrude,intersection,mirror_x,move,np,overlap,trimesh,union
-from corner_pins import circle,centre,fixed_pin,legacy_socket,loose_pin,receiver
+from stack_seat import DEPTH, RIM, PLAY
+from shapely.geometry import LineString, MultiLineString
 from build_print_profiles import canonical_recipes
 
 
@@ -31,6 +33,9 @@ def check_layers():
             p=mesh(row);geometry(p);ident=row['id'];ids=row.get('parent_ids',[ident])
             if len(ids)==1 and ident!=ids[0]:
                 parent=mesh(original[ids[0]])
+                if 'end_left' in original[ids[0]]['file'] or 'end_right' in original[ids[0]]['file']:
+                    assert np.allclose(row['print_rotation'][2],[0,0,1]),(key,ident,'seat must face up')
+                    assert bearing_area(p,0,-1).area>4000,(key,ident,'flat base area')
                 assert cut(p,parent).volume<.035,(key,ident,'outside functional geometry')
                 if ident.endswith('a') and '_drawer_' in ('_'+Path(original[ids[0]]['file']).stem):
                     back=next(r for r in rows if r['id']==ids[0]+'b')
@@ -52,55 +57,87 @@ def check_layers():
     return total
 
 
-def check_pins():
-    for height in (40,60):
+def section_edges(mesh,z):
+    section=mesh.section(plane_normal=[0,0,1],plane_origin=[0,0,z])
+    assert section is not None,z
+    return MultiLineString([loop[:,:2] for loop in section.discrete])
+
+
+def read_edge(edges,start,direction):
+    start=np.array(start);direction=np.array(direction)
+    line=LineString([start-.25*direction,start+4*direction])
+    crossings=edges.intersection(line)
+    pts=list(crossings.geoms) if crossings.geom_type=='MultiPoint' else [crossings]
+    return sorted(round(float((np.array(p.coords[0])-start)@direction),4) for p in pts)
+
+
+def check_section(mesh,height):
+    # Intersect actual STL cross-sections on a side, both returns and the curved corner.
+    unit=1/np.sqrt(2);corner=15-15*unit
+    probes=[((0,82),(1,0)),((20,0),(0,1)),((20,287),(0,-1)),((corner,corner),(unit,unit))]
+    for z in (.25,.75,1.25):
+        bottom,top=section_edges(mesh,z),section_edges(mesh,height+z)
+        for start,direction in probes:
+            assert np.isclose(read_edge(top,start,direction)[-1],RIM+DEPTH-z,atol=.016),(height,z,start,'upper recess')
+            assert np.isclose(read_edge(bottom,start,direction)[0],RIM+DEPTH+PLAY-z,atol=.016),(height,z,start,'bottom bevel')
+    # The toolhead can lay the first layer on a single level across the flat base.
+    assert np.allclose(mesh.bounds[:,2],[0,height+DEPTH],atol=.001)
+    former=box(9,9,height-3,1,1,2.99)
+    assert cut(former,mesh).volume<.001,'an obsolete locating hole remains'
+
+
+def bearing_area(mesh,z,normal):
+    flat=(mesh.face_normals[:,2]*normal>.9999)&(abs(mesh.triangles_center[:,2]-z)<.001)
+    return union_all(polygons(mesh.triangles[flat,:,:2]),grid_size=.00001)
+
+
+def check_seats():
+    root=ROOT/'models/common'
+    ends={}
+    for h in (40,60):
         for hand in ('left','right'):
-            right=hand=='right'
             for style in ('plain','pegboard'):
-                name=f'end_{hand}_{height}_{style}'
-                end=trimesh.load_mesh(ROOT/'models/common'/(name+'.stl'))
-                for back in (False,True):
-                    fixed=fixed_pin(right,back);c=centre(right,back)
-                    crop=box(c[0]-6,c[1]-6,-3.1,12,12,3.1)
-                    foot=intersection(end,crop);assert cut(foot,fixed).volume+cut(intersection(fixed,crop),foot).volume<.001
-                    hole=receiver(right,back,height)
-                    assert overlap(hole,end)<.01
-                    for part in (fixed,loose_pin(right,back)):
-                        for dz in (0,.3,1,3,5):
-                            assert overlap(move(part,[0,0,height+dz]),end)<.01
-                    # New pins still fit inside an earlier nominal corner socket.
-                    assert legacy_socket(right,back).covers(circle(right,back,3))
-                if style=='plain' and right:
-                    folder=ROOT/'models/256/compatibility'/f'ht-right-{height}'
-                    assembled=union([mesh(r) for r in json.loads((folder/'parts.json').read_text())])
-                    for back in (False,True):
-                        hole=legacy_socket(True,back)
-                        assert overlap(extrude(hole,height-3.499,3.499),assembled)<.02
-                        wall=hole.buffer(1.2).difference(hole.buffer(.005))
-                        # The round production entry has a 0.4 mm mouth chamfer.
-                        ring=extrude(wall,height-3,2)
-                        assert cut(ring,assembled).volume<.03,'transition socket wall'
+                end=trimesh.load_mesh(root/f'end_{hand}_{h}_{style}.stl')
+                ends[h,hand,style]=end
+                local=mirror_x(end) if hand=='right' else end
+                check_section(local,h)
                 if style=='pegboard':
-                    folder=ROOT/'models/256/common'/f'pegboard-{height}'
-                    joined=union([mesh(r) for r in json.loads((folder/'parts.json').read_text()) if name in r['parent_ids']])
                     for y in np.arange(43.5,244,40):
-                        for z in range(10,height,20):
-                            access=box(5.1,y-3,z-8,20,6,16)
-                            assert overlap(mirror_x(access) if right else access,joined)<.02
-                    original=trimesh.load_mesh(ROOT/'models/common'/f'end_{hand}_{height}_plain.stl')
-                    assert cut(joined,original).volume<.03
-    top=ROOT/'models/ams2pro+ht/06-device-top/parts'
-    front,rear=[trimesh.load_mesh(next(top.glob(i+'-*.stl'))) for i in ('F06','F07')]
-    expected=move(front,[0,centre(True,True)[1]-centre(True,False)[1],0])
-    assert cut(expected,rear).volume+cut(rear,expected).volume<.001,'pins differ'
-    for back,part,ident in [(False,front,'F02'),(True,rear,'F05')]:
-        section=trimesh.load_mesh(next(top.glob(ident+'-*.stl')))
-        for yaw in range(0,360,5):
-            m=part.copy()
-            m.apply_transform(trimesh.transformations.rotation_matrix(np.radians(yaw),[0,0,1],point=[*centre(True,back),0]))
-            assert overlap(m,section)<.01
-        for dz in [0,.5,1,3,6,12,30]:assert overlap(move(section,[0,0,dz]),part)<.01
-    print('PASS: 40/60 mm plain and pegboard corners, both widths, old top receivers, dismounting and circular pins')
+                        # 0.8 mm of actual skin between the closed underside shoulder and the first slot.
+                        skin=box(.04,y-.09,1.70,.86,.18,.80)
+                        assert cut(skin,local).volume<.00005,('pegboard skin',h,hand,y)
+                        for z in range(10,h,20):
+                            assert overlap(box(5.1,y-3,z-8,20,6,16),local)<.02
+    for width in (399,495):
+        for h in (40,60):
+            for H in (40,60):
+                for lower_style,upper_style in product(('plain','pegboard'),repeat=2):
+                    lower=[];upper=[]
+                    for hand in ('left','right'):
+                        dx=width-495 if hand=='right' else 0
+                        a=move(ends[h,hand,lower_style],[dx,0,-h])
+                        b=move(ends[H,hand,upper_style],[dx,0,0])
+                        assert bearing_area(a,0,1).intersection(bearing_area(b,0,-1)).area>3000
+                        lower.append(a);upper.append(b)
+                    for gap in (0,.2,.8,DEPTH,3):
+                        assert sum(overlap(a,move(b,[0,0,gap])) for a,b in zip(lower,upper))<.025
+                    for direction in ([1,0],[-1,0],[0,1],[0,-1]):
+                        for d in (.27,.65):
+                            offset=[d*direction[0],d*direction[1],0]
+                            v=sum(overlap(a,move(b,offset)) for a,b in zip(lower,upper))
+                            passes=v<.025 if d<PLAY else v>1
+                            assert passes,(width,h,H,lower_style,upper_style,direction,d,v)
+    for width,paths in [(399,(ROOT/'models/ams2pro/device-top').glob('top_*.stl')),
+                        (495,(ROOT/'models/ams2pro+ht/06-device-top/parts').glob('F0[125]-*.stl'))]:
+        top=union([trimesh.load_mesh(p) for p in paths])
+        for h in (40,60):
+            for hand in ('left','right'):
+                dx=width-495 if hand=='right' else 0
+                end=move(ends[h,hand,'plain'],[dx,0,-h])
+                assert bearing_area(end,0,1).intersection(bearing_area(top,0,-1)).area>1500
+                assert overlap(end,top)<.015
+    print('PASS: 45-degree recesses and bevels, clearance, lateral capture, flat bearing, pegboard skin, both heights and widths')
+
 
 if __name__=='__main__':
-    pairs=check_layers();check_pins();print('PASS:',pairs,'assembled part pairs')
+    pairs=check_layers();check_seats();print('PASS:',pairs,'assembled part pairs')

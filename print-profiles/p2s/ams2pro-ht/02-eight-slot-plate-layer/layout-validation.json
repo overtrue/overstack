@@ -5,68 +5,50 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 48.28,
-        "seconds": 5302.0,
-        "support_g": 0.625
-      },
-      {
-        "plate": 2,
-        "total_g": 322.7,
-        "seconds": 52775.0,
-        "support_g": 74.042
-      },
-      {
-        "plate": 3,
-        "total_g": 323.18,
-        "seconds": 52738.0,
-        "support_g": 73.963
-      },
-      {
-        "plate": 4,
-        "total_g": 211.28,
-        "seconds": 26110.0,
-        "support_g": 11.727
-      },
-      {
-        "plate": 5,
-        "total_g": 210.81,
-        "seconds": 25955.0,
-        "support_g": 11.311
-      },
-      {
-        "plate": 6,
-        "total_g": 139.6,
-        "seconds": 10405.0,
-        "support_g": 1.098
-      }
-    ],
-    "plate_count": 6,
-    "total_g": 1255.85,
-    "hours": 48.135,
-    "support_g": 172.766
-  },
-  "after": {
-    "plates": [
-      {
-        "plate": 1,
         "total_g": 420.36,
         "seconds": 42728.0,
         "support_g": 7.484
       },
       {
         "plate": 2,
-        "total_g": 788.13,
-        "seconds": 82761.0,
+        "total_g": 788.12,
+        "seconds": 82760.0,
         "support_g": 13.793
       }
     ],
     "plate_count": 2,
-    "total_g": 1208.49,
+    "total_g": 1208.48,
     "hours": 34.858,
     "support_g": 21.277
   },
-  "before_project_sha256": "f4fe121c55ab518a9cfd02808eb872a01b4b560620bc526149320cd600fe1bd0",
-  "after_project_sha256": "2ef7d5ea3bf95cbf8c5890c85b8bfcb1c577ce1f70748415e466bf7d21bbd854",
+  "after": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 404.73,
+        "seconds": 43381.0,
+        "support_g": 3.696
+      },
+      {
+        "plate": 2,
+        "total_g": 641.48,
+        "seconds": 63957.0,
+        "support_g": 6.438
+      },
+      {
+        "plate": 3,
+        "total_g": 149.81,
+        "seconds": 15830.0,
+        "support_g": 2.212
+      }
+    ],
+    "plate_count": 3,
+    "total_g": 1196.02,
+    "hours": 34.213,
+    "support_g": 12.346
+  },
+  "before_project_sha256": "5ef5379c1b5ea5eaddc2970f8b8c64110fe9b891bd5d7a0084687a54e02b66d3",
+  "after_project_sha256": "56d9f89c57c34635f2decf96cb59fb12c932daa379e7409ba8b2331a542def1e",
   "method": "Support and support-interface positive XY extrusion; 1.75 mm PETG at 1.25 g/cm3, excluding retraction and purge.",
-  "baseline": "Immediately preceding 256 mm layout, PETG Basic"
+  "baseline": "Previous round-pin project, same printer and PETG Basic settings"
 }

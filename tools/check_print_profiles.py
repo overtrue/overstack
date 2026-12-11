@@ -83,7 +83,15 @@ for path in sorted((ROOT/'print-profiles').rglob('manifest.json')):
             mesh=model.find('.//m:mesh',core)
             vertices=[[float(v.get(a)) for a in 'xyz'] for v in mesh.findall('./m:vertices/m:vertex',core)]
             faces=[[int(t.get(a)) for a in ['v1','v2','v3']] for t in mesh.findall('./m:triangles/m:triangle',core)]
-            embedded=trimesh.Trimesh(vertices=vertices,faces=faces)
+            embedded=trimesh.Trimesh(vertices=vertices,faces=faces,process=False)
+            assert embedded.is_volume,(path,name,'open indexed 3MF mesh')
+            # Studio's decimal coordinates can coincide at a bevel intersection.
+            # Welding those vertices collapses some triangles to a line.
+            embedded.merge_vertices()
+            distinct=np.all(np.diff(np.sort(embedded.faces,axis=1),axis=1)!=0,axis=1)
+            if not distinct.all():
+                embedded.update_faces(distinct)
+                embedded.remove_unreferenced_vertices()
             if matches[0]['id'] in keys:
                 centered=move(embedded,-embedded.bounds.mean(axis=0))
                 assert cut(spare,centered).volume+cut(centered,spare).volume<.005,(path,name,'different rear key')

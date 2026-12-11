@@ -2,7 +2,7 @@
 
 所有机型的板架、抽屉和顶件共用同一款尾锁，一道接缝打印两片。 / Every printer uses the same rear bowtie for racks, drawers and tops. Print two per seam. [平放 STL / Rear key STL](../models/common/rear-lock.stl)
 
-256 mm 的 X2D 与 P2S 每层提供两份工程。使用 Bambu PETG Matte 时选择文件名含 `petg-matte` 的一份。先试 F06 圆销可用 `fit-check/front-pin`。a/b 是前后段，J 是一体横梁。 / Each 256 mm layer includes separate Basic and Matte projects. Use the file ending in `petg-matte.3mf` for Bambu PETG Matte. The three-part front-pin project tests the marked F06 corner.
+X2D 和 P2S 每层提供 Basic 和 Matte 两份工程。试 45° 凹座可用 `fit-check/stack-seat`，P1 和 P2 共一盘。 / Each 256 mm printer has Basic and Matte projects. The two-piece `fit-check/stack-seat` project tests the recessed seat.
 
 按打印板尺寸区分：小于 256 × 256 mm 不支持；提供 256 mm 与 H 系列大板方案。各机型分别使用 Bambu Studio 02.09.01.70 的官方配置，统一 0.4 mm 喷嘴、Bambu PETG Basic、纹理 PEI、0.20 mm 层高。4 道墙、20% gyroid；有悬垂的零件启用自动树状支撑，外裙边 3 mm。这些是待实测的起始工艺，不代表承重已经验证。
 
@@ -16,9 +16,9 @@ All printers use the same layout priorities: stable bed contact, strength and pr
 
 Side panels with rails and protrusions are compared separately. An H2S single-panel comparison estimated 3.0 h and 3.3 g of support in the low side pose, versus 5.7 h and 28.2 g when laid flat, so the low side pose is retained. Both use the same process settings; neither is physically validated.
 
-X2D、P2S 用 `fit-check/front-pin` 试 HT 顶件的 F06 前定位销和圆角。五种机型的 `fit-check/ht-top` 可以试后锁槽与接缝。只换右侧选 `replacement/ht-top-right`，整层用 `ams2pro-ht/06-device-top`。
+X2D、P2S 用 `fit-check/stack-seat` 试前角凹座。五种机型可用 `fit-check/ht-top` 试后锁槽和外轨，用 `fit-check/ht-rails` 试两根轨的拼缝。只换右侧顶件选 `replacement/ht-top-right`。
 
-The X2D and P2S front-pin projects reproduce the F06 front corner. Each printer also has a rear joint sample, a right-side replacement and the complete top. [HT 侧切片对照 / HT-side slice comparison](../docs/ht-top-printing.md)
+The X2D and P2S seat projects reproduce the HT front corner. All five printers have a rail seam test, a rear corner sample and a right-side replacement.
 
 [配置索引 / Profile index](INDEX.md) · [HT 三抽屉检查 / HT triple-drawer checks](../docs/drawer-repair.md)
 
@@ -29,7 +29,9 @@ The X2D and P2S front-pin projects reproduce the F06 front corner. Each printer 
 
 `overstack-print-profiles-preview.zip` 保留为两版合集。 / The preview ZIP contains both editions.
 
-`overstack-ht-top-front-pin.zip` 只含 X2D、P2S 的 F06 前角试件、两种材料的工程和装配剖面。 / This smaller download contains the three front-corner parts, both filament projects for X2D and P2S, and the dowel section.
+`overstack-ht-top-stack-seat.zip` 含两件前角试件、X2D 和 P2S 两种耗材的工程及剖面图。 / The download includes both coupons, both printers’ Basic and Matte projects, and the seating section.
+
+`overstack-ht-top-rails.zip` 是两对轨道拼缝试件。X2D、P2S 可直接选 PETG Matte 工程。 / This download contains both rail pairs and a PETG Matte project for X2D and P2S.
 
 ## 打印板尺寸分组 / Build-plate groups
 
@@ -62,9 +64,9 @@ Beds smaller than the X2D’s 256 × 256 mm bed, including A1 mini, are unsuppor
 - `ams2pro/`：399 mm 宽完整功能层。
 - `ams2pro-ht/`：495 mm 宽完整功能层。
 - 每个层包包含该层全部零件；五槽层附一对扩展锁片，作为底层时不用。其他层的锁片对应其下方接缝。
-- 主层工程使用普通端框。256 mm 的 common 目录有 40/60 mm 洞洞板端框，compatibility 目录有旧 HT 顶件的右过渡框。
+- 主层工程使用普通端框。256 mm 的 common 目录有 40/60 mm 洞洞板端框。
 
-Each layer project includes its plain ends and keys. The two keys in a five-slot project are optional when it sits at the bottom. Match layers of the same width. The 256 mm common folder adds 40 and 60 mm pegboard ends, and the compatibility folder has replacement right ends for an older HT top. The front-pin project tests the vertical dowel. [Other fit specimens](../models/fit-check/README.md)
+Each layer project includes its plain ends and keys. Use two keys per joint. The 256 mm common folder also has 40 and 60 mm pegboard ends.
 
 ## 状态 / Status
 
@@ -108,7 +110,7 @@ python3 tools/check_sliced_targets.py
 uv run python tools/check_print_layout.py --all
 uv run python tools/check_profile_printing.py
 uv run python tools/check_print_profiles.py
-uv run python tools/verify_front_pin_slices.py
+uv run python tools/verify_stack_seat_slices.py
 uv run python tools/verify_plate_bar_slices.py
 ```
 

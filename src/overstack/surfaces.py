@@ -1,6 +1,6 @@
 """Analytic surfaces. No mesh, section tracing or vendor model is an input."""
 from geometry import *
-from corner_pins import fixed_pin
+from stack_seat import shape_top
 from fabrication import sliding_profile
 from layer_locks import lock_pocket
 
@@ -35,10 +35,7 @@ def top_parts():
     ends=rectangle(-1,-1,60,288).union(rectangle(435,-1,496,288))
     lips=round_lip_tips(union([extrude(p,16,10) for p in rim.intersection(ends).geoms]),495)
     separator=extrude(rounded_rectangle(371.5,126,4.65,42,1),16,5.5)
-    feet=[]
-    for right,back in [(False,False),(True,False),(False,True),(True,True)]:
-        feet.append(fixed_pin(right,back))
-    body=union([body,lips,separator,*feet])
+    body=shape_top(union([body,lips,separator]),495)
     pocket=lock_pocket()
     body=cut(body,union([pocket,mirror_x(pocket)]))
     male=sliding_profile(8,8,5,length=5)

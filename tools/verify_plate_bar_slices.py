@@ -3,7 +3,7 @@ import json,zipfile
 from pathlib import Path
 import numpy as np
 from shapely import Polygon,intersects,linestrings
-from verify_front_pin_slices import paths
+from verify_stack_seat_slices import paths
 
 ROOT=Path(__file__).resolve().parents[1]
 for printer in ('x2d','p2s'):

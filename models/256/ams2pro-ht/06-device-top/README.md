@@ -16,5 +16,3 @@ Match the number, align the front (a) and rear (b) tails, then lower one section
 | F03 | F03 | [rear-lock.stl](../../../common/rear-lock.stl) |
 | F04 | F04 | [rear-lock.stl](../../../common/rear-lock.stl) |
 | F05 | F05 | [F05-ht_top_rear.stl](../../../ams2pro+ht/06-device-top/parts/F05-ht_top_rear.stl) |
-| F06 | F06 | [F06-ht_foot_front.stl](../../../ams2pro+ht/06-device-top/parts/F06-ht_foot_front.stl) |
-| F07 | F07 | [F07-ht_foot_rear.stl](../../../ams2pro+ht/06-device-top/parts/F07-ht_foot_rear.stl) |

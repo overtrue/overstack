@@ -17,7 +17,7 @@ Both sets support plain or pegboard ends. Click a preview to browse its models.
 
 Images show the actual base geometry. Equipment scenes use the measured STEP models supplied by Engineered Reality; see [render asset credits](docs/render-assets.md).
 
-**The revised HT top is awaiting a physical print.** Geometry checks have passed; all 38 distinct HT geometries and the AMS-only exports pass generic FDM checks; device fit, load capacity and physical assembly remain untested. Slicing status is tracked in the print-profile index. The drawings show the model, not a finished print.
+**The revised HT top is awaiting a physical print.** Geometry checks have passed; all 36 distinct HT geometries and the AMS-only exports pass generic FDM checks; device fit, load capacity and physical assembly remain untested. Slicing status is tracked in the print-profile index. The drawings show the model, not a finished print.
 
 [Arranged Bambu Studio projects](print-profiles/) — 256 mm and H-series beds, with separate X2D / P2S / H2S / H2C / H3C PETG presets. Beds smaller than 256 × 256 mm are unsupported. Existing designs include a before/after slice comparison; see the index for status. Not physically tested.
 
@@ -29,16 +29,16 @@ The 256 mm X2D and P2S projects use printer-specific cutting lists. Each layer h
 
 ![AMS 2 Pro on the compact AMS-only stack](docs/images/showcase-no-ht.png)
 
-Five-slot plate layer + double-drawer layer + AMS-only top: 399 × 287 × 129 mm base. Original-scale device CAD by Engineered Reality; [asset credits](docs/render-assets.md). Physical fit and load capacity remain untested.
+Five-slot plate layer + double-drawer layer + AMS-only top: 399 × 287 × 126 mm base. Original-scale device CAD by Engineered Reality; [asset credits](docs/render-assets.md). Physical fit and load capacity remain untested.
 
 ## With AMS 2 Pro and AMS HT
 
 ![Compact stack with AMS 2 Pro and AMS HT](docs/images/showcase-compact.png)
 
-Five-slot plate layer + double-drawer layer + top; base height 129 mm.
+Five-slot plate layer + double-drawer layer + top; base height 126 mm.
 
 <details>
-<summary>Full stack · 249 mm base height</summary>
+<summary>Full stack · 246 mm base height</summary>
 
 ![Full stack with AMS 2 Pro and AMS HT](docs/images/showcase-full.png)
 
@@ -48,7 +48,7 @@ Device CAD: **Engineered Reality** ([AMS 2 Pro](https://makerworld.com/en/models
 
 ## Model files
 
-The [HT set](models/ams2pro+ht/) has 51 assembly parts. The [AMS-only set](models/ams2pro/) has 47. Both use the [common end frames and layer keys](models/common/). STL, geometry-only 3MF and GLB files are stored directly in the repository.
+The [HT set](models/ams2pro+ht/) has 49 assembly parts. The [AMS-only set](models/ams2pro/) has 47. Both use the [common end frames and layer keys](models/common/). STL, geometry-only 3MF and GLB files are stored directly in the repository.
 
 ## Two widths, shared ends
 
@@ -57,7 +57,7 @@ The [HT set](models/ams2pro+ht/) has 51 assembly parts. The [AMS-only set](model
 | Footprint | 495 × 287 mm | 399 × 287 mm |
 | Plate layers | Five / eight slots; eight-slot layer includes two side bins | Five / eight slots, no side bins |
 | Drawer middle | Two or three drawers | [One drawer](models/ams2pro/1-drawer-layer/) or two drawers |
-| Complete example | 13 plates, five main drawers, two bins; 249 mm high | 13 plates, three main drawers; 249 mm high |
+| Complete example | 13 plates, five main drawers, two bins; 246 mm high | 13 plates, three main drawers; 246 mm high |
 | Ends and keys | Shared end frames and bowtie keys, including both rear positions on the top | Common parts, right side moved inward |
 
 The AMS-only set is 96 mm narrower. It retains the nominal 258 mm plate width, 1 mm play on each side and the original 60 mm end frames. That makes its base slightly wider than the [372 mm AMS 2 Pro](https://store.bblcdn.com/s3/default/02bc9c24b207476a9608a314b8039509/AMS_2_Pro-EN.pdf). Its top has a single device opening, without an HT cutout.
@@ -68,13 +68,13 @@ The AMS-only set is 96 mm narrower. It retains the nominal 258 mm plate width, 1
 
 ### Common ends: plain or pegboard
 
-**Choose the ends, then the middle.** Use 40 mm ends for the low plate layer and 60 mm ends for tall plate or drawer layers. End frames of the same height and the standard layer keys work in both widths. All drawer layers, plate racks and device tops take two copies of one rear bowtie per seam, including with pegboard or transition ends. Either copy fits either side, either end up. Middle sections and tops are width-specific; do not stack a 399 mm layer on a 495 mm layer. Left and right ends remain distinct because the right-front socket has extra lateral clearance.
+**Choose the ends, then the middle.** Use 40 mm ends for the low plate layer and 60 mm ends for tall plate or drawer layers. End frames of the same height and the standard layer keys work in both widths. All drawer layers, plate racks and device tops take two copies of one rear bowtie per seam, including pegboard ends. Either copy fits either side, either end up. Middle sections and tops are width-specific; do not stack a 399 mm layer on a 495 mm layer. The sloped rim follows the left or right side around the front and rear corners.
 
 [Print the common rear key flat (STL)](models/common/rear-lock.stl)
 
 ![Plain and pegboard common ends](docs/images/common-ends.png)
 
-Pegboard ends retain the original rounded outline, locating feet, sockets, dovetails and rear key pockets. Only the outer panel changes. Either side can be replaced independently.
+Pegboard ends retain the original rounded outline, sloped stacking seat, dovetails and rear key pockets. Only the outer panel changes. Either side can be replaced independently.
 
 - Straight-grid vertical slots: **5 × 15 mm, R2.5, 5 mm panel**.
 - **40 mm horizontal / 20 mm vertical** pitch, with every row in the same columns.
@@ -92,20 +92,20 @@ Bottom to top: 40 + 60 + 40 mm, with the same row spacing across both seams.
 
 Each storage function lives in its own layer. The end frames connect the layers above and below; the centre holds plate ledges or drawers; one device top finishes the stack. Start with one layer and add storage as needed.
 
-- **Stackable:** all layers use 6 mm round locating pins and matching sockets. Lower a layer vertically, then insert two rear keys at each seam to resist vertical separation. The keys can slide out rearward; they are not captive latches.
+- **Stacking.** The bottom bevel of each layer nests in the 1.4 mm recess of the layer below. Lower the two 45° edges onto the flat seats, then slide both rear keys in.
 - **Mix and match:** choose, reorder or repeat complete five-slot, eight-slot, double- and triple-drawer layers. Keep every front opening facing forward and the device top uppermost.
 - **Expand incrementally:** add plate layers for more plates or drawer layers for more categories. Retain the existing layers and print the new layer plus two keys for each added seam. The five-slot layer package does not include seam keys; add a pair of common keys when using it above another layer. Omit the lower seam keys on whichever layer is used as the base.
 - **Replace individual parts:** frames, carriers, beams, drawers and the top are separate parts. Unload the devices and remove upper layers before changing a module. Swap the complete drawer layer so its guides and dividers match the drawers.
 
-The 40 mm and 60 mm figures are layer increments. With the top fitted, overall base height is **the sum of layer heights + 29 mm** (26 mm top and 3 mm feet), excluding devices. Width and depth remain 495 × 287 mm.
+The 40 mm and 60 mm figures are layer increments. With the top fitted, overall base height is **the sum of layer heights + 26 mm** for the device top, excluding devices. Width and depth remain 495 × 287 mm.
 
 | Example, bottom to top | Capacity | Base height |
 | --- | --- | ---: |
-| Five-slot layer → top | 5 plates | 69 mm |
-| Five-slot layer → double-drawer layer → top | 5 plates, 2 main drawers | 129 mm |
-| Eight-slot layer × 2 → triple-drawer layer → top | 16 plates, 3 main drawers, 4 side bins | 209 mm |
-| Double-drawer layer → triple-drawer layer → top | 5 main drawers | 149 mm |
-| Full arrangement A → B → D → E → F | 13 plates, 5 main drawers, 2 side bins | 249 mm |
+| Five-slot layer → top | 5 plates | 66 mm |
+| Five-slot layer → double-drawer layer → top | 5 plates, 2 main drawers | 126 mm |
+| Eight-slot layer × 2 → triple-drawer layer → top | 16 plates, 3 main drawers, 4 side bins | 206 mm |
+| Double-drawer layer → triple-drawer layer → top | 5 main drawers | 146 mm |
+| Full arrangement A → B → D → E → F | 13 plates, 5 main drawers, 2 side bins | 246 mm |
 
 
 The full HT stack separated into layers:
@@ -164,9 +164,9 @@ Three narrow drawers and two dividers provide separate homes for nozzles, small 
 
 ### F · AMS 2 Pro + AMS HT device top
 
-The HT side now prints flat. Join front section F02 and rear section F05 vertically at both dovetails. Place the identical F06 and F07 dowels in the two right-side holes of the layer below. Either end can go in first. Slide the original F01 left half forward from a 20 mm rear offset, then seat the top. Slide one common bowtie into each rear slot. F03 and F04 fit either side and can be flipped. The complete device top has seven pieces.
+Print F02 and F05 flat and join their two T-heads. Slide F01 forward from a 20 mm rear offset, then lower the whole top into the 45° end-frame seats. Slide one common bowtie into each rear slot. The large-bed top has five pieces.
 
-The original PETG Matte print had hard-to-remove supports and gaps around the vertical locating foot and the rounded corners. On X2D or P2S, use `fit-check/front-pin` to try the revised front corner in three small pieces. Choose `replacement/ht-top-right` for the complete right side. [Print projects](print-profiles/)
+X2D and P2S have a two-piece front seat coupon and a four-piece rail seam test. The rail coupons have been physically tried in matte PETG. The sloped seat is awaiting a print. [HT fit tests](docs/ht-top-printing.md)
 
 ![F: device top, exploded](docs/images/layer-f-exploded.png)
 
@@ -226,7 +226,7 @@ uv run --group docs python tools/layer_manuals.py
 
 ## Validation and limits
 
-The build checks all 1,275 pairs of assembled parts, drawer travel, plate support and selected joint paths. `verify.py` checks closed solids, counts, dimensions and absence of external geometry inputs. `tools/check_printing.py` uses text-to-cad before packaging for generic PETG/FDM checks: 0.4 mm nozzle, 0.2 mm layers, 256 × 256 × 260 mm build volume. All 38 distinct HT geometries pass. Use the printer-specific projects for drawer orientation and supports. Overhang, bridge and thin-edge warnings remain. `verify_drawer_repair.py` checks the triple drawers’ floors, sidewalls and planar bed contact. These checks are not a tested print profile or load rating.
+The build checks all 1,176 pairs of assembled parts, drawer travel, plate support and selected joint paths. `verify.py` checks closed solids, counts, dimensions and absence of external geometry inputs. `tools/check_printing.py` uses text-to-cad before packaging for generic PETG/FDM checks: 0.4 mm nozzle, 0.2 mm layers, 256 × 256 × 260 mm build volume. All 36 distinct HT geometries pass. Use the printer-specific projects for drawer orientation and supports. Overhang, bridge and thin-edge warnings remain. `verify_drawer_repair.py` checks the triple drawers’ floors, sidewalls and planar bed contact. These checks are not a tested print profile or load rating.
 
 Rear beams and seam keys are removable and are not captive. Remove devices and the upper layer before servicing drawers. Verify actual device feet, underside clearance, ventilation, cables and stability before placing equipment on the stack.
 

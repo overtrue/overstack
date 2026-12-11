@@ -1,12 +1,11 @@
-"""Build the 256 mm assembly previews, per-layer lists and the F06 corner detail."""
+"""Build the 256 mm assembly previews, per-layer lists and the nesting-seat section."""
 import json,sys
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
-from shapely.geometry import Polygon
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src/overstack'))
 from build_print_profiles import canonical_recipes
 from build_variants import scene
-from corner_pins import centre
+from stack_seat import DEPTH, PLAY
 from geometry import box,intersection,move,np,trimesh
 OUT=ROOT/'output/small-illustrations';OUT.mkdir(exist_ok=True)
 jobs=[]
@@ -14,7 +13,7 @@ jobs=[]
 for key,parents in canonical_recipes():
     if not key.startswith(('ams2pro/','ams2pro-ht/')):continue
     folder=ROOT/'models/256'/key;rows=json.loads((folder/'parts.json').read_text())
-    original={r['id']:r for r in parents};assembled={};display={};pin_anchors={}
+    original={r['id']:r for r in parents};assembled={};display={}
     guide=['# '+key+' · 256 mm','','先将同编号的前段 a 与后段 b 错开高度，对准燕尾后竖直合拢。图中前段为青色，后段为浅灰色。J 是整根横梁。','',
            'Match the number, align the front (a) and rear (b) tails, then lower one section into the other. Front sections are teal and rear sections light grey. J identifies a one-piece beam.','',
            '![拆件图 / Cut parts](preview.png)','','[装配模型 / Assembly](layer-assembly.glb)','','| 打印编号 / Print ID | 装配编号 / Assembly ID | STL |','| --- | --- | --- |']
@@ -34,11 +33,8 @@ for key,parents in canonical_recipes():
             if ids==['F01']:dx=-22
             if ident in ('F02','F05'):
                 dy=-28 if ident=='F02' else 28;style='front' if ident=='F02' else 'rear'
-        if 'lock' in src:dy+=58;style='pin'
-        if 'ht_foot_' in src:
-            dy=-28 if ident=='F06' else 28;dz=-35;style='pin'
+        if 'lock' in src:dy+=58;style='key'
         shown=move(mesh,[dx,dy,dz]);display[ident+'__'+style]=shown
-        if 'ht_foot_' in src:pin_anchors[ident]=shown.centroid
         import os
         link=os.path.relpath(ROOT/row.get('print_file',row['file']),folder)
         guide.append(f"| {ident} | {', '.join(ids)} | [{Path(link).name}]({link}) |")
@@ -53,38 +49,36 @@ for key,parents in canonical_recipes():
     jobs.append({'key':tag,'scene':str(path),'image':str(folder/'preview.png'),'width':1050,'height':700,
                  'split_colors':True,'camera':{'position':(target+forward*1600).tolist(),'target':target.tolist(),
                                               'up':[0,0,1],'orthographicHalfHeight':float(half)}})
-    if pin_anchors:
-        jobs[-1]['labels']=[]
-        for ident,anchor in pin_anchors.items():
-            delta=anchor-target
-            x=np.clip(delta@right+24,-1.5*half+29,1.5*half-29)
-            y=np.clip(delta@up-18,-half+14,half-14)
-            jobs[-1]['labels'].append({'id':ident,'anchor_mm':anchor.tolist(),'position_mm':[x,y]})
 (OUT/'jobs.json').write_text(json.dumps(jobs,indent=2))
 
-# A true section through the centre of the marked HT front pin (F06/n5).
+# Section the production end and F02 perpendicular to the long side.
 parts=ROOT/'models/ams2pro+ht/06-device-top/parts'
 upper=trimesh.load_mesh(next(parts.glob('F02-*.stl')))
-pin=trimesh.load_mesh(next(parts.glob('F06-*.stl')))
-end=move(trimesh.load_mesh(ROOT/'models/common/end_right_60_plain.stl'),[0,0,-60])
-cx,cy=centre(True,False);crop=box(cx-10,cy-.1,-8,20,.2,21)
-im=Image.new('RGB',(1440,690),'#f4f4ef');draw=ImageDraw.Draw(im)
+lower=move(trimesh.load_mesh(ROOT/'models/common/end_right_60_plain.stl'),[0,0,-60])
+crop=box(487,69.9,-1.65,8.2,.2,4.30)
+
+im=Image.new('RGB',(1400,640),'#f8f8f4')
+draw=ImageDraw.Draw(im)
 def font(size):
     return ImageFont.truetype('/System/Library/Fonts/STHeiti Light.ttc',size)
-def section(mesh,ax,ay,scale,fill):
-    part=intersection(mesh,crop)
-    cross=part.section(plane_origin=[cx,cy,0],plane_normal=[0,1,0])
-    for loop in sorted(cross.discrete,key=lambda a:-Polygon(a[:,[0,2]]).area):
-        pts=[(ax+(x-cx)*scale,ay-z*scale) for x,y,z in loop]
-        draw.polygon(pts,fill=fill,outline='#253839',width=2)
-draw.text((52,34),'F06 / F07   层间圆柱定位销',font=font(43),fill='#203838')
-draw.text((54,106),'AMS HT 侧前后共用  ·  Ø6 × 6.4 mm',font=font(28),fill='#355f61')
-# Crop the ends and socket separately so the dowel and conical roof are visible.
-section(end,407,450,21,'#a9b4b2');section(upper,407,450,21,'#77a2a1');section(move(pin,[0,0,-.5]),407,450,21,'#e59a53')
-draw.text((166,635),'通过销轴的装配剖面',font=font(25),fill='#345252')
-for anchor,yy,label in [((443,340),222,'顶件下侧盲孔，45° 收顶'),((464,396),383,'圆销两端 0.4 mm 倒角'),((484,523),519,'下层孔深 3.5 mm')]:
-    draw.line([anchor,(615,yy+14),(660,yy+14)],fill='#304b4a',width=2)
-    x,y=anchor;draw.ellipse((x-4,y-4,x+4,y+4),fill='#304b4a')
-    draw.text((686,yy-3),label,font=font(29),fill='#203838')
-draw.text((731,621),'先放圆销，再落顶件。',font=font(24),fill='#426462')
-im.save(ROOT/'docs/images/corner-dowel-section.png')
+
+def section(mesh,ox,oy,lift,color):
+    clipped=intersection(mesh,crop)
+    cross=clipped.section(plane_origin=[0,70,0],plane_normal=[0,1,0])
+    for loop in cross.discrete:
+        points=[(ox+(495-x)*60,oy-(z+lift)*60) for x,y,z in loop]
+        draw.polygon(points,fill=color,outline='#264747',width=2)
+
+ink='#203b3a'
+draw.text((56,28),'45° 层间凹座',font=font(44),fill=ink)
+draw.text((58,92),f'下层凹深 {DEPTH:g} mm    ·    单侧水平间隙 {PLAY:.2f} mm    ·    HT 侧 CAD 剖面',font=font(25),fill='#42645e')
+for origin,lift,title in [(90,1.4,'对准斜边 / Align'),(793,0,'落到底 / Seated')]:
+    section(lower,origin,434,0,'#a9b4ae')
+    section(upper,origin,434,lift,'#7bb2a9')
+    draw.text((origin,562),title,font=font(28),fill=ink)
+draw.line([(686,196),(686,548)],fill='#ccdad3',width=2)
+im.save(ROOT/'docs/images/stack-seat-section.png')
+
+sample=ROOT/'models/256/fit-check/stack-seat'
+rows=json.loads((sample/'parts.json').read_text())
+scene({r['id']:trimesh.load_mesh(ROOT/r['file']) for r in rows}).export(sample/'layer-assembly.glb')

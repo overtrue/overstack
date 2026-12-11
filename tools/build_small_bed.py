@@ -4,7 +4,6 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'src/overstack'))
 from geometry import box,cut,extrude,intersection,move,np,overlap,trimesh,union
-from corner_pins import legacy_socket
 from small_bed import split
 from multi_drawers import middle_beam
 from build_print_profiles import canonical_recipes
@@ -24,7 +23,8 @@ def cut_family(name):
 
 
 def rotation(family,section):
-    if family in ('end','drawer','carrier','top','divider'):
+    if family=='end':return (X,0)
+    if family in ('drawer','carrier','top','divider'):
         return (X,90 if section==0 else -90)
     return None
 
@@ -93,29 +93,14 @@ def build():
             rows.append({'id':f'G{h}'+hand[:1].upper(),'file':str(source.relative_to(ROOT)),
                          'parent_ids':[source.stem],'print_rotation':np.array(pose['assembly_to_print'])[:3,:3].tolist()})
         write(folder,rows)
-    # A completed earlier HT-side top can keep its original curved feet.
-    # These two end sections have round pins below and legacy seats above.
-    for h in (40,60):
-        folder=DEST/'compatibility'/f'ht-right-{h}';rows=[]
-        source=ROOT/'models/common'/f'end_right_{h}_plain.stl'
-        end=trimesh.load_mesh(source)
-        for back in (False,True):
-            pocket=legacy_socket(True,back)
-            boss=extrude(pocket.buffer(3,quad_segs=12),0,h)
-            end=cut(union([end,boss]),extrude(pocket,h-3.5,3.6))
-        for i,part in enumerate(split(end,'end',True)):
-            rows.append(save(folder,f'L{h}R'+'ab'[i],part,rotation('end',i),parent_ids=[source.stem]))
-        write(folder,rows)
-    # A three-piece test of the actual marked front corner, with no rear lock.
-    folder=DEST/'fit-check/front-pin'
+    # Both coupons are clipped from matching production parts at the HT front corner.
+    folder=DEST/'fit-check/stack-seat'
     top=ROOT/'models/ams2pro+ht/06-device-top/parts'
     corner=box(470,0,-9,26,25,36)
     lower=move(trimesh.load_mesh(ROOT/'models/common/end_right_60_plain.stl'),[0,0,-60])
     upper=trimesh.load_mesh(next(top.glob('F02-*.stl')))
-    pin=trimesh.load_mesh(next(top.glob('F06-*.stl')))
-    rows=[save(folder,'P1',intersection(lower,corner),(X,90),parent_ids=['end_right_60_plain']),
-          save(folder,'P2',intersection(upper,corner),(X,0),parent_ids=['F02']),
-          save(folder,'P3',pin,(X,0),parent_ids=['F06'])]
+    rows=[save(folder,'P1',intersection(lower,corner),(X,0),parent_ids=['end_right_60_plain']),
+          save(folder,'P2',intersection(upper,corner),(X,0),parent_ids=['F02'])]
     write(folder,rows)
     # Exact portions of a production drawer floor/wall and carrier spine.
     folder=DEST/'fit-check/256-joints';rows=[]
@@ -128,10 +113,11 @@ def build():
             row=next(r for r in parts if r['id']==parent+suffix)
             clipped=intersection(trimesh.load_mesh(ROOT/row['file']),region)
             assert clipped.is_volume and len(clipped.split())==1,(parent,suffix)
-            rows.append(save(folder,prefix+suffix,clipped,(X,90 if suffix=='a' else -90),parent_ids=[row['id']]))
+            pose=rotation({'W':'drawer','R':'carrier','S':'end'}[prefix],'ab'.index(suffix))
+            rows.append(save(folder,prefix+suffix,clipped,pose,parent_ids=[row['id']]))
     ht=json.loads((ROOT/'models/fit-check/ht-top-parts.json').read_text())
     for row in ht:
-        if row['id'] in ('HT01','HT02','HT04'):rows.append(row)
+        if row['id'] in ('HT01','HT02'):rows.append(row)
     write(folder,rows)
     print('256 mm layers, optional end panels and joint specimens generated',flush=True)
 

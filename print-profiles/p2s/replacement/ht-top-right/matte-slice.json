@@ -1,30 +1,30 @@
 {
-  "base_project_sha256": "4b6a7d74a6122e25988d431a34d918ee9e766ae32aab36e83c93b3bc20f5ccdb",
+  "base_project_sha256": "f6c5c904c48ea1e0a0c7a77cd3026f22326dd77bfd7c4602f7c34cc3524d20f1",
   "filament_preset_sha256": "cfb9fe146043a10b36a20ad472de6c2c32ba9caa62dda321faff4ae14048495c",
   "filament": "Bambu PETG Matte @BBL P2S 0.4 nozzle",
   "filament_id": "GFG03",
   "density_g_cm3": 1.37,
   "project_file": "p2s-04-petg-matte.3mf",
-  "project_sha256": "a199cf9ea3d5e9ad2869239d8ec53e4a10ca379088f7a2d6a3125c655e78b1b6",
+  "project_sha256": "9fdd70e209c6e7adc61b6f1ca6041607508b5fdecbe6fe1053a876eaa1691192",
   "gcode": [
     {
       "plate": 1,
-      "gcode_sha256": "0570a89d3c173ddb3417bcf374e77ec07a801074876d59c950b9a3137ca2ee2a",
+      "gcode_sha256": "09c71cce915426d7407bd563555d9a75c4d6aca704fffb9b89bce2e86f2fdb79",
       "bounds_mm": [
         0.02145,
         0.02145,
         253.59243,
-        179.39241
+        178.68491
       ]
     },
     {
       "plate": 2,
-      "gcode_sha256": "ff64351a0fa61c8621d089ae5b48b40e8a7ad5422eb2d7f6a10c2f484f896e23",
+      "gcode_sha256": "ec960135e24cb968955fbbf002ac7a7205222bbb7e570f9782f3b8863c90574c",
       "bounds_mm": [
         0.021460000000000003,
-        0.70757,
+        0.7400800000000001,
         253.59244,
-        182.59501
+        183.24501
       ]
     }
   ],
@@ -32,20 +32,20 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 89.37,
-        "seconds": 9447.0,
+        "total_g": 88.44,
+        "seconds": 9344.0,
         "support_g": 0.335
       },
       {
         "plate": 2,
-        "total_g": 88.46,
-        "seconds": 9286.0,
+        "total_g": 88.71,
+        "seconds": 9395.0,
         "support_g": 0.294
       }
     ],
     "plate_count": 2,
-    "total_g": 177.83,
-    "hours": 5.204,
+    "total_g": 177.15,
+    "hours": 5.205,
     "support_g": 0.629
   },
   "physical_print": "not_verified"

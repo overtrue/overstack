@@ -7,7 +7,7 @@
   "layer_mm": 0.2,
   "end_style": null,
   "studio_version": "02.09.01.70",
-  "source_commit": "2b1f38496f7efa00bf7df5307c426501663ee0a0",
+  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
   "physical_fit": "not_verified",
   "load_test": "not_verified",
   "makerworld_ready": false,
@@ -15,20 +15,20 @@
     {
       "id": "G60L",
       "source": "models/common/end_left_60_pegboard.stl",
-      "sha256": "5947d7df11049d5f16da3745051965fd745abe7e5121797b7cf5c7e354340553",
+      "sha256": "e40a491326bc18bb87a13334e0e0cde5f7fc55305f12d5ad74b4ccf54e8f266f",
       "quantity": 1,
       "assembly_to_print": [
         [
           4.329780281177467e-17,
           -0.7071067811865475,
           -0.7071067811865476,
-          245.36605307173198
+          246.35600364435248
         ],
         [
           4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          42.426406871192846
+          43.41635744381333
         ],
         [
           1.0,
@@ -44,12 +44,12 @@
         ]
       ],
       "bounds_mm": [
-        245.36605307173198,
-        245.366053071732,
+        246.35600364435248,
+        246.35600364435248,
         60.00000000000001
       ],
-      "downward_area_mm2": 6738.939446263665,
-      "bed_contact_area_mm2": 14520.53236405272,
+      "downward_area_mm2": 7212.214344680798,
+      "bed_contact_area_mm2": 14479.122487499664,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -60,7 +60,7 @@
     {
       "id": "G60R",
       "source": "models/common/end_right_60_pegboard.stl",
-      "sha256": "7aedc74ba1d7e1a2877de8f1f5fc84c56fb11611f1056ade4e64bb591e0b147b",
+      "sha256": "b670420ca000c8d86787d85b553dcc5cfcd61209497f375bf7d7373420814a53",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -89,12 +89,12 @@
         ]
       ],
       "bounds_mm": [
-        245.36605307173198,
-        245.366053071732,
+        246.35600364435246,
+        246.35600364435248,
         60.0
       ],
-      "downward_area_mm2": 6741.3748024118195,
-      "bed_contact_area_mm2": 14520.53207011279,
+      "downward_area_mm2": 7215.730411978574,
+      "bed_contact_area_mm2": 14474.029803484373,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -117,33 +117,33 @@
   "preset_directory": "print-profiles/p2s/presets",
   "model_source_hashes": {
     "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
-    "src/overstack/base.py": "0e8d8120fdb43e5a110e0bcbca987c38573b5c8d22d001e409e01f5158625dd5",
-    "src/overstack/compact.py": "4b2a9260d02627c1e5f0bcdbbcac9cc6c18da3b799ed9e807284c9f13a996d64",
-    "src/overstack/corner_pins.py": "9a618cbda61a1c3f8e8fa3caf43f9e2441968d5238549b0fc1dcb6edd441bc7c",
+    "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
+    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
     "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
     "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
-    "src/overstack/ht_top.py": "eb432d45e3aa4942b3caa66d5e8ea4ef5f9726ade973f18404a47bd814713bec",
-    "src/overstack/layer_locks.py": "f3e255d3c2ea9b981825fff143001108a5fd028b0554685a9b9f532e82b066ac",
+    "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
+    "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
     "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
-    "src/overstack/pegboard.py": "555afad1eb28b6ee9641e4c10caabd3fb8625c2b0c1e66449f5d8a4ddb4b4df7",
+    "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
     "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
+    "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
     "src/overstack/storage.py": "7277cfd2cf872006b84bf56fbc19ff00fb9e087838dac00b9bb10515857eee30",
     "src/overstack/structure.py": "f337da75356151d47c9314a39ce1b58edc2f8488d90b1166c11b89595c2557df",
-    "src/overstack/surfaces.py": "8b2b758526feaa4120ad0b48027d77f96437f6a10f89d482ba8024bd2acb3043",
-    "tools/ht_layers.py": "f22e75a522a9b9bd5eca01227319a80055a7b57b1fc31f4e7f9d61b08bdb58e0",
-    "tools/package.py": "0f1d25f5fe01ba1946b19b1941614d488d5125a2a59ba8acbf3f1c0d26b33134",
-    "tools/build.py": "8e2f95d46a30c76ccb44e945bc6de0483564938aaa9a5078f7844dd001044d54",
-    "tools/build_variants.py": "17094b0a74db0550d199b34837d7aea3bc6dd8aa1c3595fdcec92a13bcab29bf",
-    "tools/build_fit_checks.py": "08b5ac391e3675884a862413702c73b2fad7607a6ad34aedd593c63b065fc8ac",
-    "tools/build_small_bed.py": "a555e394d3399d1b8f4f974a30698e1103b7ba66f97103343f13c86d3b40896f"
+    "src/overstack/surfaces.py": "4fa162276988d324f2347494743311dafcc44636dcf1b37dd426704e55de348a",
+    "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
+    "tools/package.py": "06095ecfdc9dc674cd380564db94cb399b1dcd4a38d53e3febb297707abc49da",
+    "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
+    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
+    "tools/build_small_bed.py": "61574f19b434c3f5fa7b12823409b23f9b2ea2bddd3bde54935967cecba7824e"
   },
   "layout_source_hashes": {
-    "tools/print_layout.py": "744706c571752eb94f166588792c13189eeb9e02e505aefe10ef62549af8394c",
-    "tools/build_print_profiles.py": "c5fbdad48403511afeb6a858385320ee9ff289e47cdebd101f46c3e009d5f9d4"
+    "tools/print_layout.py": "084555f552e50dcbeffa45d956c0beee7b1b731585d518f756fe84d8377c0abe",
+    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
   },
   "validation_source": {
     "file": "models/ams2pro/printing.json",
-    "sha256": "a9c9fef3548f22d9c569a2d734d60c065e638fc383270b5997f369eb9deb3c1e"
+    "sha256": "3102015664fc5c4337939de53cd8edf895768acac1567148b16a34190635c559"
   },
   "preset_hashes": {
     "printer.json": "7e153a231548bcbaacc0754241d02a72450162456432532aa77153971ed81651",
@@ -177,10 +177,10 @@
       ]
     }
   ],
-  "project_sha256": "8d1f4f8e44ba1c199c6ec0b62c572ce7aa319b871928473d1b2fec530a220fe5",
+  "project_sha256": "70529aa4392f027b1893d4b8d4538386c6e00ed525c162472796012627b7b989",
   "slice_exit_code": 0,
   "gcode_files": [
-    "Metadata/plate_2.gcode",
-    "Metadata/plate_1.gcode"
+    "Metadata/plate_1.gcode",
+    "Metadata/plate_2.gcode"
   ]
 }

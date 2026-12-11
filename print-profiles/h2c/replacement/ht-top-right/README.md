@@ -14,25 +14,25 @@ The original matte PETG print had stuck supports and gaps at the stacking foot a
 
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
 
-F02、F05 平放打印，F06、F07 为相同的圆柱销，任一端贴板。将前后段的两处燕尾竖直合拢，再把圆销放入下层右侧前后孔。F03、F04 都是同一片蝴蝶锁片。右侧用其中一片，大面贴板打印，装好后从后面水平推入 F05。
+F02、F05 平放打印，竖直合拢两处 T 形榫。把整块顶件放入下层的 45° 凹口，从后方插入 F04。
 
-Print F02 and F05 flat and the identical F06 and F07 dowels on end. Join both dovetails vertically and place the dowels in the holes of the lower frame. F03 and F04 are identical bowties. Print either on its broad face and slide it into F05 from the rear.
+Print F02 and F05 flat and lower their T-heads together. Seat the top in the recessed frame, then insert F04 from the rear.
 
 摆盘切片对比 / Sliced layout comparison:
 
 | Metric | Before | After |
 | --- | ---: | ---: |
 | Plates | 1 | 1 |
-| Estimated hours | 7.532 | 5.015 |
-| PETG g | 182.7 | 165.62 |
-| Support extrusion g | 23.465 | 0.627 |
+| Estimated hours | 5.057 | 5.022 |
+| PETG g | 166.12 | 164.98 |
+| Support extrusion g | 0.627 | 0.627 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](h2c-04-petg.3mf)
 
-预计 / Estimate: 5.0 h · 165.6 g PETG
+预计 / Estimate: 5.0 h · 165.0 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 F02, F04, F05, F06, F07 | ![Plate 1](plate_1.png) |
+| 1 | 01 F02, F04, F05 | ![Plate 1](plate_1.png) |

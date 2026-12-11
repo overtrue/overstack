@@ -179,7 +179,7 @@
   },
   {
     "id": "E06",
-    "source_sha256": "7c3a0afa30926512d544b8a00d85fcc7a339902437e2cfa1a0699fd4bc08a463",
+    "source_sha256": "11bb889fed8230cc3e1dee8ee24c8b0991deb4e117a0ee767dce783f82f8998f",
     "assembly_to_print": [
       [
         1.0,
@@ -197,7 +197,7 @@
         0.0,
         0.0,
         1.0,
-        3.0
+        0.0
       ],
       [
         0.0,
@@ -215,7 +215,7 @@
   },
   {
     "id": "E07",
-    "source_sha256": "7925939d4e24fe6dbe31086fcbf0b8506d124a4cde0f6d14464acedbdd9ca7cb",
+    "source_sha256": "a4ab3fbf2bedb5dbc16affa14d8895af8d4cde367c7c7e5e414b2fd5465bebef",
     "assembly_to_print": [
       [
         1.0,
@@ -233,7 +233,7 @@
         0.0,
         0.0,
         1.0,
-        3.0
+        0.0
       ],
       [
         0.0,

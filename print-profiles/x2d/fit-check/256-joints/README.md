@@ -10,12 +10,12 @@ X2D · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](x2d-04-petg-matte.3mf)
 
-Matte · 1 盘 / plates · 1.49 h · 45.27 g · 支撑 / support 0.00 g
+Matte · 1 盘 / plates · 1.51 h · 44.86 g · 支撑 / support 0.02 g
 
 [打开摆盘工程 / Open project](x2d-04-petg.3mf)
 
-预计 / Estimate: 1.4 h · 41.3 g PETG
+预计 / Estimate: 1.4 h · 40.9 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 Wa, Wb, HT02, HT01, Ra, Rb, Sa, Sb, HT04 | ![Plate 1](plate_1.png) |
+| 1 | 01 Wa, Wb, HT02, HT01, Ra, Rb, Sa, Sb | ![Plate 1](plate_1.png) |

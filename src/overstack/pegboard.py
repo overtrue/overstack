@@ -20,7 +20,7 @@ def slot_centers(H):
 
 def end(module,right=False):
     H=module['height'];original=mirror_x(module['ends'][1]) if right else module['ends'][0]
-    # Recess behind the outer panel, avoiding corner sockets, rear locks and
+    # Recess behind the outer panel, avoiding seating surfaces, rear locks and
     # inner dovetails. The open end cavity gives hooks over 20 mm rear clearance.
     recess=rectangle(27,2,260,H-2).buffer(2,quad_segs=12)
     m=cut(original,yz_extrude(recess,5,25))

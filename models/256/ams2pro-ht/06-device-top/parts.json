@@ -74,13 +74,5 @@
   {
     "id": "F05",
     "file": "models/ams2pro+ht/06-device-top/parts/F05-ht_top_rear.stl"
-  },
-  {
-    "id": "F06",
-    "file": "models/ams2pro+ht/06-device-top/parts/F06-ht_foot_front.stl"
-  },
-  {
-    "id": "F07",
-    "file": "models/ams2pro+ht/06-device-top/parts/F07-ht_foot_rear.stl"
   }
 ]

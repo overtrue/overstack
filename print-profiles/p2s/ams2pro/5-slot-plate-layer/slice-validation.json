@@ -1,16 +1,33 @@
 {
   "printer": "Bambu Lab P2S",
-  "project_sha256": "d942d00a0d1d6dc5ca03bef6c726394198c87cd6ce38f2394eb5f0fe8f9d761f",
-  "sliced_archive_sha256": "4302e23fa81d099478ef83a47a4560c5457f1a144f835cf52c9d0c91cded7ab7",
+  "project_sha256": "d04fe42bd90aeaa9dc4723f4e6810c574cf930d68f30f043156816811a3952ce",
+  "sliced_archive_sha256": "145d9d60d6f259c44f48a1ed0eb831e84cd1672a78973038201c9c9fca4e79b2",
   "plates": [
     {
-      "file": "Metadata/plate_1.gcode",
-      "sha256": "db17cb948cd7df2ad431cc118d1ecca06d9290a5f677fd93faeb73c4d659d8a4",
+      "file": "Metadata/plate_2.gcode",
+      "sha256": "8d2b7a7f32fe6b27548c84655452cf066b2d3b9f72bf7934ac60cf4b2e488e6c",
       "bbox_xy_mm": [
-        0.02145,
-        0.02145,
-        253.02559000000002,
-        254.39242000000002
+        0.70759,
+        0.60201,
+        134.39242000000002,
+        155.89241
+      ],
+      "first_extruder": 0,
+      "printer_model": "Bambu Lab P2S",
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "nozzle_temperature": "250",
+      "bed_temperature": "70",
+      "filament_map": "1"
+    },
+    {
+      "file": "Metadata/plate_1.gcode",
+      "sha256": "4afdae5bbc8b4b83234d36102d16ad14a7465fdf7e1c88dc9374a8afb9f38d4e",
+      "bbox_xy_mm": [
+        0.7075800000000001,
+        0.70757,
+        251.02559000000002,
+        252.85463000000001
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",

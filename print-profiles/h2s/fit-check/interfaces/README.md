@@ -15,15 +15,15 @@ H2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 | Metric | Before | After |
 | --- | ---: | ---: |
 | Plates | 1 | 1 |
-| Estimated hours | 2.117 | 2.088 |
-| PETG g | 50.0 | 49.71 |
-| Support extrusion g | 4.901 | 4.787 |
+| Estimated hours | 2.088 | 1.866 |
+| PETG g | 49.71 | 47.34 |
+| Support extrusion g | 4.787 | 3.253 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](h2s-04-petg.3mf)
 
-预计 / Estimate: 2.1 h · 49.7 g PETG
+预计 / Estimate: 1.9 h · 47.3 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |

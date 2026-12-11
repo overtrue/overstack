@@ -7,20 +7,20 @@
     {
       "name": "end_left_40_pegboard",
       "file": "models/common/end_left_40_pegboard.stl",
-      "sha256": "50857198823232b10bfac09dcbd980c8e123ece8944cfa5f29cc1d669817136c",
+      "sha256": "6fe39e6f26395a9d80a6a28344473c6cff2daffcba55cbaadb3f6a5c64211858",
       "placement": {
         "assembly_to_print": [
           [
             4.329780281177467e-17,
             -0.7071067811865475,
             -0.7071067811865476,
-            231.22391744800103
+            232.21386802062153
           ],
           [
             4.329780281177466e-17,
             0.7071067811865476,
             -0.7071067811865475,
-            28.2842712474619
+            29.274221820082385
           ],
           [
             1.0,
@@ -36,12 +36,12 @@
           ]
         ],
         "bounds_mm": [
-          231.22391744800103,
-          231.22391744800106,
+          232.21386802062153,
+          232.21386802062153,
           60.0
         ],
-        "downward_area_mm2": 4531.365568125165,
-        "bed_contact_area_mm2": 9680.35490607001,
+        "downward_area_mm2": 5002.60413470215,
+        "bed_contact_area_mm2": 9641.031531961708,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [
@@ -52,7 +52,6 @@
       "status": "ok",
       "errors": [],
       "warnings": [
-        "printing.bridge_length",
         "printing.knife_edge",
         "printing.overhang_angle"
       ]
@@ -60,7 +59,7 @@
     {
       "name": "end_right_40_pegboard",
       "file": "models/common/end_right_40_pegboard.stl",
-      "sha256": "7b5466ec163719a589d338a08c6c27a1b584dbfdce7b982d175474e99d5e92d2",
+      "sha256": "9fc920d5ce758f419110509debddfb9f6eaf4bb131223fdb3e29e990fa5fee91",
       "placement": {
         "assembly_to_print": [
           [
@@ -89,12 +88,12 @@
           ]
         ],
         "bounds_mm": [
-          231.22391744800103,
-          231.22391744800106,
+          232.2138680206215,
+          232.21386802062153,
           60.0
         ],
-        "downward_area_mm2": 4533.800370076082,
-        "bed_contact_area_mm2": 9680.354710110052,
+        "downward_area_mm2": 5005.734486869635,
+        "bed_contact_area_mm2": 9636.2909553441,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [
@@ -105,7 +104,6 @@
       "status": "ok",
       "errors": [],
       "warnings": [
-        "printing.bridge_length",
         "printing.knife_edge",
         "printing.overhang_angle"
       ]
@@ -113,20 +111,20 @@
     {
       "name": "end_left_60_pegboard",
       "file": "models/common/end_left_60_pegboard.stl",
-      "sha256": "5947d7df11049d5f16da3745051965fd745abe7e5121797b7cf5c7e354340553",
+      "sha256": "e40a491326bc18bb87a13334e0e0cde5f7fc55305f12d5ad74b4ccf54e8f266f",
       "placement": {
         "assembly_to_print": [
           [
             4.329780281177467e-17,
             -0.7071067811865475,
             -0.7071067811865476,
-            245.36605307173198
+            246.35600364435248
           ],
           [
             4.329780281177466e-17,
             0.7071067811865476,
             -0.7071067811865475,
-            42.426406871192846
+            43.41635744381333
           ],
           [
             1.0,
@@ -142,12 +140,12 @@
           ]
         ],
         "bounds_mm": [
-          245.36605307173198,
-          245.366053071732,
+          246.35600364435248,
+          246.35600364435248,
           60.00000000000001
         ],
-        "downward_area_mm2": 6738.939446263665,
-        "bed_contact_area_mm2": 14520.53236405272,
+        "downward_area_mm2": 7212.214344680798,
+        "bed_contact_area_mm2": 14479.122487499664,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [
@@ -158,7 +156,6 @@
       "status": "ok",
       "errors": [],
       "warnings": [
-        "printing.bridge_length",
         "printing.knife_edge",
         "printing.overhang_angle"
       ]
@@ -166,7 +163,7 @@
     {
       "name": "end_right_60_pegboard",
       "file": "models/common/end_right_60_pegboard.stl",
-      "sha256": "7aedc74ba1d7e1a2877de8f1f5fc84c56fb11611f1056ade4e64bb591e0b147b",
+      "sha256": "b670420ca000c8d86787d85b553dcc5cfcd61209497f375bf7d7373420814a53",
       "placement": {
         "assembly_to_print": [
           [
@@ -195,12 +192,12 @@
           ]
         ],
         "bounds_mm": [
-          245.36605307173198,
-          245.366053071732,
+          246.35600364435246,
+          246.35600364435248,
           60.0
         ],
-        "downward_area_mm2": 6741.3748024118195,
-        "bed_contact_area_mm2": 14520.53207011279,
+        "downward_area_mm2": 7215.730411978574,
+        "bed_contact_area_mm2": 14474.029803484373,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [
@@ -211,7 +208,6 @@
       "status": "ok",
       "errors": [],
       "warnings": [
-        "printing.bridge_length",
         "printing.knife_edge",
         "printing.overhang_angle"
       ]
@@ -1723,7 +1719,7 @@
     {
       "name": "device-top/top_1",
       "file": "models/ams2pro/device-top/top_1.stl",
-      "sha256": "a8d89d72db03f59cdae605537e5f0d2c6ce8417ed999c583dd5a469859ee9f56",
+      "sha256": "64b3bb2bdf613f0f0b19cb8e2bd7fb01ed7481981aca2c12d9df10e42e4004a7",
       "placement": {
         "assembly_to_print": [
           [
@@ -1756,8 +1752,8 @@
           221.3244225113894,
           204.5
         ],
-        "downward_area_mm2": 538.7568827294682,
-        "bed_contact_area_mm2": 6835.091290855411,
+        "downward_area_mm2": 1024.968174213053,
+        "bed_contact_area_mm2": 6457.507347111495,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [
@@ -1774,7 +1770,7 @@
     {
       "name": "device-top/top_2",
       "file": "models/ams2pro/device-top/top_2.stl",
-      "sha256": "5e63b5e48ffb68f1b05ce6c46b2431433cbf7649b59e57f7fcd2db73a2ff9de9",
+      "sha256": "5c0196e3196a348de520ee2fbf1dc395a67249313694d2a53b6b2603f59816d0",
       "placement": {
         "assembly_to_print": [
           [
@@ -1807,8 +1803,8 @@
           221.3244225113894,
           199.1999969482422
         ],
-        "downward_area_mm2": 538.7571269504878,
-        "bed_contact_area_mm2": 6835.091162815184,
+        "downward_area_mm2": 1023.5095842834246,
+        "bed_contact_area_mm2": 6457.465405126749,
         "supports_required": true,
         "brim_mm": 3,
         "required_extruder_area_mm": [

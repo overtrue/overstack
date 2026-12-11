@@ -7,7 +7,7 @@
   "layer_mm": 0.2,
   "end_style": null,
   "studio_version": "02.09.01.70",
-  "source_commit": "2b1f38496f7efa00bf7df5307c426501663ee0a0",
+  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
   "physical_fit": "not_verified",
   "load_test": "not_verified",
   "makerworld_ready": false,
@@ -15,26 +15,26 @@
     {
       "id": "FIT02",
       "source": "models/fit-check/FIT02-dovetail-socket.stl",
-      "sha256": "c512d79729bd32b8ff8e0c4c8272244c8c2d27de8256c7d08bcbded3c52c1355",
+      "sha256": "a490f095a23ce4dc4611426d11f03e2322b5669e8c0f089970e2b4ba4197039e",
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
-          -0.7071067811865475,
-          -0.7071067811865476,
-          65.76093065034893
-        ],
-        [
-          4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          9.19238815542511
+          0.0,
+          5.656854249492376
         ],
         [
-          1.0,
+          0.7071067811865475,
+          0.7071067811865476,
           0.0,
-          6.123233995736766e-17,
-          -45.0
+          -50.91168824543142
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
         ],
         [
           0.0,
@@ -44,13 +44,13 @@
         ]
       ],
       "bounds_mm": [
-        46.669047558312144,
-        46.66904755831213,
-        15.0
+        28.991378028648448,
+        28.99137802864844,
+        40.0
       ],
-      "downward_area_mm2": 936.0,
-      "bed_contact_area_mm2": 103.99999999999993,
-      "supports_required": true,
+      "downward_area_mm2": 0.0,
+      "bed_contact_area_mm2": 389.9999999999999,
+      "supports_required": false,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         340,
@@ -150,26 +150,26 @@
     {
       "id": "FIT05",
       "source": "models/fit-check/FIT05-key-lower.stl",
-      "sha256": "51b8f5db4e3b5fe2b96b0bd67feb09f93ef0bdc3874d34a8a4f59156f9d3c9f5",
+      "sha256": "2533b860e4491872980bb986a90d00ef9af8f64ade137acf7f27cc0cea7a0c35",
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
-          -0.7071067811865475,
-          -0.7071067811865476,
-          202.93964620053913
-        ],
-        [
-          4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          -190.21172413918129
+          0.0,
+          185.969083452062
         ],
         [
-          1.0,
+          0.7071067811865475,
+          0.7071067811865476,
           0.0,
-          6.123233995736766e-17,
-          -24.0
+          -207.18228688765842
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          12.0
         ],
         [
           0.0,
@@ -179,13 +179,13 @@
         ]
       ],
       "bounds_mm": [
-        21.213203435596455,
-        21.213203435596455,
-        28.0
+        32.52691193458122,
+        32.52691193458119,
+        12.0
       ],
-      "downward_area_mm2": 54.98904543737284,
-      "bed_contact_area_mm2": 216.0000000000006,
-      "supports_required": true,
+      "downward_area_mm2": 0.0,
+      "bed_contact_area_mm2": 504.00000000000045,
+      "supports_required": false,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         340,
@@ -195,26 +195,26 @@
     {
       "id": "FIT06",
       "source": "models/fit-check/FIT06-key-upper.stl",
-      "sha256": "0398a28b939433783902342fd29d6e997387d371cd9b617f76230b2f82d089ef",
+      "sha256": "85c66ac5587feea7900cf89e5e3ea7a5ab634d2926d2d77848adc08c0efe7359",
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
-          -0.7071067811865475,
-          -0.7071067811865476,
-          211.4249275747777
-        ],
-        [
-          4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          -181.7264427649427
+          0.0,
+          185.969083452062
         ],
         [
-          1.0,
+          0.7071067811865475,
+          0.7071067811865476,
           0.0,
-          6.123233995736766e-17,
-          -24.0
+          -207.18228688765842
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
         ],
         [
           0.0,
@@ -224,12 +224,12 @@
         ]
       ],
       "bounds_mm": [
-        21.213203435596455,
-        21.213203435596455,
-        28.0
+        32.52691193458122,
+        32.52691193458119,
+        12.0
       ],
-      "downward_area_mm2": 54.98904666052067,
-      "bed_contact_area_mm2": 216.00000000000054,
+      "downward_area_mm2": 87.43368600620946,
+      "bed_contact_area_mm2": 454.19208274839946,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -286,27 +286,27 @@
     },
     {
       "id": "FIT08",
-      "source": "models/fit-check/FIT08-foot-lower.stl",
-      "sha256": "fa939d98425931d416155d03b74fe8b897e3c4e446aa7804a829fce3f7292b49",
+      "source": "models/fit-check/FIT08-seat-lower.stl",
+      "sha256": "22d4c7daf89acf5a742edb8fd455831391f89785fbcb4ef5849b1ad9e881d8a2",
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
+          0.7071067811865476,
           -0.7071067811865475,
-          -0.7071067811865476,
+          0.0,
           21.213203435596423
         ],
         [
-          4.329780281177466e-17,
+          0.7071067811865475,
           0.7071067811865476,
-          -0.7071067811865475,
-          -6.494670421766199e-16
+          0.0,
+          -6.2132034394294
         ],
         [
-          1.0,
           0.0,
-          6.123233995736766e-17,
-          7.347880794884119e-16
+          0.0,
+          1.0,
+          12.0
         ],
         [
           0.0,
@@ -316,13 +316,13 @@
         ]
       ],
       "bounds_mm": [
-        29.698484809834994,
-        29.698484809834994,
-        30.0
+        42.42640687119285,
+        27.72792205752488,
+        13.400001525878906
       ],
-      "downward_area_mm2": 122.32427388589772,
-      "bed_contact_area_mm2": 215.33936408305755,
-      "supports_required": true,
+      "downward_area_mm2": 0.0,
+      "bed_contact_area_mm2": 637.5952119647759,
+      "supports_required": false,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         340,
@@ -331,26 +331,26 @@
     },
     {
       "id": "FIT09",
-      "source": "models/fit-check/FIT09-foot-upper.stl",
-      "sha256": "87c0ccb1419e773d1752fa0e6758b01cde65e37190bc6d2860516c69603d8e84",
+      "source": "models/fit-check/FIT09-seat-upper.stl",
+      "sha256": "bd87bba463e73a9dbb292a2307f60914f2ddaa73ef86cb278b3f25e96ce1f728",
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
-          -0.7071067811865475,
-          -0.7071067811865476,
-          29.698484809834994
-        ],
-        [
-          4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          8.48528137423857
+          0.0,
+          21.213203435596423
         ],
         [
-          1.0,
+          0.7071067811865475,
+          0.7071067811865476,
           0.0,
-          6.123233995736766e-17,
+          -6.2132034394294005
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
           -0.0
         ],
         [
@@ -361,12 +361,12 @@
         ]
       ],
       "bounds_mm": [
-        29.698484809834994,
-        29.698484809834994,
-        30.0
+        42.42640687119285,
+        36.21320343176345,
+        12.0
       ],
-      "downward_area_mm2": 118.26540381453364,
-      "bed_contact_area_mm2": 215.33936408305755,
+      "downward_area_mm2": 164.0143797091623,
+      "bed_contact_area_mm2": 720.0651695641205,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -389,33 +389,33 @@
   "preset_directory": "print-profiles/h2s/presets",
   "model_source_hashes": {
     "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
-    "src/overstack/base.py": "0e8d8120fdb43e5a110e0bcbca987c38573b5c8d22d001e409e01f5158625dd5",
-    "src/overstack/compact.py": "6fedac49ae13c5fc8d4668edc016aaaf0a909318c75f3cd63e06e36d6971adf3",
-    "src/overstack/corner_pins.py": "9a618cbda61a1c3f8e8fa3caf43f9e2441968d5238549b0fc1dcb6edd441bc7c",
+    "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
+    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
     "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
     "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
-    "src/overstack/ht_top.py": "f308ca8ce39127dde008f3e1088c69728918a4b7a3b7046636ea274199eaf75e",
+    "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
     "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
     "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
-    "src/overstack/pegboard.py": "555afad1eb28b6ee9641e4c10caabd3fb8625c2b0c1e66449f5d8a4ddb4b4df7",
+    "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
     "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
+    "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
     "src/overstack/storage.py": "7277cfd2cf872006b84bf56fbc19ff00fb9e087838dac00b9bb10515857eee30",
     "src/overstack/structure.py": "f337da75356151d47c9314a39ce1b58edc2f8488d90b1166c11b89595c2557df",
-    "src/overstack/surfaces.py": "86fadb7d9574017b2568303bc9d46de54a1955130eb09195942274b050eb7a7d",
-    "tools/ht_layers.py": "d0f1097aad34b8b8889326360a412c3832687ef9e7e2c640bd20c055053ddc86",
-    "tools/package.py": "dc7e14966cf505bfea330df5f3b6dcfbbe216c0739364199e79e918f8ddaaa69",
-    "tools/build.py": "a00957e0f0be25ffb586e02d9e3aa3d0fe6b339d16f3ace6dd047a49813f4d33",
-    "tools/build_variants.py": "d732c069336e4e66188722d89cbc689ea097f37b5c1f2eb543ca5f01485e34d1",
-    "tools/build_fit_checks.py": "a01b4a9587a6cb6333d0756f00b299f184c52cfe945e46fcfb02759b7669271f",
-    "tools/build_small_bed.py": "5834e254c4aadeab1aa33e6e360e74348063c96ba6b061ed72a9fe80363bba48"
+    "src/overstack/surfaces.py": "4fa162276988d324f2347494743311dafcc44636dcf1b37dd426704e55de348a",
+    "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
+    "tools/package.py": "06095ecfdc9dc674cd380564db94cb399b1dcd4a38d53e3febb297707abc49da",
+    "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
+    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
+    "tools/build_small_bed.py": "61574f19b434c3f5fa7b12823409b23f9b2ea2bddd3bde54935967cecba7824e"
   },
   "layout_source_hashes": {
-    "tools/print_layout.py": "744706c571752eb94f166588792c13189eeb9e02e505aefe10ef62549af8394c",
-    "tools/build_print_profiles.py": "5bb2cb1c4b5b8f314efb02adcd3d557ce5ee285e70828410c055588fc91c4cae"
+    "tools/print_layout.py": "084555f552e50dcbeffa45d956c0beee7b1b731585d518f756fe84d8377c0abe",
+    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
   },
   "validation_source": {
     "file": "models/ams2pro/printing.json",
-    "sha256": "a9c9fef3548f22d9c569a2d734d60c065e638fc383270b5997f369eb9deb3c1e"
+    "sha256": "3102015664fc5c4337939de53cd8edf895768acac1567148b16a34190635c559"
   },
   "preset_hashes": {
     "printer.json": "e9120effd45e6f26e9a962e37aae4ad04cd7683fc632c293bb11547ae93aa91d",
@@ -443,12 +443,12 @@
         "FIT05-FIT05-key-lower",
         "FIT06-FIT06-key-upper",
         "FIT07-FIT07-key",
-        "FIT08-FIT08-foot-lower",
-        "FIT09-FIT09-foot-upper"
+        "FIT08-FIT08-seat-lower",
+        "FIT09-FIT09-seat-upper"
       ]
     }
   ],
-  "project_sha256": "286f5866b7591ec29a59170117ff21ef765899107b078a9c1dca6974772b19e1",
+  "project_sha256": "7f0f5f27beb3fc045e79e0382eb97c3dd87769ecdafc63c7677b126174ba0a35",
   "slice_exit_code": 0,
   "gcode_files": [
     "Metadata/plate_1.gcode"

@@ -8,10 +8,10 @@ parser=argparse.ArgumentParser();parser.add_argument('--group',choices=['256','h
 printers=[key for key,t in TARGETS.items() if not group_filter or t['group']==group_filter]
 for flags in ([['--printer',key] for key in printers] if group_filter else [[]]):
  subprocess.run([sys.executable,str(ROOT/'tools/check_print_profiles.py'),*flags],check=True)
-files=[ROOT/'LICENSE',ROOT/'docs/drawer-repair.md',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/corner-dowel-section.png',P/'README.md',*sorted(P.glob('**/presets/*.json')),*(ROOT/'models/fit-check').glob('*')];lines=['# 配置索引 / Profile index','','所有项目尚未实物验收，不可标记为 MakerWorld 已验证配置。 / None is physically validated.','',
+files=[ROOT/'LICENSE',ROOT/'docs/drawer-repair.md',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/stack-seat-section.png',P/'README.md',*sorted(P.glob('**/presets/*.json')),*(ROOT/'models/fit-check').glob('*')];lines=['# 配置索引 / Profile index','','所有项目尚未实物验收，不可标记为 MakerWorld 已验证配置。 / None is physically validated.','',
  '小于 256 × 256 mm 的打印板不支持，不提供小板工程。 / Beds smaller than 256 × 256 mm are unsupported; no small-bed projects are provided.',''];records=[]
 files.append(ROOT/REAR_LOCK_FILE)
-small_files={ROOT/'docs/256-printing.md',ROOT/'docs/images/corner-dowel-section.png'}
+small_files={ROOT/'docs/256-printing.md',ROOT/'docs/images/stack-seat-section.png'}
 small_files.update(p for p in (ROOT/'models/256').rglob('*') if p.is_file())
 for bom in (ROOT/'models/256').glob('*/*/parts.json'):
  small_files.update(ROOT/r['file'] for r in json.loads(bom.read_text()))
@@ -26,11 +26,13 @@ for p in paths:
   current_group=group;lines += ['## '+{'256':'256 mm · X2D / P2S','h-series':'H 系列大板 / H-series · H2S / H2C / H3C'}[group],'','| Printer | Profile | Status | Plates | Estimated hours | PETG g |','| --- | --- | --- | ---: | ---: | ---: |']
  readme=[f"# {r['profile']}",'',f"Status: **{r['status']}**",'',
      r['printer'].replace('Bambu Lab ','')+' · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm', '',
-     {'replacement':'HT 侧替换件 / HT-side replacement','common':'洞洞板端框 / Pegboard ends','compatibility':'旧 HT 顶件过渡端框 / Legacy HT-top end','fit-check':'试配小件 / Fit specimens'}.get(r['profile'].split('/')[0],'普通端框 / Plain ends'),'',
+     {'replacement':'HT 侧替换件 / HT-side replacement','common':'洞洞板端框 / Pegboard ends','fit-check':'试配小件 / Fit specimens'}.get(r['profile'].split('/')[0],'普通端框 / Plain ends'),'',
      '尚未实物试装、测试承重或上传 MakerWorld。 / Not physically validated or published to MakerWorld.','']
  if r['profile'] in ('fit-check/ht-top','replacement/ht-top-right'):
   readme+=['旧 F02 的 PETG Matte 实打遇到支撑难拆，层间定位脚和圆角有缝。请选择与耗材匹配的工程或预设。','',
            'The original matte PETG print had stuck supports and gaps at the stacking foot and corners. Choose the project or filament preset for your spool.','']
+ if group=='h-series' and any('end_left' in part['source'] for part in r['parts']):
+  readme+=['端框底面贴板，45° 凹口朝上。 / Print the end frames on their flat bases with the recessed seats facing up.','']
  if group=='256':
   matte=json.loads((p.parent/'matte-slice.json').read_text());matte_project=p.parent/matte['project_file']
   assert matte['project_sha256']==hashlib.sha256(matte_project.read_bytes()).hexdigest() and matte['base_project_sha256']==r['project_sha256']
@@ -39,19 +41,19 @@ for p in paths:
              f"Matte · {matte['metrics']['plate_count']} 盘 / plates · {matte['metrics']['hours']:.2f} h · {matte['metrics']['total_g']:.2f} g · 支撑 / support {matte['metrics']['support_g']:.2f} g",'']
   if r['profile'].startswith(('ams2pro/','ams2pro-ht/')):
    readme+=['同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.','']
-  if r['profile']=='fit-check/front-pin':
-   readme+=['把短圆销 P3 放入下层 P1，再落下顶件前角 P2。翻转圆销再试一次。 / Put P3 into P1, lower P2 and repeat with the pin flipped.','']
-  if r['profile'].startswith('compatibility/'):
-   readme+=['这对前后段合成一只右端框，用于上方保留旧弧脚、下方连接新版圆孔。 / Join the two sections into one right end for an older curved upper foot on a new round-pin stack.','']
- if any(part.get('print_file')==REAR_LOCK_FILE for part in r['parts']) or r['profile'].startswith(('common/','compatibility/')):
+  if r['profile']=='fit-check/stack-seat':
+   readme+=['将 P2 放入 P1 的凹口，轻推检查两个方向的游隙，再竖直提起。 / Set P2 into P1. Check the play in both directions and lift it straight out.','']
+ if any(part.get('print_file')==REAR_LOCK_FILE for part in r['parts']) or r['profile'].startswith(('common/',)):
   link=posixpath.relpath(REAR_LOCK_FILE,str(p.parent.relative_to(ROOT)))
   readme+=[f'每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL]({link})','']
  if r['profile']=='fit-check/ht-top':
-  readme+=['把 HT04 圆销放入下层 HT01，再放上 HT02，从后方水平推入通用蝴蝶锁片 HT03。检查锁槽顶面、外圆角及能否徒手退出。HT05 与 HT06 竖直合拢，检查新接缝。','',
-           'Place HT04 in the lower HT01 hole, then lower HT02 onto it and slide the common HT03 bowtie in from the rear, either end up. Inspect the pocket roof and round corner, then withdraw the key by hand. Lower HT05 into HT06 to test the rail joint.','']
+  readme+=['将 HT02 的斜边放入 HT01，再从后方插入 HT03。HT05、HT06 用于试外轨拼缝。 / Lower HT02 into HT01 and slide HT03 in from behind. Use HT05 and HT06 to test the outer rail seam.','']
+ if r['profile']=='fit-check/ht-rails':
+  readme+=['HT05 配 HT06 试外轨，HT07 配 HT08 试内轨。竖直合拢，轻推直边贴合，再轻拉检查游隙。正式件使用同版 F02、F05。','',
+           'Lower HT05 into HT06 for the outer rail and HT07 into HT08 for the inner rail. Press the faces together on a flat surface, then pull gently to check play. Use a matching F02 and F05 for the full top.','']
  if r['profile']=='replacement/ht-top-right':
-  readme+=['F02、F05 平放打印，F06、F07 为相同的圆柱销，任一端贴板。将前后段的两处燕尾竖直合拢，再把圆销放入下层右侧前后孔。F03、F04 都是同一片蝴蝶锁片。右侧用其中一片，大面贴板打印，装好后从后面水平推入 F05。','',
-           'Print F02 and F05 flat and the identical F06 and F07 dowels on end. Join both dovetails vertically and place the dowels in the holes of the lower frame. F03 and F04 are identical bowties. Print either on its broad face and slide it into F05 from the rear.','']
+  readme+=['F02、F05 平放打印，竖直合拢两处 T 形榫。把整块顶件放入下层的 45° 凹口，从后方插入 F04。','',
+           'Print F02 and F05 flat and lower their T-heads together. Seat the top in the recessed frame, then insert F04 from the rear.','']
  if r['status']=='sliced_not_printed':
   for plate in ET.parse(p.parent/'slice-info.xml').findall('plate'):
    m={x.get('key'):x.get('value') for x in plate.findall('metadata')};hours+=float(m['prediction'])/3600;weight+=float(m['weight'])
@@ -117,15 +119,21 @@ for group,section in zip(dict.fromkeys(TARGETS[key]['group'] for key in printers
    selected.append(p)
  bundle('overstack-print-profiles-'+group+'.zip',set(selected)|(small_files if group=='256' else set()),intro+'## '+section)
 
-# Small downloads for testing the reported corner or replacing only the old F02.
-for slug,profile,title in [('front-pin','fit-check/front-pin','F06 前角圆销试印 / Front dowel fit test'),
+# Separate the corner trials, rail coupons and matching HT-side replacement parts.
+for slug,profile,title in [('stack-seat','fit-check/stack-seat','45° 前角凹座 / Front seat test'),
+                           ('rails','fit-check/ht-rails','HT 前后段拼缝试印 / Rail seam test'),
                            ('fit','fit-check/ht-top','HT 后角试印 / HT rear corner test'),
-                           ('right','replacement/ht-top-right','HT 侧五件替换套 / HT-side replacement')]:
- if group_filter and (group_filter!='256' or slug!='front-pin'):continue
- selected=[ROOT/'LICENSE',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/corner-dowel-section.png']
- if slug!='front-pin':selected.append(ROOT/REAR_LOCK_FILE)
- guide=[f'# {title}','','选自己的机型，在 Bambu Studio 内换成这卷 PETG Matte 的材料预设后切片。',
-        'Choose your printer, select the preset for your matte spool and reslice in Bambu Studio.','']
+                           ('right','replacement/ht-top-right','HT 侧三件替换套 / HT-side replacement')]:
+ if group_filter and (group_filter!='256' or slug!='stack-seat'):continue
+ selected=[ROOT/'LICENSE',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/stack-seat-section.png']
+ if slug=='stack-seat':selected.append(ROOT/'models/256/fit-check/stack-seat/layer-assembly.glb')
+ if slug in ('fit','right'):selected.append(ROOT/REAR_LOCK_FILE)
+ if slug=='rails':selected.append(ROOT/'models/fit-check/ht-rail-parts.json')
+ guide=[f'# {title}','','按机型和耗材打开对应的 Bambu Studio 工程。 / Open the Bambu Studio project for your printer and filament.','']
+ if slug=='stack-seat':
+  guide+=['P1 和 P2 同盘打印。将 P2 的斜底边放进 P1 的凹座，轻推检查游隙。 / Print P1 and P2 together. Lower P2 into P1 and check the play.','']
+ else:
+  guide+=['H 系列使用 PETG Matte 时，先选择对应材料预设再切片。 / For matte PETG on an H-series printer, select the matching filament preset before slicing.','']
  for printer in TARGETS:
   folder=P/printer/profile
   if not folder.is_dir():continue
@@ -133,7 +141,7 @@ for slug,profile,title in [('front-pin','fit-check/front-pin','F06 前角圆销�
   manifest=json.loads((folder/'manifest.json').read_text())
   selected.extend(ROOT/part['source'] for part in manifest['parts'])
   project=(folder/manifest['project_file']).relative_to(ROOT)
-  guide.append(f'- [{printer.upper()} · Bambu Studio]({project})')
+  guide.append(f'- [{printer.upper()} · PETG Basic]({project})')
   if TARGETS[printer]['group']=='256':
    matte=json.loads((folder/'matte-slice.json').read_text())
    guide.append(f"- [{printer.upper()} · PETG Matte]({(folder/matte['project_file']).relative_to(ROOT)})")

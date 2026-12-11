@@ -10,7 +10,7 @@ X2D · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](x2d-04-petg-matte.3mf)
 
-Matte · 1 盘 / plates · 8.93 h · 294.67 g · 支撑 / support 0.74 g
+Matte · 1 盘 / plates · 9.26 h · 300.22 g · 支撑 / support 0.73 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,16 +20,16 @@ Matte · 1 盘 / plates · 8.93 h · 294.67 g · 支撑 / support 0.74 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 2 | 1 |
-| Estimated hours | 11.463 | 8.509 |
-| PETG g | 269.24 | 268.86 |
-| Support extrusion g | 1.624 | 0.672 |
+| Plates | 1 | 1 |
+| Estimated hours | 8.508 | 8.837 |
+| PETG g | 268.85 | 273.92 |
+| Support extrusion g | 0.672 | 0.671 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](x2d-04-petg.3mf)
 
-预计 / Estimate: 8.5 h · 268.9 g PETG
+预计 / Estimate: 8.8 h · 273.9 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |

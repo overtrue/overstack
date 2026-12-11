@@ -2,7 +2,7 @@
   {
     "id": "HT01",
     "file": "models/fit-check/HT01-lower-corner.stl",
-    "sha256": "49a2f3ee50e43e7c493c0000ba296e30b25236ee353276c8251896b4b1308a48",
+    "sha256": "8e3515b50352cec790c544ad27ab13f22e8c7dd8c24e95763473494a8791e00b",
     "print_rotation": [
       [
         1.0,
@@ -24,7 +24,7 @@
   {
     "id": "HT02",
     "file": "models/fit-check/HT02-upper-corner.stl",
-    "sha256": "677c39deff7978b99c152d9d126b0653989480e41198e4fb5c48a743edfc5215",
+    "sha256": "4203d344b6a999b61426fdbfdf151269591d9fd640415978949ac949c80ce589",
     "print_rotation": [
       [
         1.0,
@@ -67,31 +67,9 @@
     "print_file": "models/common/rear-lock.stl"
   },
   {
-    "id": "HT04",
-    "file": "models/fit-check/HT04-rear-foot.stl",
-    "sha256": "d9def5a449cd2c5e8c8119b09e5eee51f515395827142297ceed8afda40e8dca",
-    "print_rotation": [
-      [
-        1.0,
-        0.0,
-        0.0
-      ],
-      [
-        0.0,
-        1.0,
-        0.0
-      ],
-      [
-        0.0,
-        0.0,
-        1.0
-      ]
-    ]
-  },
-  {
     "id": "HT05",
     "file": "models/fit-check/HT05-front-joint.stl",
-    "sha256": "45ca6b9bb697b29be57a25c625efce08fc0205c018bf5e908ebf964828014d0b",
+    "sha256": "5d84e0bab966fd0ed39e3aa54bc95e6dd1d6845b038b880e3a602f035fe9097d",
     "print_rotation": [
       [
         1.0,
@@ -113,7 +91,7 @@
   {
     "id": "HT06",
     "file": "models/fit-check/HT06-rear-joint.stl",
-    "sha256": "33d90e0fd3cfce7af88b1913265c6f3e0354f9f0d65b6acb6d20c2a047f2f940",
+    "sha256": "35625f79850f94c1e71f02aa3208107293ca726cad2d2170ef9e9249d322fe10",
     "print_rotation": [
       [
         1.0,

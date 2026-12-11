@@ -9,7 +9,7 @@ from geometry import cut,move,np,overlap,trimesh
 from ht_layers import LAYERS
 from layer_locks import REAR_LOCK_FILE
 from print_profile_targets import TARGETS
-from verify_front_pin_slices import paths
+from verify_stack_seat_slices import paths
 
 
 @cache
@@ -122,15 +122,11 @@ if __name__=='__main__':
                 end=move(mesh(f'models/common/end_{side}_{h}_pegboard.stl'),[width-495 if side=='right' else 0,0,0])
                 socket([end],x,0,True)
                 socket([end],x,h,False)
-        adapter=json.loads((small/f'compatibility/ht-right-{h}/parts.json').read_text())
-        parts=[mesh(r['file']) for r in adapter]
-        socket(parts,457,0,True)
-        socket(parts,457,h,False)
     for profile,x,lower,upper in [('fit-check/interfaces',38,'FIT05','FIT06'),('fit-check/ht-top',457,'HT01','HT02')]:
         pieces={r['id']:mesh(r['file']) for r in large[profile]}
         socket([pieces[lower]],x,0,False)
         socket([pieces[upper]],x,0,True)
-    print('PASS: one reversible bowtie, 10 layers on both bed sizes, both pegboard heights and widths, both transition ends and both fit sets')
+    print('PASS: one reversible bowtie, 10 layers on both bed sizes, both pegboard heights and widths, both fit sets')
     if '--slices' in sys.argv:
         totals=np.sum([check_slices(p) for p in sorted((ROOT/'print-profiles').rglob('manifest.json'))],axis=0)
         print(f'PASS: {totals[0]} sliced projects, {totals[1]} flat rear keys with outer walls and no support contact')

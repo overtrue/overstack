@@ -1,0 +1,24 @@
+{
+  "printer": "Bambu Lab X2D",
+  "project_sha256": "ccd50dd52ff50cdddaae00c59e0031169a56e5c6977d2083ece8e4140dd44701",
+  "sliced_archive_sha256": "e48ef75043782d57cb3fd48da751eb4358e076cfbdc95511649d5d8940127a45",
+  "plates": [
+    {
+      "file": "Metadata/plate_1.gcode",
+      "sha256": "2ecb6b3f9a400dc02a59ddfd7d911d1981f49a76ba284ab0d85bab390dac7e61",
+      "bbox_xy_mm": [
+        0.7075800000000001,
+        0.70757,
+        62.792440000000006,
+        31.39242
+      ],
+      "first_extruder": 0,
+      "printer_model": "Bambu Lab X2D",
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4,0.4",
+      "nozzle_temperature": "250",
+      "bed_temperature": "70",
+      "filament_map": "1"
+    }
+  ]
+}

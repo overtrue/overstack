@@ -10,7 +10,7 @@ P2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](p2s-04-petg-matte.3mf)
 
-Matte · 2 盘 / plates · 25.39 h · 877.16 g · 支撑 / support 16.36 g
+Matte · 2 盘 / plates · 24.55 h · 855.34 g · 支撑 / support 9.22 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,18 +20,18 @@ Matte · 2 盘 / plates · 25.39 h · 877.16 g · 支撑 / support 16.36 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 5 | 2 |
-| Estimated hours | 32.904 | 24.306 |
-| PETG g | 832.51 | 800.33 |
-| Support extrusion g | 117.336 | 14.931 |
+| Plates | 2 | 2 |
+| Estimated hours | 24.306 | 23.618 |
+| PETG g | 800.32 | 780.42 |
+| Support extrusion g | 14.931 | 8.417 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](p2s-04-petg.3mf)
 
-预计 / Estimate: 24.3 h · 800.3 g PETG
+预计 / Estimate: 23.6 h · 780.4 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 A03, A04, A02b, A01b, A02a, KEY-left, KEY-right | ![Plate 1](plate_1.png) |
-| 2 | 02 A01a, A05a, A05b, A06a, A06b | ![Plate 2](plate_2.png) |
+| 1 | 01 A03, A04, A05a, A06a, A02b, KEY-left, KEY-right | ![Plate 1](plate_1.png) |
+| 2 | 02 A05b, A06b, A01b, A02a, A01a | ![Plate 2](plate_2.png) |

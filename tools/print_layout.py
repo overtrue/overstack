@@ -53,7 +53,7 @@ def orient_for_area(mesh,area,height,preferred_yaw=None,rotation=None):
 
 
 def top_footprints(mesh,brim):
-    """The open frame can share its plate with keys and feet in its cutouts."""
+    """The open frame can share its plate with the rear keys in its cutouts."""
     faces=mesh.triangles[:,:,:2]
     outline=union_all(polygons(faces[mesh.face_normals[:,2]>.001]),grid_size=.001)
     bed=outline.simplify(.04).buffer(brim+.55)

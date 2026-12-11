@@ -10,7 +10,7 @@ P2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](p2s-04-petg-matte.3mf)
 
-Matte · 1 盘 / plates · 17.65 h · 594.34 g · 支撑 / support 14.21 g
+Matte · 2 盘 / plates · 16.77 h · 572.96 g · 支撑 / support 7.43 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,17 +20,18 @@ Matte · 1 盘 / plates · 17.65 h · 594.34 g · 支撑 / support 14.21 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 4 | 1 |
-| Estimated hours | 21.04 | 16.944 |
-| PETG g | 540.15 | 542.28 |
-| Support extrusion g | 60.7 | 12.969 |
+| Plates | 1 | 2 |
+| Estimated hours | 16.943 | 16.109 |
+| PETG g | 542.27 | 522.78 |
+| Support extrusion g | 12.969 | 6.78 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](p2s-04-petg.3mf)
 
-预计 / Estimate: 16.9 h · 542.3 g PETG
+预计 / Estimate: 16.1 h · 522.8 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 NA05J, NA07J, NA01a, NA01b, NA02a, NA02b, NA04b, NA03b, NA04a, NA03a, KEY-left, KEY-right | ![Plate 1](plate_1.png) |
+| 1 | 01 NA05J, NA07J, NA01a, NA01b, NA04b, NA03b, NA04a, NA03a, KEY-left, KEY-right | ![Plate 1](plate_1.png) |
+| 2 | 02 NA02a, NA02b | ![Plate 2](plate_2.png) |

@@ -133,7 +133,7 @@
   },
   {
     "id": "Sa",
-    "source_sha256": "3cf31b3c3fa62776aa552f94f7b6f4eabcebe8088514415250bbfde31c2a2595",
+    "source_sha256": "de0b78ae57241da86b44d752690b3d23c50de154295d7b20c14a3531b7a6747e",
     "assembly_to_print": [
       [
         1.0,
@@ -143,30 +143,32 @@
       ],
       [
         0.0,
-        6.123233995736766e-17,
-        -1.0,
-        17.999999999999993
-      ],
-      [
-        0.0,
         1.0,
-        6.123233995736766e-17,
+        0.0,
         -133.0
       ],
       [
         0.0,
         0.0,
+        1.0,
+        -0.0
+      ],
+      [
+        0.0,
+        0.0,
         0.0,
         1.0
       ]
     ],
     "status": "ok",
     "errors": [],
-    "warnings": []
+    "warnings": [
+      "printing.overhang_angle"
+    ]
   },
   {
     "id": "Sb",
-    "source_sha256": "092f52e90db8a3cd2948d7e3a1e65ce9e0946d04c3b4e6a6b98ea5907b265ba8",
+    "source_sha256": "dd47d33b9177962dac96cc2a4cea63e312d6c0e2adf787d7160f9d9f286a37f3",
     "assembly_to_print": [
       [
         1.0,
@@ -176,15 +178,15 @@
       ],
       [
         0.0,
-        6.123233995736766e-17,
         1.0,
-        -8.805210672735741e-15
+        0.0,
+        -143.8000030517578
       ],
       [
         0.0,
-        -1.0,
-        6.123233995736766e-17,
-        158.0
+        0.0,
+        1.0,
+        -0.0
       ],
       [
         0.0,
@@ -195,11 +197,13 @@
     ],
     "status": "ok",
     "errors": [],
-    "warnings": []
+    "warnings": [
+      "printing.overhang_angle"
+    ]
   },
   {
     "id": "HT01",
-    "source_sha256": "49a2f3ee50e43e7c493c0000ba296e30b25236ee353276c8251896b4b1308a48",
+    "source_sha256": "8e3515b50352cec790c544ad27ab13f22e8c7dd8c24e95763473494a8791e00b",
     "assembly_to_print": [
       [
         1.0,
@@ -232,7 +236,7 @@
   },
   {
     "id": "HT02",
-    "source_sha256": "677c39deff7978b99c152d9d126b0653989480e41198e4fb5c48a743edfc5215",
+    "source_sha256": "4203d344b6a999b61426fdbfdf151269591d9fd640415978949ac949c80ce589",
     "assembly_to_print": [
       [
         1.0,
@@ -262,40 +266,8 @@
     "status": "ok",
     "errors": [],
     "warnings": [
-      "printing.bridge_length"
+      "printing.bridge_length",
+      "printing.overhang_angle"
     ]
-  },
-  {
-    "id": "HT04",
-    "source_sha256": "d9def5a449cd2c5e8c8119b09e5eee51f515395827142297ceed8afda40e8dca",
-    "assembly_to_print": [
-      [
-        1.0,
-        0.0,
-        0.0,
-        -482.3033142089844
-      ],
-      [
-        0.0,
-        1.0,
-        0.0,
-        -274.3033142089844
-      ],
-      [
-        0.0,
-        0.0,
-        1.0,
-        3.0
-      ],
-      [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "errors": [],
-    "warnings": []
   }
 ]

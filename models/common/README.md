@@ -2,9 +2,9 @@
 
 ![Plain and pegboard ends](preview.png)
 
-端框有 40 mm 和 60 mm 两种高度，两个宽度共用。端框按左右侧选择，普通版与洞洞板版可以单侧替换。
+端框有 40 mm 和 60 mm 两种层高，两个宽度共用。端框按左右侧选择，普通版与洞洞板版可以单侧替换。把上层底边放入下层 1.4 mm 深的 45° 凹座，两侧平面贴合后装尾锁。升级旧圆销版时，接缝上下两件都要换成斜面版。
 
-Both widths use the same 40 mm and 60 mm end frames. Choose the frame for the matching side. Either side can use a plain or pegboard frame.
+Both widths use the same 40 mm and 60 mm end frames. Choose a plain or pegboard frame for each side. Lower the upper part into the 1.4 mm deep, 45° seats and fit the rear keys once the flat faces meet. When upgrading a round-pin joint, replace both mating parts.
 
 | Height | Side | Plain | Pegboard |
 | --- | --- | --- | --- |
@@ -13,7 +13,7 @@ Both widths use the same 40 mm and 60 mm end frames. Choose the frame for the ma
 | 60 mm | left | [STL](end_left_60_plain.stl) | [STL](end_left_60_pegboard.stl) |
 | 60 mm | right | [STL](end_right_60_plain.stl) | [STL](end_right_60_pegboard.stl) |
 
-两种宽度的抽屉层、板架层和顶件都用同款尾部蝴蝶锁片，普通端框、洞洞板和过渡端框也通用。每道接缝打印两片，左右各插一片，上下可翻转。STL 已大面朝下，尺寸为 12 × 16 × 5.3 mm。
+两种宽度的抽屉层、板架层和顶件都用同款尾部蝴蝶锁片，普通端框和洞洞板端框也通用。每道接缝打印两片，左右各插一片，上下可翻转。STL 已大面朝下，尺寸为 12 × 16 × 5.3 mm。
 
 All drawer layers, plate racks and device tops share one rear bowtie across both widths and end styles. Print two per seam and slide one into each side, either end up. The 12 × 16 × 5.3 mm spare is already flat on its broad face. [通用尾部锁片 STL / Rear key STL](rear-lock.stl)
 
@@ -36,9 +36,9 @@ All drawer layers, plate racks and device tops share one rear bowtie across both
 
 ![连续直列孔阵 / Continuous straight grid](../../docs/images/common-grid-alignment.png)
 
-图中从下到上为 40 + 60 + 40 mm。两种层高均为 20 mm 的整数倍，首末排孔中心距层边均为 10 mm，因此任意换序或重复堆叠都能保持同列对齐、跨缝孔距 20 mm。四角、底脚、燕尾和后锁片连接区保持不变。
+图中从下到上为 40 + 60 + 40 mm。两种层高均为 20 mm 的整数倍，首末排孔中心距层边均为 10 mm，因此任意换序或重复堆叠都能保持同列对齐、跨缝孔距 20 mm。上下层的 45° 斜边沿两侧绕过前后圆角。
 
-Bottom to top: 40 + 60 + 40 mm. Both heights are multiples of 20 mm, with the first and last row centres 10 mm from each edge. Any ordering or repetition keeps columns aligned and row spacing at 20 mm across seams. Corner feet, dovetails and rear-key interfaces are unchanged.
+Bottom to top: 40 + 60 + 40 mm. Both heights are multiples of 20 mm, with the first and last row centres 10 mm from each edge. Any ordering or repetition keeps columns aligned and row spacing at 20 mm across seams. The 45° seating edges follow both sides and turn around the front and rear corners.
 
 这是自定义直列孔阵，保留 5 × 15 mm 长圆孔，但不承诺完整兼容 SKÅDIS。先打印新版试配板，检查实际挂钩的插入、下挂、卸出和板厚配合。孔阵连续不代表跨缝挂载或承重已验证；挂件仍应固定在单个端框内。
 

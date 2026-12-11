@@ -1,0 +1,210 @@
+[
+  {
+    "id": "HT05",
+    "source_sha256": "5d84e0bab966fd0ed39e3aa54bc95e6dd1d6845b038b880e3a602f035fe9097d",
+    "status": "ok",
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "172.317, 150.717, 1.6",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "2.63 mm2 (0.1% of the surface) faces down at under 45 deg from horizontal, off the plate, 4 triangles: printing.overhang_angle judges each",
+        "location": "172.32, 150.72, 1.6",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "HT06",
+    "source_sha256": "35625f79850f94c1e71f02aa3208107293ca726cad2d2170ef9e9249d322fe10",
+    "status": "ok",
+    "findings": [
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 8.54e-07 deg is under the 45 deg recommended minimum",
+        "location": "172.317, 166.142, 1.6",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 8.54e-07,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "6.05 mm2 (0.3% of the surface) faces down at under 45 deg from horizontal, off the plate, 4 triangles: printing.overhang_angle judges each",
+        "location": "172.32, 166.14, 1.6",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "HT07",
+    "source_sha256": "a611783c4a18a143b054b5fc1203511de651388173e830700fe5631c8528fa5c",
+    "status": "ok",
+    "findings": [
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ]
+  },
+  {
+    "id": "HT08",
+    "source_sha256": "fd6d9ef41a2931a9a967d1bd89e1bc16565afbe23beac84721f0e7eef7da3f3e",
+    "status": "ok",
+    "findings": [
+      {
+        "severity": "info",
+        "code": "families_not_measured",
+        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
+        "location": "rules",
+        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "rules_general",
+        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
+        "location": "rules",
+        "hint": "for a named shop, compare the measurements with its own published limits",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      }
+    ]
+  }
+]

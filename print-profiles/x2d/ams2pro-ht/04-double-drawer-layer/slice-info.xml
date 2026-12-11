@@ -11,10 +11,10 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4,0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="57834"/>
-    <metadata key="weight" value="533.83"/>
+    <metadata key="prediction" value="55862"/>
+    <metadata key="weight" value="513.50"/>
     <metadata key="pause_count" value="0"/>
-    <metadata key="first_layer_time" value="-0.000000"/>
+    <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
     <metadata key="support_used" value="true"/>
     <metadata key="label_object_enabled" value="true"/>
@@ -26,14 +26,13 @@
     <metadata key="limit_filament_maps" value="2"/>
     <object identify_id="365" name="D12-D12-2drawers_side_left_1" skipped="false" />
     <object identify_id="366" name="D13-D13-2drawers_side_right_1" skipped="false" />
-    <object identify_id="367" name="D06-D06-2drawers_front_beam_1_1" skipped="false" />
-    <object identify_id="368" name="D04a-D04a_1" skipped="false" />
-    <object identify_id="369" name="D04b-D04b_1" skipped="false" />
-    <object identify_id="370" name="D01a-D01a_1" skipped="false" />
-    <object identify_id="371" name="D01b-D01b_1" skipped="false" />
-    <object identify_id="372" name="D10-D10-2drawers_seam_2_False_layer_lock_1" skipped="false" />
-    <object identify_id="373" name="D11-D11-2drawers_seam_2_True_layer_lock_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="177.55" used_g="533.83" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <object identify_id="367" name="D04a-D04a_1" skipped="false" />
+    <object identify_id="368" name="D05a-D05a_1" skipped="false" />
+    <object identify_id="369" name="D01a-D01a_1" skipped="false" />
+    <object identify_id="370" name="D01b-D01b_1" skipped="false" />
+    <object identify_id="371" name="D10-D10-2drawers_seam_2_False_layer_lock_1" skipped="false" />
+    <object identify_id="372" name="D11-D11-2drawers_seam_2_True_layer_lock_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="170.79" used_g="513.50" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
       <layer_filament_list filament_list="0" layer_ranges="0 746" />
@@ -46,8 +45,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4,0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="40817"/>
-    <metadata key="weight" value="451.08"/>
+    <metadata key="prediction" value="51841"/>
+    <metadata key="weight" value="551.67"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -59,11 +58,12 @@
     <metadata key="multi_nozzle_diameter_mode" value="0"/>
     <metadata key="filament_maps" value="1"/>
     <metadata key="limit_filament_maps" value="2"/>
-    <object identify_id="374" name="D02a-D02a_1" skipped="false" />
-    <object identify_id="375" name="D03a-D03a_1" skipped="false" />
-    <object identify_id="376" name="D02b-D02b_1" skipped="false" />
-    <object identify_id="377" name="D08-D08-2drawers_rear_beam_1_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="150.03" used_g="451.08" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <object identify_id="373" name="D02a-D02a_1" skipped="false" />
+    <object identify_id="374" name="D03a-D03a_1" skipped="false" />
+    <object identify_id="375" name="D02b-D02b_1" skipped="false" />
+    <object identify_id="376" name="D05b-D05b_1" skipped="false" />
+    <object identify_id="377" name="D06-D06-2drawers_front_beam_1_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="183.49" used_g="551.67" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
       <layer_filament_list filament_list="0" layer_ranges="0 726" />
@@ -76,8 +76,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4,0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="39296"/>
-    <metadata key="weight" value="379.74"/>
+    <metadata key="prediction" value="27427"/>
+    <metadata key="weight" value="271.70"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -90,14 +90,40 @@
     <metadata key="filament_maps" value="1"/>
     <metadata key="limit_filament_maps" value="2"/>
     <object identify_id="378" name="D03b-D03b_1" skipped="false" />
-    <object identify_id="379" name="D07-D07-2drawers_front_beam_2_1" skipped="false" />
-    <object identify_id="380" name="D09-D09-2drawers_rear_beam_2_1" skipped="false" />
-    <object identify_id="381" name="D05a-D05a_1" skipped="false" />
-    <object identify_id="382" name="D05b-D05b_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="126.30" used_g="379.74" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <object identify_id="379" name="D04b-D04b_1" skipped="false" />
+    <object identify_id="380" name="D08-D08-2drawers_rear_beam_1_1" skipped="false" />
+    <object identify_id="381" name="D07-D07-2drawers_front_beam_2_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="90.37" used_g="271.70" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
-      <layer_filament_list filament_list="0" layer_ranges="0 746" />
+      <layer_filament_list filament_list="0" layer_ranges="0 675" />
+    </layer_filament_lists>
+  </plate>
+  <plate>
+    <metadata key="index" value="4"/>
+    <metadata key="extruder_type" value="0 1"/>
+    <metadata key="nozzle_volume_type" value="0 0"/>
+    <metadata key="printer_model_id" value=""/>
+    <metadata key="nozzle_diameters" value="0.4,0.4"/>
+    <metadata key="timelapse_type" value="0"/>
+    <metadata key="prediction" value="1778"/>
+    <metadata key="weight" value="16.29"/>
+    <metadata key="pause_count" value="0"/>
+    <metadata key="first_layer_time" value="0.000000"/>
+    <metadata key="outside" value="false"/>
+    <metadata key="support_used" value="true"/>
+    <metadata key="label_object_enabled" value="false"/>
+    <metadata key="support_material_on_wipe_tower" value="false"/>
+    <metadata key="enable_filament_dynamic_map" value="false"/>
+    <metadata key="has_filament_switcher" value="false"/>
+    <metadata key="multi_nozzle_diameter_mode" value="0"/>
+    <metadata key="filament_maps" value="1"/>
+    <metadata key="limit_filament_maps" value="2"/>
+    <object identify_id="382" name="D09-D09-2drawers_rear_beam_2_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="5.42" used_g="16.29" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="false" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
+    <layer_filament_lists>
+      <layer_filament_list filament_list="0" layer_ranges="0 29" />
     </layer_filament_lists>
   </plate>
 </config>

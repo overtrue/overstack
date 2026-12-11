@@ -8,22 +8,24 @@ H3C · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 尚未实物试装、测试承重或上传 MakerWorld。 / Not physically validated or published to MakerWorld.
 
+端框底面贴板，45° 凹口朝上。 / Print the end frames on their flat bases with the recessed seats facing up.
+
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
 
 摆盘切片对比 / Sliced layout comparison:
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 11 | 4 |
-| Estimated hours | 53.691 | 46.514 |
-| PETG g | 1714.15 | 1711.0 |
-| Support extrusion g | 297.179 | 143.51 |
+| Plates | 4 | 4 |
+| Estimated hours | 46.517 | 44.169 |
+| PETG g | 1711.05 | 1688.8 |
+| Support extrusion g | 143.572 | 120.602 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](h3c-04-petg.3mf)
 
-预计 / Estimate: 46.5 h · 1711.0 g PETG
+预计 / Estimate: 44.2 h · 1688.8 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |

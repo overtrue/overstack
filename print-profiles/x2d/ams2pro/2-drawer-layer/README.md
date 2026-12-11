@@ -10,7 +10,7 @@ X2D · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](x2d-04-petg-matte.3mf)
 
-Matte · 3 盘 / plates · 37.87 h · 1375.75 g · 支撑 / support 18.28 g
+Matte · 3 盘 / plates · 37.02 h · 1362.46 g · 支撑 / support 8.99 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,19 +20,19 @@ Matte · 3 盘 / plates · 37.87 h · 1375.75 g · 支撑 / support 18.28 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 7 | 3 |
-| Estimated hours | 49.56 | 35.674 |
-| PETG g | 1392.95 | 1255.25 |
-| Support extrusion g | 215.135 | 16.68 |
+| Plates | 3 | 3 |
+| Estimated hours | 35.674 | 34.877 |
+| PETG g | 1255.23 | 1243.12 |
+| Support extrusion g | 16.68 | 8.201 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](x2d-04-petg.3mf)
 
-预计 / Estimate: 35.7 h · 1255.2 g PETG
+预计 / Estimate: 34.9 h · 1243.1 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 ND03, ND04, ND10a, ND11a, ND05a, ND05b, ND12, ND13 | ![Plate 1](plate_1.png) |
-| 2 | 02 ND06J, ND08J, ND10b, ND01a, ND01b | ![Plate 2](plate_2.png) |
-| 3 | 03 ND11b, ND02a, ND02b | ![Plate 3](plate_3.png) |
+| 1 | 01 ND03, ND04, ND01a, ND02a, ND10a, ND05a, ND05b, ND12, ND13 | ![Plate 1](plate_1.png) |
+| 2 | 02 ND06J, ND08J, ND01b | ![Plate 2](plate_2.png) |
+| 3 | 03 ND02b, ND11a, ND10b, ND11b | ![Plate 3](plate_3.png) |

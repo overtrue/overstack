@@ -1,15 +1,15 @@
 {
   "printer": "Bambu Lab P2S",
-  "project_sha256": "80dc4db3490af3a5757f6b44c7d101a5ed5422d66445e66746d43999406dc69f",
-  "sliced_archive_sha256": "b37a7c559967d8d4939afd2049e1b5bbdc3e8aec89667ab65fee32295c6c0a25",
+  "project_sha256": "2168a2ff2ca5bc770d2416befbecb549971e3c2a80f7366ce991308108377392",
+  "sliced_archive_sha256": "74dec3c5391442c0bd111246b9f4833b553c0fafe588cc1a2e39fe19daab543a",
   "plates": [
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "7e012576e64d2316714c2062e4240a1c57f6d1d4737d9e2ca34d148e63eed8b0",
+      "sha256": "5a6ca1d72d384c98dfbfa93e06ffdcb5412315cb2f7ee591bd6addca5eab57fb",
       "bbox_xy_mm": [
         0.7075800000000001,
         0.7075800000000001,
-        250.39242000000002,
+        252.39242000000002,
         57.39242
       ],
       "first_extruder": 0,

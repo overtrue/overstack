@@ -7,7 +7,7 @@
   "layer_mm": 0.2,
   "end_style": null,
   "studio_version": "02.09.01.70",
-  "source_commit": "2b1f38496f7efa00bf7df5307c426501663ee0a0",
+  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
   "physical_fit": "not_verified",
   "load_test": "not_verified",
   "makerworld_ready": false,
@@ -195,7 +195,7 @@
     {
       "id": "Sa",
       "source": "models/256/fit-check/256-joints/Sa.stl",
-      "sha256": "3cf31b3c3fa62776aa552f94f7b6f4eabcebe8088514415250bbfde31c2a2595",
+      "sha256": "de0b78ae57241da86b44d752690b3d23c50de154295d7b20c14a3531b7a6747e",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -206,15 +206,15 @@
         ],
         [
           0.0,
-          6.123233995736766e-17,
-          -1.0,
-          17.999999999999993
+          1.0,
+          0.0,
+          -133.0
         ],
         [
           0.0,
+          0.0,
           1.0,
-          6.123233995736766e-17,
-          -133.0
+          -0.0
         ],
         [
           0.0,
@@ -225,12 +225,12 @@
       ],
       "bounds_mm": [
         12.0,
-        18.000000000000004,
-        16.5
+        16.5,
+        18.0
       ],
-      "downward_area_mm2": 0.0,
-      "bed_contact_area_mm2": 216.0,
-      "supports_required": false,
+      "downward_area_mm2": 35.99637267832147,
+      "bed_contact_area_mm2": 133.57619491472005,
+      "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         256,
@@ -240,7 +240,7 @@
     {
       "id": "Sb",
       "source": "models/256/fit-check/256-joints/Sb.stl",
-      "sha256": "092f52e90db8a3cd2948d7e3a1e65ce9e0946d04c3b4e6a6b98ea5907b265ba8",
+      "sha256": "dd47d33b9177962dac96cc2a4cea63e312d6c0e2adf787d7160f9d9f286a37f3",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -251,15 +251,15 @@
         ],
         [
           0.0,
-          6.123233995736766e-17,
           1.0,
-          -8.805210672735741e-15
+          0.0,
+          -143.8000030517578
         ],
         [
           0.0,
-          -1.0,
-          6.123233995736766e-17,
-          158.0
+          0.0,
+          1.0,
+          -0.0
         ],
         [
           0.0,
@@ -270,12 +270,12 @@
       ],
       "bounds_mm": [
         12.0,
-        18.000000000000004,
-        14.199996948242188
+        14.199996948242188,
+        18.0
       ],
-      "downward_area_mm2": 0.0,
-      "bed_contact_area_mm2": 216.00000000000006,
-      "supports_required": false,
+      "downward_area_mm2": 36.24417464066282,
+      "bed_contact_area_mm2": 100.93505369652794,
+      "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         256,
@@ -285,7 +285,7 @@
     {
       "id": "HT01",
       "source": "models/fit-check/HT01-lower-corner.stl",
-      "sha256": "49a2f3ee50e43e7c493c0000ba296e30b25236ee353276c8251896b4b1308a48",
+      "sha256": "8e3515b50352cec790c544ad27ab13f22e8c7dd8c24e95763473494a8791e00b",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -316,10 +316,10 @@
       "bounds_mm": [
         60.0,
         25.0,
-        12.0
+        13.400001525878906
       ],
       "downward_area_mm2": 0.0,
-      "bed_contact_area_mm2": 1203.5468734689057,
+      "bed_contact_area_mm2": 1203.5467212283984,
       "supports_required": false,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -330,7 +330,7 @@
     {
       "id": "HT02",
       "source": "models/fit-check/HT02-upper-corner.stl",
-      "sha256": "677c39deff7978b99c152d9d126b0653989480e41198e4fb5c48a743edfc5215",
+      "sha256": "4203d344b6a999b61426fdbfdf151269591d9fd640415978949ac949c80ce589",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -363,54 +363,9 @@
         25.0,
         26.0
       ],
-      "downward_area_mm2": 104.81933619361048,
-      "bed_contact_area_mm2": 1003.9902968024835,
+      "downward_area_mm2": 224.58505256908154,
+      "bed_contact_area_mm2": 930.2328337617218,
       "supports_required": true,
-      "brim_mm": 3,
-      "required_extruder_area_mm": [
-        256,
-        256
-      ]
-    },
-    {
-      "id": "HT04",
-      "source": "models/fit-check/HT04-rear-foot.stl",
-      "sha256": "d9def5a449cd2c5e8c8119b09e5eee51f515395827142297ceed8afda40e8dca",
-      "quantity": 1,
-      "assembly_to_print": [
-        [
-          1.0,
-          0.0,
-          0.0,
-          -482.3033142089844
-        ],
-        [
-          0.0,
-          1.0,
-          0.0,
-          -274.3033142089844
-        ],
-        [
-          0.0,
-          0.0,
-          1.0,
-          3.0
-        ],
-        [
-          0.0,
-          0.0,
-          0.0,
-          1.0
-        ]
-      ],
-      "bounds_mm": [
-        6.0,
-        6.0,
-        6.400000095367432
-      ],
-      "downward_area_mm2": 0.0,
-      "bed_contact_area_mm2": 21.203044320456684,
-      "supports_required": false,
       "brim_mm": 3,
       "required_extruder_area_mm": [
         256,
@@ -432,33 +387,33 @@
   "preset_directory": "print-profiles/x2d/presets",
   "model_source_hashes": {
     "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
-    "src/overstack/base.py": "0e8d8120fdb43e5a110e0bcbca987c38573b5c8d22d001e409e01f5158625dd5",
-    "src/overstack/compact.py": "4b2a9260d02627c1e5f0bcdbbcac9cc6c18da3b799ed9e807284c9f13a996d64",
-    "src/overstack/corner_pins.py": "9a618cbda61a1c3f8e8fa3caf43f9e2441968d5238549b0fc1dcb6edd441bc7c",
+    "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
+    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
     "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
     "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
-    "src/overstack/ht_top.py": "c116d7527e88be34d1b5776633c2ed8257aa0e89fdd234de93e1bfc697739339",
-    "src/overstack/layer_locks.py": "2c77aaf834d1f2c6679298d82210540749be8b6da8a464cb37296d9499b229c6",
+    "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
+    "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
     "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
-    "src/overstack/pegboard.py": "555afad1eb28b6ee9641e4c10caabd3fb8625c2b0c1e66449f5d8a4ddb4b4df7",
+    "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
     "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
+    "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
     "src/overstack/storage.py": "7277cfd2cf872006b84bf56fbc19ff00fb9e087838dac00b9bb10515857eee30",
     "src/overstack/structure.py": "f337da75356151d47c9314a39ce1b58edc2f8488d90b1166c11b89595c2557df",
-    "src/overstack/surfaces.py": "e9432bdf38f119f490d97e5fc882ecdab5c627c04313381ce42fceb57ed5c7ff",
-    "tools/ht_layers.py": "d0f1097aad34b8b8889326360a412c3832687ef9e7e2c640bd20c055053ddc86",
-    "tools/package.py": "cd9677601e508716d09059c09e1227da55d375374aed8727cfedd73e69157703",
-    "tools/build.py": "a00957e0f0be25ffb586e02d9e3aa3d0fe6b339d16f3ace6dd047a49813f4d33",
-    "tools/build_variants.py": "17094b0a74db0550d199b34837d7aea3bc6dd8aa1c3595fdcec92a13bcab29bf",
-    "tools/build_fit_checks.py": "3cd99a0a53b08e514702efce74731865f6d740ee95701c851594d948cbe9d423",
-    "tools/build_small_bed.py": "5834e254c4aadeab1aa33e6e360e74348063c96ba6b061ed72a9fe80363bba48"
+    "src/overstack/surfaces.py": "4fa162276988d324f2347494743311dafcc44636dcf1b37dd426704e55de348a",
+    "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
+    "tools/package.py": "06095ecfdc9dc674cd380564db94cb399b1dcd4a38d53e3febb297707abc49da",
+    "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
+    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
+    "tools/build_small_bed.py": "61574f19b434c3f5fa7b12823409b23f9b2ea2bddd3bde54935967cecba7824e"
   },
   "layout_source_hashes": {
-    "tools/print_layout.py": "744706c571752eb94f166588792c13189eeb9e02e505aefe10ef62549af8394c",
-    "tools/build_print_profiles.py": "c5fbdad48403511afeb6a858385320ee9ff289e47cdebd101f46c3e009d5f9d4"
+    "tools/print_layout.py": "084555f552e50dcbeffa45d956c0beee7b1b731585d518f756fe84d8377c0abe",
+    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
   },
   "validation_source": {
     "file": "models/ams2pro/printing.json",
-    "sha256": "a9c9fef3548f22d9c569a2d734d60c065e638fc383270b5997f369eb9deb3c1e"
+    "sha256": "3102015664fc5c4337939de53cd8edf895768acac1567148b16a34190635c559"
   },
   "preset_hashes": {
     "printer.json": "89f2c1aff1e56fdde096ee7e98eb50462d8b42b8975c0840184990092f8b1205",
@@ -479,7 +434,7 @@
   "plates": [
     {
       "number": 1,
-      "name": "01 Wa, Wb, HT02, HT01, Ra, Rb, Sa, Sb, HT04",
+      "name": "01 Wa, Wb, HT02, HT01, Ra, Rb, Sa, Sb",
       "objects": [
         "Wa-Wa",
         "Wb-Wb",
@@ -488,12 +443,11 @@
         "Ra-Ra",
         "Rb-Rb",
         "Sa-Sa",
-        "Sb-Sb",
-        "HT04-HT04-rear-foot"
+        "Sb-Sb"
       ]
     }
   ],
-  "project_sha256": "28c401a44e1d684e4ee2d21e6a7fd91aa05c3a161d439bbdba8a31768c225e94",
+  "project_sha256": "caf4ac1d390bb842c0dea27142876e378af4270d7a025149b3ed6ea5d9f86e79",
   "slice_exit_code": 0,
   "gcode_files": [
     "Metadata/plate_1.gcode"

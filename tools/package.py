@@ -10,8 +10,7 @@ from ht_layers import LAYERS,TOP_NAMES
 def label(n):
     if 'layer_lock' in n or n.startswith('top_rear_lock'):return '层间锁片'
     if n in TOP_NAMES:
-        return {'device_adapter_1':'顶部左片','device_adapter_2':'HT 前段','ht_top_rear':'HT 后段',
-                'ht_foot_front':'HT 前定位脚','ht_foot_rear':'HT 后定位脚'}[n]
+        return {'device_adapter_1':'顶部左片','device_adapter_2':'HT 前段','ht_top_rear':'HT 后段'}[n]
     for key,zh in [('end_left','左端框'),('end_right','右端框'),('side_bin_left','左小抽屉'),('side_bin_right','右小抽屉'),('side_cover_left','左封板'),('side_cover_right','右封板'),('side_left','左侧承架'),('side_right','右侧承架'),('rear_beam','后横梁'),('front_beam','前横梁'),('divider','隔墙')]:
         if key in n:return zh
     if 'cassette_' in n:return {'1':'左侧承架','2':'右侧承架','3':'前横梁','4':'后横梁'}[n.rsplit('_',1)[1]]
@@ -29,8 +28,8 @@ def write_layer_readme(path,records):
         text+='**打印板适配：当前所有五槽／八槽板架仅针对 256 × 256 mm 打印面积规格的拓竹板设计，适用机型为 A1、P1P、P1S、P2S、X1、X1 Carbon（X1C）、X1E 和 X2D。** 不支持 A1 mini 或 H 系列板。256 × 256 mm 是打印面积，不是钢板完整外形；第三方板需另核外形与厚度，当前模型尚未实物试装。\n\n**Build plate compatibility: all current five- and eight-slot racks are designed only for Bambu plates in the 256 × 256 mm printable-area class: A1, P1P, P1S, P2S, X1, X1 Carbon (X1C), X1E and X2D.** A1 mini and H-series plates are not supported. 256 × 256 mm describes the printable area, not the full steel-sheet outline. Check third-party plate outlines and thickness separately; physical fit has not been tested.\n\n'
     if slug=='06-device-top':
         text+='[HT 侧试印与切片对照 / HT-side test print and slice comparison](../../../docs/ht-top-printing.md)\n\n'
-        text+='HT 侧替换套含 F02、F04、F05、F06、F07。前后段底面贴板，两只相同的 Ø6 圆销端面贴板，通用蝴蝶形锁片大面贴板。把 F02 与 F05 的两处燕尾竖直合拢，再把两只圆销放入下层右侧前后孔。顶件落座后，从后面水平推入锁片。左右位置 F03、F04 使用同一种锁片，上下可翻转。\n\nThe HT-side replacement includes F02, F04, F05, F06 and F07. Print both sections flat, the identical round dowels on end and the common bowtie key on its broad face. Join the staggered dovetails vertically and place the dowels in the lower frame. Seat the top and slide one bowtie into each rear slot. F03 and F04 are interchangeable, either end up.\n\n'
-        text+='两端挡边的四个外露上角已做 R3 mm 圆角，承托面和连接接口不变；打印后仍需检查毛刺。 / The four exposed upper lip ends have R3 mm rounds; bearing faces and joints are unchanged. Check printed parts for burrs.\n\n![R3 挡边端头 / Rounded lip tip](../../../docs/images/lip-r3-detail.png)\n\n'
+        text+='HT 侧替换套含 F02、F04、F05。将同版 F02 和 F05 的两处 T 形榫竖直合拢，拼好顶件后，将两侧斜底边放入下层端框的 45° 凹口，最后从后方水平装入通用蝴蝶锁片。\n\nPrint F02 and F05 flat. Join their two T-heads, lower the bevel into the recessed seat, then slide the common F04 bowtie in from the rear.\n\n'
+        text+='两端挡边的四个外露上角为 R3 mm。 / The four exposed upper lip ends have a 3 mm radius.\n\n![R3 挡边端头 / Rounded lip tip](../../../docs/images/lip-r3-detail.png)\n\n'
     text+='## 零件编号 / Part IDs\n\n编号对应下方爆炸图和 STL 文件名；点击编号下载对应零件。左右以面对抽屉／打印板入口为准。\n\n'
     text+='Match the IDs in the exploded view to the STL filenames. Click an ID to download that part. Left and right are viewed from the front opening.\n\n'
     text+='每道层缝从后方插入两片相同的蝴蝶锁片，左右通用。 / Print two identical bowties per seam. Either fits either side. [通用锁片 STL / Rear key STL](../../common/rear-lock.stl)\n\n'
@@ -71,7 +70,7 @@ def package(source,dest):
     whole.export(dest/'overstack-assembly.glb')
     (dest/'parts.json').write_text(json.dumps(records,ensure_ascii=False,indent=2))
     check=trimesh.load(dest/'overstack-assembly.glb');assert set(check.graph.nodes_geometry)=={r['id'] for r in records}
-    assert len(records)==len(data['parts'])==51
+    assert len(records)==len(data['parts'])==49
     for prefix,folder,z in LAYERS:
         loaded=trimesh.load(dest/folder/'layer-assembly-geometry.3mf')
         assert len(loaded.graph.nodes_geometry)==sum(r['packaged_file'].startswith(folder+'/') for r in records)
@@ -96,7 +95,7 @@ def package(source,dest):
     for name,pose in repair['poses'].items():
         assert pose['source_sha256']==source_hashes[name],('stale drawer check',name)
     (dest/'drawer-repair-checks.json').write_text(json.dumps(repair,indent=2)+'\n')
-    print('PASS: five layers, 51 numbered STL parts, five geometry-only 3MF assemblies')
+    print('PASS: five layers, 49 numbered STL parts, five geometry-only 3MF assemblies')
     return records
 
 if __name__=='__main__':

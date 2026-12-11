@@ -57,42 +57,42 @@
     {
       "name": "end_left_40_plain",
       "file": "models/common/end_left_40_plain.stl",
-      "sha256": "43dba602caaf0be3ea9d66e9a6462360c6ecfc9bf2f0f9836e816d469e9361d4"
+      "sha256": "9fe0a67181b3a6ff5dc0523425760ecb63f1500ec556c7d9da96b119da4648ee"
     },
     {
       "name": "end_right_40_plain",
       "file": "models/common/end_right_40_plain.stl",
-      "sha256": "b2c6ad40fc2bb2e57df84331c296cd1f169ac0ca8ffdbcdc79dc6a1484577085"
+      "sha256": "21afb964acffd1450c98171f2da7e9ec9bfbf7fe4e4e975f91373c6458f0d4eb"
     },
     {
       "name": "end_left_40_pegboard",
       "file": "models/common/end_left_40_pegboard.stl",
-      "sha256": "50857198823232b10bfac09dcbd980c8e123ece8944cfa5f29cc1d669817136c"
+      "sha256": "6fe39e6f26395a9d80a6a28344473c6cff2daffcba55cbaadb3f6a5c64211858"
     },
     {
       "name": "end_right_40_pegboard",
       "file": "models/common/end_right_40_pegboard.stl",
-      "sha256": "7b5466ec163719a589d338a08c6c27a1b584dbfdce7b982d175474e99d5e92d2"
+      "sha256": "9fc920d5ce758f419110509debddfb9f6eaf4bb131223fdb3e29e990fa5fee91"
     },
     {
       "name": "end_left_60_plain",
       "file": "models/common/end_left_60_plain.stl",
-      "sha256": "7c3a0afa30926512d544b8a00d85fcc7a339902437e2cfa1a0699fd4bc08a463"
+      "sha256": "11bb889fed8230cc3e1dee8ee24c8b0991deb4e117a0ee767dce783f82f8998f"
     },
     {
       "name": "end_right_60_plain",
       "file": "models/common/end_right_60_plain.stl",
-      "sha256": "7925939d4e24fe6dbe31086fcbf0b8506d124a4cde0f6d14464acedbdd9ca7cb"
+      "sha256": "a4ab3fbf2bedb5dbc16affa14d8895af8d4cde367c7c7e5e414b2fd5465bebef"
     },
     {
       "name": "end_left_60_pegboard",
       "file": "models/common/end_left_60_pegboard.stl",
-      "sha256": "5947d7df11049d5f16da3745051965fd745abe7e5121797b7cf5c7e354340553"
+      "sha256": "e40a491326bc18bb87a13334e0e0cde5f7fc55305f12d5ad74b4ccf54e8f266f"
     },
     {
       "name": "end_right_60_pegboard",
       "file": "models/common/end_right_60_pegboard.stl",
-      "sha256": "7aedc74ba1d7e1a2877de8f1f5fc84c56fb11611f1056ade4e64bb591e0b147b"
+      "sha256": "b670420ca000c8d86787d85b553dcc5cfcd61209497f375bf7d7373420814a53"
     },
     {
       "name": "lock_left",
@@ -257,12 +257,12 @@
     {
       "name": "device-top/top_1",
       "file": "models/ams2pro/device-top/top_1.stl",
-      "sha256": "a8d89d72db03f59cdae605537e5f0d2c6ce8417ed999c583dd5a469859ee9f56"
+      "sha256": "64b3bb2bdf613f0f0b19cb8e2bd7fb01ed7481981aca2c12d9df10e42e4004a7"
     },
     {
       "name": "device-top/top_2",
       "file": "models/ams2pro/device-top/top_2.stl",
-      "sha256": "5e63b5e48ffb68f1b05ce6c46b2431433cbf7649b59e57f7fcd2db73a2ff9de9"
+      "sha256": "5c0196e3196a348de520ee2fbf1dc395a67249313694d2a53b6b2603f59816d0"
     }
   ],
   "drawer_travel": [
@@ -299,7 +299,7 @@
   "bounds_mm": [
     399.0,
     287.0,
-    249.0
+    246.0
   ],
   "negative_control": "plate deliberately inside sidewall detected",
   "physical_fit": "not_verified",

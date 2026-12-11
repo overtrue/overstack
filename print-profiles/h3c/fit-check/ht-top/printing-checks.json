@@ -1,7 +1,7 @@
 [
   {
     "id": "HT01",
-    "source_sha256": "49a2f3ee50e43e7c493c0000ba296e30b25236ee353276c8251896b4b1308a48",
+    "source_sha256": "8e3515b50352cec790c544ad27ab13f22e8c7dd8c24e95763473494a8791e00b",
     "status": "ok",
     "findings": [
       {
@@ -38,9 +38,24 @@
   },
   {
     "id": "HT02",
-    "source_sha256": "677c39deff7978b99c152d9d126b0653989480e41198e4fb5c48a743edfc5215",
+    "source_sha256": "4203d344b6a999b61426fdbfdf151269591d9fd640415978949ac949c80ce589",
     "status": "ok",
     "findings": [
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "196.067, 150.833, 1.6",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
       {
         "severity": "warning",
         "code": "printing.bridge_length",
@@ -54,6 +69,21 @@
         "unit": "mm",
         "op": "max",
         "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "48.25 mm2 (0.7% of the surface) faces down at under 45 deg from horizontal, off the plate, 216 triangles: printing.overhang_angle judges each",
+        "location": "177.4, 171.73, 1.6",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
         "refs": []
       },
       {
@@ -126,16 +156,31 @@
     ]
   },
   {
-    "id": "HT04",
-    "source_sha256": "d9def5a449cd2c5e8c8119b09e5eee51f515395827142297ceed8afda40e8dca",
+    "id": "HT05",
+    "source_sha256": "5d84e0bab966fd0ed39e3aa54bc95e6dd1d6845b038b880e3a602f035fe9097d",
     "status": "ok",
     "findings": [
       {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 0 deg is under the 45 deg recommended minimum",
+        "location": "172.317, 150.717, 1.6",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 0.0,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
         "severity": "info",
-        "code": "families_not_measured",
-        "message": "pins, details are not measured on this source (a mesh holds no axis or face to read them by): printing.pin_diameter, printing.emboss_height judge nothing here, which is no pass",
-        "location": "rules",
-        "hint": "check the part's exact geometry (its STEP or its model) for them",
+        "code": "overhangs",
+        "message": "2.63 mm2 (0.1% of the surface) faces down at under 45 deg from horizontal, off the plate, 4 triangles: printing.overhang_angle judges each",
+        "location": "172.32, 150.72, 1.6",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
         "items": [],
         "rule": null,
         "value": null,
@@ -145,28 +190,6 @@
         "source": null,
         "refs": []
       },
-      {
-        "severity": "info",
-        "code": "rules_general",
-        "message": "the verdicts are cad general rules (version 2026-11-10): general practice drawn from published design guides, and cad's own floors where no guide states a limit (each labelled by its source), no shop's limits",
-        "location": "rules",
-        "hint": "for a named shop, compare the measurements with its own published limits",
-        "items": [],
-        "rule": null,
-        "value": null,
-        "limit": null,
-        "unit": null,
-        "op": null,
-        "source": null,
-        "refs": []
-      }
-    ]
-  },
-  {
-    "id": "HT05",
-    "source_sha256": "45ca6b9bb697b29be57a25c625efce08fc0205c018bf5e908ebf964828014d0b",
-    "status": "ok",
-    "findings": [
       {
         "severity": "info",
         "code": "families_not_measured",
@@ -201,9 +224,39 @@
   },
   {
     "id": "HT06",
-    "source_sha256": "33d90e0fd3cfce7af88b1913265c6f3e0354f9f0d65b6acb6d20c2a047f2f940",
+    "source_sha256": "35625f79850f94c1e71f02aa3208107293ca726cad2d2170ef9e9249d322fe10",
     "status": "ok",
     "findings": [
+      {
+        "severity": "warning",
+        "code": "printing.overhang_angle",
+        "message": "down-facing surface angle from horizontal 8.54e-07 deg is under the 45 deg recommended minimum",
+        "location": "172.317, 166.142, 1.6",
+        "hint": "support it, chamfer it to at least 45 deg from horizontal, or turn the part",
+        "items": [],
+        "rule": "printing.overhang_angle",
+        "value": 8.54e-07,
+        "limit": 45.0,
+        "unit": "deg",
+        "op": "min",
+        "source": "Protolabs Network (Hubs), How to design parts for FDM 3D printing",
+        "refs": []
+      },
+      {
+        "severity": "info",
+        "code": "overhangs",
+        "message": "6.05 mm2 (0.3% of the surface) faces down at under 45 deg from horizontal, off the plate, 4 triangles: printing.overhang_angle judges each",
+        "location": "172.32, 166.14, 1.6",
+        "hint": "support it, chamfer the undersides to the angle or steeper, or turn the part (--candidates ranks the orientations; turn it in the model)",
+        "items": [],
+        "rule": null,
+        "value": null,
+        "limit": null,
+        "unit": null,
+        "op": null,
+        "source": null,
+        "refs": []
+      },
       {
         "severity": "info",
         "code": "families_not_measured",

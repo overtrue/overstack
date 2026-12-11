@@ -9,7 +9,7 @@ These specimens are cropped from the current analytic model. STL files retain as
 | FIT02 + FIT03 | 燕尾公母件：从上方装入，检查卡滞和晃动 / Vertical dovetail insertion, binding and play |
 | FIT04 | 五槽板托：用实际钢板边缘逐槽检查间隙 / Check each ledge with the actual steel plate edge |
 | FIT05 + FIT06 + [FIT07](../common/rear-lock.stl) | 上下锁片槽及锁片：两块对齐后从后方插入 / Align upper/lower pockets, insert the key from the rear |
-| FIT08 + FIT09 | Ø6 圆销与圆孔，竖直试配 / Lower the 6 mm round pin into its socket |
+| FIT08 + FIT09 | 下层 45° 凹座与上层底边，竖直落座 / Lower the upper bevel into the recessed seat |
 
 孔板另用 `models/common/pegboard_fit_coupon.stl` 的 FIT01 试件。不要把锁片向后可拔出误认为自锁；不要敲打接口。完成去毛刺和支撑清理后再记录配合。
 
@@ -19,10 +19,16 @@ Use the separate FIT01 pegboard coupon for hooks. Rear keys are removable, not c
 
 ![接口试配盘 / Interface test plate](../../print-profiles/x2d/fit-check/interfaces/plate_1.png)
 
-样件采用左侧接口；不能替代右前插槽和完整层的实际试装。 / Samples use the left-side interfaces; still test the right-front socket and complete layers physically.
+FIT08、FIT09 截取自左端框。 / FIT08 and FIT09 reproduce the left end-frame seat.
 
 ## AMS HT 顶件右后角 / HT top rear corner
 
-选对应机型的 `fit-check/ht-top`。先将 HT04 短圆销插入下层 HT01，再放上 HT02。从后方水平推入通用蝴蝶锁片 HT03，上下翻转再试一次，检查斜面孔顶、外圆角和能否用手退出。把 HT05 和 HT06 竖直拼合，检查新接缝。这一盘包含新版实际后角、后锁片和较窄的燕尾。HT01 是下层局部，裁切面朝下。
+将 HT02 竖直放入 HT01 的 45° 凹口，再从后方插入通用蝴蝶锁片 HT03。把 HT05 和 HT06 竖直拼合，检查外轨的直边。
 
-Place HT04 in the lower HT01 hole, then lower HT02 onto it. Slide HT03 in from behind, flip the bowtie and try it again, inspect the sloped roof and curved rim, then withdraw the key by hand. Join HT05 and HT06 vertically to test the narrower rail dovetail. The lower-frame sample HT01 prints on its cropped face. [试件清单 / Parts](ht-top-parts.json) · [切片对照 / Slice comparison](../../docs/ht-top-printing.md)
+Lower HT02 into HT01, then insert the HT03 bowtie from behind. Join HT05 and HT06 vertically to test the outer rail. [试件清单 / Parts](ht-top-parts.json) · [切片对照 / Slice comparison](../../docs/ht-top-printing.md)
+
+## HT 前后段拼缝 / HT rail seams
+
+`fit-check/ht-rails` 单盘四件。把 HT05 放入 HT06 试外轨，HT07 放入 HT08 试内轨。轻推直边靠拢，放平后轻拉两段，检查透光与游隙。试好后用同版 F02、F05 替换。
+
+Print the four pieces flat. Lower HT05 into HT06 for the outer rail and HT07 into HT08 for the inner rail. Press the faces together, check the joint against a light, then pull gently to feel the play. [两对试件 / Rail coupons](ht-rail-parts.json)

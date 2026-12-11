@@ -88,6 +88,9 @@ def validate_profile(manifest,recipes,pose_cache):
             assert np.allclose(part[field],pose[field],atol=.0001),(manifest,part['id'],'orientation changed')
         for field in ['supports_required','brim_mm']:
             assert part[field]==pose[field],(manifest,part['id'],'support settings changed')
+        if target['group']=='h-series' and ('end_left' in source.stem or 'end_right' in source.stem):
+            assert np.allclose(np.array(part['assembly_to_print'])[2,:3],[0,0,1]),(manifest,part['id'],'seat must face up')
+            assert part['bed_contact_area_mm2']>8500,(manifest,part['id'],'insufficient flat base')
     folder=ROOT/'output/print-profiles'/key/report['profile']
     groups=[g['objects'] for g in json.loads((folder/'assembly.json').read_text())['plates']]
     paths=[str(folder/(p['id']+'-'+Path(p['source']).stem+'.stl')) for p in report['parts']]

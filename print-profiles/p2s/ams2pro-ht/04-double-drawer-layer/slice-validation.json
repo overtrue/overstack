@@ -1,16 +1,16 @@
 {
   "printer": "Bambu Lab P2S",
-  "project_sha256": "af06b0eb4fcf134da6340bb335ca87df466611bfaead91db6bf98d8a974b36e8",
-  "sliced_archive_sha256": "2043f4f70defd5331667b9e57374b6483d2c9c3311899e87e1bc461cbee99748",
+  "project_sha256": "d7c1dc84f8d49192cf173633d33fcd9394d6e44ba63a1b4dc4122611f1dc9a1e",
+  "sliced_archive_sha256": "4e5477fa9fc69573500a29bb33a74ccb8c037ff63e5d6daf0e9685a8f76833e5",
   "plates": [
     {
-      "file": "Metadata/plate_2.gcode",
-      "sha256": "8af31cdf8e18897f8d11b9cc452dc3d4b0eea5858a259ee4f4a3feb9c50c32c1",
+      "file": "Metadata/plate_4.gcode",
+      "sha256": "86c985554258ba94e2a8dbce55d38b35a8465a9a9133d727d95bf763b1e241a2",
       "bbox_xy_mm": [
         0.7075800000000001,
         0.7075800000000001,
-        195.39242000000002,
-        226.39242000000002
+        190.09244,
+        30.39242
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",
@@ -22,12 +22,29 @@
     },
     {
       "file": "Metadata/plate_3.gcode",
-      "sha256": "9dbfd9dc3393e68d0099c736775856dc3691b9ea889e7fd52721a586695c0dcb",
+      "sha256": "264a70846654ef669f0532f57977d9d109f0e2c4f1c9481cad000380fca68e79",
       "bbox_xy_mm": [
-        0.02145,
+        0.70757,
         0.7075800000000001,
-        247.20208000000002,
-        215.47997
+        254.39242000000002,
+        224.39242000000002
+      ],
+      "first_extruder": 0,
+      "printer_model": "Bambu Lab P2S",
+      "filament_type": "PETG",
+      "nozzle_diameter": "0.4",
+      "nozzle_temperature": "250",
+      "bed_temperature": "70",
+      "filament_map": "1"
+    },
+    {
+      "file": "Metadata/plate_2.gcode",
+      "sha256": "f2e0205e7b489b2317d109d54bac68fb925c828662267e2d75f25f67322baf2e",
+      "bbox_xy_mm": [
+        0.7075800000000001,
+        0.7075800000000001,
+        254.39243000000002,
+        254.39242000000002
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",
@@ -39,12 +56,12 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "65e41b1ccf1ada54a4f7a5ca6dd1e740fc9d266449a00c57a03bc1feaaea9a88",
+      "sha256": "2f12c7fa0fb36264f395a2c66f67e00ba30dd967bda28f474097527bf78ff34a",
       "bbox_xy_mm": [
         0.7207,
-        0.36869,
-        255.97853000000003,
-        242.39242000000002
+        0.70757,
+        254.97528000000003,
+        241.89241
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",

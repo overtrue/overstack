@@ -7,6 +7,7 @@ from geometry import *
 from fabrication import split_at, sliding_profile
 from surfaces import rounded_rectangle, illustrative_plate, round_lip_tips
 from layer_locks import lock_pocket
+from stack_seat import shape_top
 from shapely.affinity import translate
 
 WIDTH=399
@@ -57,7 +58,7 @@ def split_drawer(mesh):
     return parts
 
 
-def top_parts(common_top):
+def top_parts():
     outer=rounded_rectangle(0,0,WIDTH,287,15)
     opening=rounded_rectangle(30.5,17.5,338,254,8)
     body=extrude(outer.difference(opening),0,16)
@@ -65,9 +66,7 @@ def top_parts(common_top):
     ends=rectangle(-1,-1,60,288).union(rectangle(WIDTH-60,-1,WIDTH+1,288))
     lips=round_lip_tips(union([extrude(p,16,10) for p in rim.intersection(ends).geoms]),WIDTH)
     body=union([body,lips])
-    original=union(common_top)
-    foot=intersection(original,box(-1,-1,-3.1,61,289,3.1))
-    body=union([body,foot,mirror_x(foot,WIDTH)])
+    body=shape_top(body,WIDTH)
     pocket=lock_pocket()
     body=cut(body,union([pocket,mirror_x(pocket,WIDTH)]))
     male=sliding_profile(8,8,5,plane=WIDTH/2,length=5)

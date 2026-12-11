@@ -1,0 +1,90 @@
+[
+  {
+    "id": "HT05",
+    "file": "models/fit-check/HT05-front-joint.stl",
+    "sha256": "5d84e0bab966fd0ed39e3aa54bc95e6dd1d6845b038b880e3a602f035fe9097d",
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "HT06",
+    "file": "models/fit-check/HT06-rear-joint.stl",
+    "sha256": "35625f79850f94c1e71f02aa3208107293ca726cad2d2170ef9e9249d322fe10",
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "HT07",
+    "file": "models/fit-check/HT07-inner-front.stl",
+    "sha256": "a611783c4a18a143b054b5fc1203511de651388173e830700fe5631c8528fa5c",
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": "HT08",
+    "file": "models/fit-check/HT08-inner-rear.stl",
+    "sha256": "fd6d9ef41a2931a9a967d1bd89e1bc16565afbe23beac84721f0e7eef7da3f3e",
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  }
+]

@@ -10,7 +10,7 @@ P2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](p2s-04-petg-matte.3mf)
 
-Matte · 2 盘 / plates · 24.18 h · 826.27 g · 支撑 / support 18.79 g
+Matte · 2 盘 / plates · 23.45 h · 814.12 g · 支撑 / support 10.62 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,18 +20,18 @@ Matte · 2 盘 / plates · 24.18 h · 826.27 g · 支撑 / support 18.79 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 5 | 2 |
-| Estimated hours | 28.566 | 23.26 |
-| PETG g | 755.32 | 753.89 |
-| Support extrusion g | 79.524 | 17.147 |
+| Plates | 2 | 2 |
+| Estimated hours | 23.261 | 22.496 |
+| PETG g | 753.88 | 742.81 |
+| Support extrusion g | 17.147 | 9.693 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](p2s-04-petg.3mf)
 
-预计 / Estimate: 23.3 h · 753.9 g PETG
+预计 / Estimate: 22.5 h · 742.8 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 NB05J, NB07J, NB01a, NB01b, NB02a, NB04b, NB04a, NB03a, NB09, NB10 | ![Plate 1](plate_1.png) |
-| 2 | 02 NB02b, NB03b | ![Plate 2](plate_2.png) |
+| 1 | 01 NB05J, NB07J, NB01a, NB01b, NB04b, NB03b, NB04a, NB03a, NB09, NB10 | ![Plate 1](plate_1.png) |
+| 2 | 02 NB02a, NB02b | ![Plate 2](plate_2.png) |

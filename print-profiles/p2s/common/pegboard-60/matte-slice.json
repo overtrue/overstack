@@ -1,29 +1,29 @@
 {
-  "base_project_sha256": "8d1f4f8e44ba1c199c6ec0b62c572ce7aa319b871928473d1b2fec530a220fe5",
+  "base_project_sha256": "70529aa4392f027b1893d4b8d4538386c6e00ed525c162472796012627b7b989",
   "filament_preset_sha256": "cfb9fe146043a10b36a20ad472de6c2c32ba9caa62dda321faff4ae14048495c",
   "filament": "Bambu PETG Matte @BBL P2S 0.4 nozzle",
   "filament_id": "GFG03",
   "density_g_cm3": 1.37,
   "project_file": "p2s-04-petg-matte.3mf",
-  "project_sha256": "3078edee95b4a27d08c5e0de284ed2117b32b5a95d36e41541abf8bf3ab9aef8",
+  "project_sha256": "746d305cbeb81d9aa24399c5f36e2dcffe47eaec9bc8291f4bea71abf0cda995",
   "gcode": [
     {
       "plate": 1,
-      "gcode_sha256": "5001dc722672c33dde44e0143edc1a4423cce1fdae8b75eb2c6d053dc1708ff2",
+      "gcode_sha256": "ced2d351c596123331a54d1f4d3d4fd660147996e21687ccf887462d0c4673af",
       "bounds_mm": [
-        0.02145,
-        5.65835,
-        246.38066,
-        255.68329000000003
+        3.1138200000000005,
+        5.722250000000001,
+        246.46312000000003,
+        255.97854
       ]
     },
     {
       "plate": 2,
-      "gcode_sha256": "499b7076e0bbe61ae867a0b4ae8893782c91e5b27e2dc5c350d9edc2e8668a4e",
+      "gcode_sha256": "34180b3bb6cc81b9ee0b86d2d8fa46f7609daaa39a50f4fcfe00f3a326a674a1",
       "bounds_mm": [
         0.021460000000000003,
-        5.65835,
-        246.41159000000002,
+        6.866040000000001,
+        247.27639000000002,
         255.97854
       ]
     }
@@ -32,21 +32,21 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 182.09,
-        "seconds": 25070.0,
-        "support_g": 22.724
+        "total_g": 182.2,
+        "seconds": 25255.0,
+        "support_g": 23.214
       },
       {
         "plate": 2,
-        "total_g": 182.23,
-        "seconds": 25091.0,
-        "support_g": 22.877
+        "total_g": 182.07,
+        "seconds": 25243.0,
+        "support_g": 23.057
       }
     ],
     "plate_count": 2,
-    "total_g": 364.32,
-    "hours": 13.934,
-    "support_g": 45.601
+    "total_g": 364.27,
+    "hours": 14.027,
+    "support_g": 46.271
   },
   "physical_print": "not_verified"
 }

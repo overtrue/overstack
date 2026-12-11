@@ -1,7 +1,7 @@
 {
   "printer": "Bambu Lab H2C",
-  "project_sha256": "b9dd602865a359e1ae528736085196b6a9c6f835e78599570d18546face6c0d1",
-  "sliced_archive_sha256": "ae2b2eeef8672a2fd1d591b22064bc57c32bba7b110556dfeaafa142f786007a",
+  "project_sha256": "b9c76e869da793f93dc22e45b62b8f933036008d286e03b07179a74be27cbe26",
+  "sliced_archive_sha256": "d2d8db746263aaa0978096a9fb76e6873d0cbb9bfc87ab0499f414adb0c09282",
   "plates": [
     {
       "file": "Metadata/plate_2.gcode",
@@ -56,10 +56,10 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "6b0f1fd82b1fe30bc8772123924d3fe25d4bfd2014b7e3c72f2de71c0f48f4b4",
+      "sha256": "33f09263f7c53fc090d035a65251093c93cfd815083abc48e017b14d71fc73d2",
       "bbox_xy_mm": [
-        37.499520000000004,
-        12.611930000000001,
+        37.65757,
+        12.657570000000002,
         299.71986000000004,
         309.00742
       ],

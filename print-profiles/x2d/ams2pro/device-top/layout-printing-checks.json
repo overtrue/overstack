@@ -1,7 +1,7 @@
 [
   {
     "id": "NE01a",
-    "source_sha256": "f713fce77ab474578b6fa8200430193b5716349ccff8286d858efb4f9c4246bc",
+    "source_sha256": "60fb9e8af5f131eb44327f488050caff85b1bd9a485b22ed4a5b570514419203",
     "assembly_to_print": [
       [
         1.0,
@@ -36,7 +36,7 @@
   },
   {
     "id": "NE01b",
-    "source_sha256": "afd441d1041659c9ddce8726e1f4a5aa19db70cb82ac719bdcff65229901e271",
+    "source_sha256": "5dd5fab4a7c2313d491ef96c12ba1d340af2235a8c22f1c508032bf0ca339ca9",
     "assembly_to_print": [
       [
         1.0,
@@ -48,7 +48,7 @@
         0.0,
         6.123233995736766e-17,
         1.0,
-        2.999999999999983
+        -8.805210672735741e-15
       ],
       [
         0.0,
@@ -72,7 +72,7 @@
   },
   {
     "id": "NE02a",
-    "source_sha256": "86fb08b3d399acfe4cb3205d35abbb549d3b8d385bc74a7231a083ae888efc2e",
+    "source_sha256": "d512a0741df1156f844c7354142204c52527d4181caece169f0080cc17edca4c",
     "assembly_to_print": [
       [
         1.0,
@@ -107,7 +107,7 @@
   },
   {
     "id": "NE02b",
-    "source_sha256": "46aa35dc39e7c77d0e2b5445c654696ac57533e31df2f29f8153388d184ceb4a",
+    "source_sha256": "8edfbe0404e7fe916bd7e4c0ac1abc4581d92de27d5c6fa26deacdaa792ba4f6",
     "assembly_to_print": [
       [
         1.0,
@@ -119,7 +119,7 @@
         0.0,
         6.123233995736766e-17,
         1.0,
-        2.999999999999983
+        -8.805210672735741e-15
       ],
       [
         0.0,

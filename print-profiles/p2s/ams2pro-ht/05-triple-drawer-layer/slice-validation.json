@@ -1,16 +1,16 @@
 {
   "printer": "Bambu Lab P2S",
-  "project_sha256": "53fd1c3f370c470ccba754816d890cfdf6dd77c94d5cea4682f48cc1f7d5144c",
-  "sliced_archive_sha256": "2fc40b86fd3c18fdd30c34464cfdcd6c78ca3661b12d1b97f71fb9751af66493",
+  "project_sha256": "daf84abac130d01b337ae77efc66be4f9c07118c990195055e3f3b24211a18fc",
+  "sliced_archive_sha256": "2ae0642b9d891bdadd2a7e9ba16e1f884ce1f24ed0b367d539d9ff80d5ebd44c",
   "plates": [
     {
-      "file": "Metadata/plate_2.gcode",
-      "sha256": "5235c6d2dbba1bfcdd0240482c7c5703f0e33e520804aa0a162b827b0ca15fcf",
+      "file": "Metadata/plate_3.gcode",
+      "sha256": "1e14ce8d522fb24da3c452d33c5207caaba55f885f61ecd251d5a10e1226d7f4",
       "bbox_xy_mm": [
-        0.70759,
+        0.70757,
         0.7075800000000001,
-        253.39243000000002,
-        232.39242000000002
+        253.39242000000002,
+        226.39242000000002
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",
@@ -21,13 +21,13 @@
       "filament_map": "1"
     },
     {
-      "file": "Metadata/plate_3.gcode",
-      "sha256": "b4c5a097318a5100241721658f175a207440850af5b9bf5a728eac20d8983d5d",
+      "file": "Metadata/plate_2.gcode",
+      "sha256": "a9b84a77db37db5cab50e619a18dcafd9d656db2569d847550b1773796b1b050",
       "bbox_xy_mm": [
-        0.70757,
-        0.7075800000000001,
-        255.97853000000003,
-        241.47998
+        0.70759,
+        0.59824,
+        253.39243000000002,
+        246.39242000000002
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",
@@ -39,12 +39,12 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "95e0ec13e2f63df1b18dac2684b159e756d633ca9866c58d65fc8fc7d7f803ca",
+      "sha256": "3139d8198d3452e76f259b7d389bbe3d62572859fb54a34fe760902fce7e9ce2",
       "bbox_xy_mm": [
-        0.7075800000000001,
-        0.7075800000000001,
+        0.7207,
+        0.70757,
         254.97528000000003,
-        246.39242000000002
+        241.89241
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab P2S",

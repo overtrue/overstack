@@ -1,7 +1,7 @@
 {
   "stack_pair_checks": 1739,
   "layer_pairings": 20,
-  "common_interfaces": "unchanged",
+  "common_interfaces": "recessed_45_degree_seats",
   "slot_dimensions_mm": [
     5,
     15

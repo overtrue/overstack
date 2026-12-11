@@ -69,9 +69,8 @@ def build(output):
         for right in [False,True]:add(f'{count}drawers_seam_2_{right}_layer_lock',mirror_x(layer_lock()) if right else layer_lock(),layer)
     print('Building independent top frame',flush=True)
     left,right=top_parts();top_layer=len(LAYERS)-1
-    front,rear,front_foot,rear_foot=right_top_parts(right)
-    tops={'device_adapter_1':left,'device_adapter_2':front,'ht_top_rear':rear,
-          'ht_foot_front':front_foot,'ht_foot_rear':rear_foot}
+    front,rear=right_top_parts(right)
+    tops={'device_adapter_1':left,'device_adapter_2':front,'ht_top_rear':rear}
     for name,m in tops.items():add(name,m,top_layer)
     add('top_rear_lock_1',layer_lock(),top_layer)
     add('top_rear_lock_2',mirror_x(layer_lock()),top_layer)
@@ -83,7 +82,7 @@ def build(output):
             pairs+=1
     for lower in modules.values():
         for upper in modules.values():check_layer_locks(lower,upper)
-    # Final top feet and locking keys enter the uppermost frame.
+    # Final top sections and locking keys enter the uppermost frame.
     end_names=['3drawers_end_left_1','3drawers_end_right_1']
     for dz in [0,.2,1,3,10,30]:
         for m in tops.values():

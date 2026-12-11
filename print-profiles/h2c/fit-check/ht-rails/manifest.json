@@ -1,0 +1,270 @@
+{
+  "profile": "fit-check/ht-rails",
+  "printer": "Bambu Lab H2C",
+  "nozzle_mm": 0.4,
+  "material": "Bambu PETG Basic",
+  "bed": "Textured PEI Plate",
+  "layer_mm": 0.2,
+  "end_style": null,
+  "studio_version": "02.09.01.70",
+  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
+  "physical_fit": "not_verified",
+  "load_test": "not_verified",
+  "makerworld_ready": false,
+  "parts": [
+    {
+      "id": "HT05",
+      "source": "models/fit-check/HT05-front-joint.stl",
+      "sha256": "5d84e0bab966fd0ed39e3aa54bc95e6dd1d6845b038b880e3a602f035fe9097d",
+      "quantity": 1,
+      "assembly_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -479.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -153.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_mm": [
+        15.5,
+        20.100006103515625,
+        26.0
+      ],
+      "downward_area_mm2": 7.829555716095554,
+      "bed_contact_area_mm2": 197.44620738131925,
+      "supports_required": true,
+      "brim_mm": 3,
+      "required_extruder_area_mm": [
+        300,
+        320
+      ]
+    },
+    {
+      "id": "HT06",
+      "source": "models/fit-check/HT06-rear-joint.stl",
+      "sha256": "35625f79850f94c1e71f02aa3208107293ca726cad2d2170ef9e9249d322fe10",
+      "quantity": 1,
+      "assembly_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -479.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -165.64999389648438
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_mm": [
+        15.5,
+        19.350006103515625,
+        26.0
+      ],
+      "downward_area_mm2": 18.04205348862205,
+      "bed_contact_area_mm2": 266.0895592488814,
+      "supports_required": true,
+      "brim_mm": 3,
+      "required_extruder_area_mm": [
+        300,
+        320
+      ]
+    },
+    {
+      "id": "HT07",
+      "source": "models/fit-check/HT07-inner-front.stl",
+      "sha256": "a611783c4a18a143b054b5fc1203511de651388173e830700fe5631c8528fa5c",
+      "quantity": 1,
+      "assembly_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -356.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -108.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_mm": [
+        25.649993896484375,
+        14.099998474121094,
+        16.0
+      ],
+      "downward_area_mm2": 0.0,
+      "bed_contact_area_mm2": 199.6236215326935,
+      "supports_required": false,
+      "brim_mm": 3,
+      "required_extruder_area_mm": [
+        300,
+        320
+      ]
+    },
+    {
+      "id": "HT08",
+      "source": "models/fit-check/HT08-inner-rear.stl",
+      "sha256": "fd6d9ef41a2931a9a967d1bd89e1bc16565afbe23beac84721f0e7eef7da3f3e",
+      "quantity": 1,
+      "assembly_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -356.5
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -114.6500015258789
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "bounds_mm": [
+        25.649993896484375,
+        15.349998474121094,
+        21.5
+      ],
+      "downward_area_mm2": 9.570783004164696e-05,
+      "bed_contact_area_mm2": 346.57973398070317,
+      "supports_required": false,
+      "brim_mm": 3,
+      "required_extruder_area_mm": [
+        300,
+        320
+      ]
+    }
+  ],
+  "status": "sliced_not_printed",
+  "printer_key": "h2c",
+  "bed_group": "h-series",
+  "printable_area_mm": [
+    25,
+    0,
+    325,
+    320
+  ],
+  "build_height_mm": 320,
+  "project_file": "h2c-04-petg.3mf",
+  "preset_directory": "print-profiles/h2c/presets",
+  "model_source_hashes": {
+    "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
+    "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
+    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
+    "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
+    "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
+    "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
+    "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
+    "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
+    "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
+    "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
+    "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
+    "src/overstack/storage.py": "7277cfd2cf872006b84bf56fbc19ff00fb9e087838dac00b9bb10515857eee30",
+    "src/overstack/structure.py": "f337da75356151d47c9314a39ce1b58edc2f8488d90b1166c11b89595c2557df",
+    "src/overstack/surfaces.py": "4fa162276988d324f2347494743311dafcc44636dcf1b37dd426704e55de348a",
+    "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
+    "tools/package.py": "68864e03f1eb1eadd9da1af4533849e78547a94b08b97817b70a853cbde0c34e",
+    "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
+    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
+    "tools/build_small_bed.py": "98c2942bea9b69ec15ffcdc5e832eebd08b8068c31b3cab3c06bf4830f744e1b"
+  },
+  "layout_source_hashes": {
+    "tools/print_layout.py": "744706c571752eb94f166588792c13189eeb9e02e505aefe10ef62549af8394c",
+    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
+  },
+  "validation_source": {
+    "file": "models/ams2pro+ht/validation.json",
+    "sha256": "f7cbc092546667658029b12f96b6ea65965d1330b4d747dba93827c25b37aebf"
+  },
+  "preset_hashes": {
+    "printer.json": "a5e8a93a63eb80c6d30016e061078a0cd7b3b4ce6561df6a66b47dd43bd6e994",
+    "filament-1.json": "ddeca7160580e2e36e96a084fd949d621cc24f8268fad5d7297693f160d35ef9",
+    "process.json": "782b602d0806b24177a31ff5e457e09f2f57eb7b9cf463851279ef637170cd67"
+  },
+  "process_overrides": {
+    "curr_bed_type": "Textured PEI Plate",
+    "wall_loops": "4",
+    "sparse_infill_density": "20%",
+    "sparse_infill_pattern": "gyroid",
+    "enable_support": "1",
+    "support_type": "tree(auto)",
+    "brim_type": "outer_only",
+    "brim_width": "3"
+  },
+  "plates": [
+    {
+      "number": 1,
+      "name": "01 HT05, HT06, HT07, HT08",
+      "objects": [
+        "HT05-HT05-front-joint",
+        "HT06-HT06-rear-joint",
+        "HT07-HT07-inner-front",
+        "HT08-HT08-inner-rear"
+      ]
+    }
+  ],
+  "project_sha256": "d9629df25eb17d9538db7a5aa4247698ac42a944fe9c0f60831b8c10d931507c",
+  "slice_exit_code": 0,
+  "gcode_files": [
+    "Metadata/plate_1.gcode"
+  ]
+}

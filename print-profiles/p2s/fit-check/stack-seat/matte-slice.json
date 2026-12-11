@@ -1,0 +1,36 @@
+{
+  "base_project_sha256": "fb247106838126e763cde517d3b737f6c45e22955e12d9f59ab8a5cdc30b9d6a",
+  "filament_preset_sha256": "cfb9fe146043a10b36a20ad472de6c2c32ba9caa62dda321faff4ae14048495c",
+  "filament": "Bambu PETG Matte @BBL P2S 0.4 nozzle",
+  "filament_id": "GFG03",
+  "density_g_cm3": 1.37,
+  "project_file": "p2s-04-petg-matte.3mf",
+  "project_sha256": "57bf1be3d2e4691ae0b1eee1e89bc8390379b4def8b6c8ea7d04e2519be37751",
+  "gcode": [
+    {
+      "plate": 1,
+      "gcode_sha256": "7956c5fd6eb18b5f46089c663566db654c0226bca14d69375c5c882b67aeba84",
+      "bounds_mm": [
+        0.7075800000000001,
+        0.70757,
+        62.792440000000006,
+        31.39242
+      ]
+    }
+  ],
+  "metrics": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 10.05,
+        "seconds": 1928.0,
+        "support_g": 0.0
+      }
+    ],
+    "plate_count": 1,
+    "total_g": 10.05,
+    "hours": 0.536,
+    "support_g": 0.0
+  },
+  "physical_print": "not_verified"
+}

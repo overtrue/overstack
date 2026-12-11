@@ -27,7 +27,7 @@ for key,layout in layouts:
     add(r['id'],move(trimesh.load_mesh(ROOT/r['file']),np.array(r['offset_mm'])+[0,0,z]))
   for i in range(5):
    add(f'plate-0-{i}',move(extrude(illustrative_plate(),7.5+i*6,.7),[-48,0,0]))
-  assert np.allclose(trimesh.util.concatenate([m for _,m in world]).extents,[399,287,129],atol=.01)
+  assert np.allclose(trimesh.util.concatenate([m for _,m in world]).extents,[399,287,126],atol=.01)
  # Check the displayed stack, including plates, against volumetric intersections.
  for i,(an,a) in enumerate(world):
   for bn,b in world[i+1:]:

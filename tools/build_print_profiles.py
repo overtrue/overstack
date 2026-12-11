@@ -31,6 +31,8 @@ def canonical_recipes():
     if fit.exists():yield 'fit-check/interfaces',json.loads(fit.read_text())
     top_fit=ROOT/'models/fit-check/ht-top-parts.json'
     if top_fit.exists():yield 'fit-check/ht-top',json.loads(top_fit.read_text())
+    rail_fit=ROOT/'models/fit-check/ht-rail-parts.json'
+    if rail_fit.exists():yield 'fit-check/ht-rails',json.loads(rail_fit.read_text())
     for p in sorted((ROOT/'models/ams2pro').glob('*/parts.json')):
         rows=json.loads(p.read_text())
         if not any(r['name'].startswith('lock_') for r in rows):
@@ -44,7 +46,7 @@ def canonical_recipes():
         if layer==0:group += spare_pair
         yield 'ams2pro-ht/'+slug,group
         if slug=='06-device-top':
-            yield 'replacement/ht-top-right',[r for r in group if r['id'] in ('F02','F04','F05','F06','F07')]
+            yield 'replacement/ht-top-right',[r for r in group if r['id'] in ('F02','F04','F05')]
 
 def recipes(printer=None):
     small=printer is not None and TARGETS[printer]['group']=='256'
@@ -53,13 +55,13 @@ def recipes(printer=None):
             rows=json.loads((ROOT/'models/256'/key/'parts.json').read_text())
         yield key,rows
     if small:
-        for key in ['fit-check/front-pin','fit-check/256-joints','common/pegboard-40','common/pegboard-60','compatibility/ht-right-40','compatibility/ht-right-60']:
+        for key in ['fit-check/stack-seat','fit-check/256-joints','common/pegboard-40','common/pegboard-60']:
             yield key,json.loads((ROOT/'models/256'/key/'parts.json').read_text())
 
 
 def nested_layout(printer,key):
     return key in TOP_PROFILES or TARGETS[printer]['group']=='256' and (
-        key.startswith(('ams2pro/','ams2pro-ht/','common/','compatibility/')) or key in ('fit-check/256-joints','fit-check/front-pin'))
+        key.startswith(('ams2pro/','ams2pro-ht/','common/')) or key in ('fit-check/256-joints','fit-check/stack-seat'))
 
 
 def run(args,folder,log):
@@ -77,6 +79,9 @@ def orient_for_target(mesh,source):
     rotation=([1,0,0],180) if '3drawers_divider_' in source.stem else None
     if source.parent.parent.name=='06-device-top':
         rotation=print_rotation(source.stem.partition('-')[2])
+    elif TARGET['group']=='h-series' and ('end_left' in source.stem or 'end_right' in source.stem):
+        # The recessed frame has a broad, flat underside and its guide rim faces up.
+        rotation=([1,0,0],0)
     return orient_for_area(mesh,TARGET['area'],TARGET['height'],preferred_yaw=yaw,rotation=rotation)
 
 
@@ -117,13 +122,13 @@ def build(key,rows,slice_project):
         if pose['bed_contact_area_mm2']<1 or np.any(printed.extents>np.array([x1-x0-6,y1-y0-6,TARGET['height']])):blockers.append(r['id']+': no planar bed contact or exceeds build height')
         printed.apply_translation([cx-printed.bounds.mean(axis=0)[0],cy-printed.bounds.mean(axis=0)[1],0]);path=work/(r['id']+'-'+source.stem+'.stl');printed.export(path);inputs.append(str(path))
     # Consume the published manufacturing findings instead of guessing by layer name.
-    ht=key.startswith('ams2pro-ht/') or key in ('fit-check/ht-top','replacement/ht-top-right')
+    ht=key.startswith('ams2pro-ht/') or key in ('fit-check/ht-top','fit-check/ht-rails','replacement/ht-top-right')
     validation=ROOT/('models/ams2pro+ht/validation.json' if ht else 'models/ams2pro/printing.json')
     report['validation_source']={'file':str(validation.relative_to(ROOT)),'sha256':digest(validation)}
     for failure in json.loads(validation.read_text()).get('printing_failures',[]):
         if any(Path(r['file']).stem.endswith(failure['part']) for r in rows):
             blockers.append(failure['part']+': '+', '.join(sorted({e['code'] for e in failure['errors']})))
-    if key in ('fit-check/interfaces','fit-check/ht-top') and not blockers:
+    if key in ('fit-check/interfaces','fit-check/ht-top','fit-check/ht-rails') and not blockers:
         checks=[]
         for path,r in zip(inputs,report['parts']):
             result=subprocess.run(['cad','stl','dfm',path,'--process','printing','--technology','fdm','--material','petg',

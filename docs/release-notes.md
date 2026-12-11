@@ -1,4 +1,32 @@
-# 全系列通用尾锁 / One rear key for all layers
+# 45° 层间凹座 / Recessed stacking seat
+
+399 mm 和 495 mm 的普通、洞洞板端框和设备顶件现以 45° 斜面直接堆叠。端框顶面凹深 1.4 mm，单侧水平余量 0.30 mm，平面承重。旧弧脚与圆销工程退出当前下载。HT 整套现有 49 件，四层加顶件总高 246 mm。X2D PETG Matte 前角试件为 10.05 g、32 分 35 秒，整盘零支撑。
+
+Both widths use mating 45° seats instead of separate stacking pins. The layers retain their 40 and 60 mm pitch. The HT example has 49 parts and stands 246 mm tall. Use matching sloped frames and tops when upgrading. The revised interface is awaiting a physical print. [前角试印 / Front corner trial](ht-top-printing.md)
+
+已重切 78 个受影响工程。X2D、P2S 各 18 个，分别切 PETG Basic 和 Matte。H2S、H2C、H3C 各 14 个，切 PETG Basic。按机型和耗材合计 114 组、244 盘。 / The 78 revised projects were sliced in Bambu Studio for these five printers. The material variants bring the total to 114 slices covering 244 plates. [整层切片对照 / Layer comparisons](256-printing.md)
+
+X2D 的无 HT 顶件用 PETG Matte 比圆销版多约 20 分钟。60 mm 选装洞洞板保留外侧贴板的摆向以减少孔内支撑，两块合计比圆销版多 0.68 g 支撑。
+
+## 过往改版 / Earlier revisions
+
+### 层间销斜倒角 / Chamfered stacking pins
+
+两种宽度的端框一体销和顶件定位销采用 0.7 mm × 45° 斜倒角。HT 活动销 F06、F07 两端相同，原配合孔可直接使用。X2D PETG Matte 前角试件共 10.97 g，约 34 分钟，销上零支撑。
+
+Both widths use a 0.7 mm × 45° lead on the locating pins. The two removable HT dowels fit the existing sockets either end first. Their chamfers are support-free in the X2D PETG Matte front-corner slice. [前角试件 / Front-corner trial](ht-top-printing.md)
+
+H 系列的五槽层把左右 40 mm 端框各自放在外侧大面上。H2S 无 HT 版仍是两盘，总耗材由 540 g 降至 520 g，约快 29 分钟。
+
+The H-series five-slot projects place each 40 mm end frame on its outer face. The AMS-only H2S slice takes about 29 minutes less and uses 20 g less across the same two plates.
+
+## HT 顶件拼缝 / HT top rail seams
+
+根据 PETG Matte 试打，F02、F05 改用两处带横肩的 T 形榫，竖直装入。两段直边贴合，后段底部的斜搭边遮住接缝。每根轨在 CAD 中的前后游隙为 0.15 mm。四件试配盘 `fit-check/ht-rails` 同时覆盖内外轨。正式件使用同版 F02 和 F05。
+
+The revised F02 and F05 seat vertically against straight faces with an overlapping ledge below the joint. The T-head shoulders limit axial play to 0.15 mm per rail in CAD. Print the four-piece `fit-check/ht-rails` project before replacing the matching pair. [试配方法 / Fit test](ht-top-printing.md)
+
+## 全系列通用尾锁 / One rear key for all layers
 
 399 mm 和 495 mm 的板架、抽屉及顶件共用同款蝴蝶锁片。每道层缝打印两片，普通、洞洞板和过渡端框均可互换使用。 / Both widths use the same rear bowtie on every rack, drawer and top. Print two per seam for the plain, pegboard or transition ends. [通用尾锁 STL / Rear key STL](../models/common/rear-lock.stl)
 

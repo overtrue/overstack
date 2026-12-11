@@ -11,8 +11,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="60998"/>
-    <metadata key="weight" value="542.28"/>
+    <metadata key="prediction" value="42641"/>
+    <metadata key="weight" value="381.50"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -28,18 +28,44 @@
     <object identify_id="246" name="NA07J-NA07J_1" skipped="false" />
     <object identify_id="247" name="NA01a-NA01a_1" skipped="false" />
     <object identify_id="248" name="NA01b-NA01b_1" skipped="false" />
-    <object identify_id="249" name="NA02a-NA02a_1" skipped="false" />
-    <object identify_id="250" name="NA02b-NA02b_1" skipped="false" />
-    <object identify_id="251" name="NA04b-NA04b_1" skipped="false" />
-    <object identify_id="252" name="NA03b-NA03b_1" skipped="false" />
-    <object identify_id="253" name="NA04a-NA04a_1" skipped="false" />
-    <object identify_id="254" name="NA03a-NA03a_1" skipped="false" />
-    <object identify_id="255" name="KEY-left-lock_left_1" skipped="false" />
-    <object identify_id="256" name="KEY-right-lock_right_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="180.36" used_g="542.28" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <object identify_id="249" name="NA04b-NA04b_1" skipped="false" />
+    <object identify_id="250" name="NA03b-NA03b_1" skipped="false" />
+    <object identify_id="251" name="NA04a-NA04a_1" skipped="false" />
+    <object identify_id="252" name="NA03a-NA03a_1" skipped="false" />
+    <object identify_id="253" name="KEY-left-lock_left_1" skipped="false" />
+    <object identify_id="254" name="KEY-right-lock_right_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="126.89" used_g="381.50" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
       <layer_filament_list filament_list="0" layer_ranges="0 746" />
+    </layer_filament_lists>
+  </plate>
+  <plate>
+    <metadata key="index" value="2"/>
+    <metadata key="extruder_type" value="0"/>
+    <metadata key="nozzle_volume_type" value="0"/>
+    <metadata key="printer_model_id" value=""/>
+    <metadata key="nozzle_diameters" value="0.4"/>
+    <metadata key="timelapse_type" value="0"/>
+    <metadata key="prediction" value="15351"/>
+    <metadata key="weight" value="141.28"/>
+    <metadata key="pause_count" value="0"/>
+    <metadata key="first_layer_time" value="0.000000"/>
+    <metadata key="outside" value="false"/>
+    <metadata key="support_used" value="true"/>
+    <metadata key="label_object_enabled" value="true"/>
+    <metadata key="support_material_on_wipe_tower" value="false"/>
+    <metadata key="enable_filament_dynamic_map" value="false"/>
+    <metadata key="has_filament_switcher" value="false"/>
+    <metadata key="multi_nozzle_diameter_mode" value="0"/>
+    <metadata key="filament_maps" value="1"/>
+    <metadata key="limit_filament_maps" value="0"/>
+    <object identify_id="255" name="NA02a-NA02a_1" skipped="false" />
+    <object identify_id="256" name="NA02b-NA02b_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="46.99" used_g="141.28" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
+    <layer_filament_lists>
+      <layer_filament_list filament_list="0" layer_ranges="0 206" />
     </layer_filament_lists>
   </plate>
 </config>

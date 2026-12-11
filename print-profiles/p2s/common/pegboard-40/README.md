@@ -10,13 +10,13 @@ P2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](p2s-04-petg-matte.3mf)
 
-Matte · 2 盘 / plates · 9.89 h · 260.63 g · 支撑 / support 33.30 g
+Matte · 2 盘 / plates · 9.93 h · 260.84 g · 支撑 / support 33.66 g
 
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
 
 [打开摆盘工程 / Open project](p2s-04-petg.3mf)
 
-预计 / Estimate: 9.6 h · 237.8 g PETG
+预计 / Estimate: 9.7 h · 238.0 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |

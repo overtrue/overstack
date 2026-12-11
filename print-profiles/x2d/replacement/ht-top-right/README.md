@@ -14,30 +14,30 @@ The original matte PETG print had stuck supports and gaps at the stacking foot a
 
 [PETG Matte · 打开工程 / Open project](x2d-04-petg-matte.3mf)
 
-Matte · 2 盘 / plates · 5.23 h · 177.83 g · 支撑 / support 0.63 g
+Matte · 2 盘 / plates · 5.23 h · 177.15 g · 支撑 / support 0.63 g
 
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
 
-F02、F05 平放打印，F06、F07 为相同的圆柱销，任一端贴板。将前后段的两处燕尾竖直合拢，再把圆销放入下层右侧前后孔。F03、F04 都是同一片蝴蝶锁片。右侧用其中一片，大面贴板打印，装好后从后面水平推入 F05。
+F02、F05 平放打印，竖直合拢两处 T 形榫。把整块顶件放入下层的 45° 凹口，从后方插入 F04。
 
-Print F02 and F05 flat and the identical F06 and F07 dowels on end. Join both dovetails vertically and place the dowels in the holes of the lower frame. F03 and F04 are identical bowties. Print either on its broad face and slide it into F05 from the rear.
+Print F02 and F05 flat and lower their T-heads together. Seat the top in the recessed frame, then insert F04 from the rear.
 
 摆盘切片对比 / Sliced layout comparison:
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 1 | 2 |
-| Estimated hours | 9.015 | 5.051 |
-| PETG g | 202.44 | 162.26 |
-| Support extrusion g | 34.524 | 0.573 |
+| Plates | 2 | 2 |
+| Estimated hours | 5.085 | 5.049 |
+| PETG g | 162.75 | 161.63 |
+| Support extrusion g | 0.573 | 0.573 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](x2d-04-petg.3mf)
 
-预计 / Estimate: 5.1 h · 162.3 g PETG
+预计 / Estimate: 5.0 h · 161.6 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 F02, F04, F06, F07 | ![Plate 1](plate_1.png) |
+| 1 | 01 F02, F04 | ![Plate 1](plate_1.png) |
 | 2 | 02 F05 | ![Plate 2](plate_2.png) |

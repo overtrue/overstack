@@ -5,7 +5,6 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src/oversta
 from geometry import *
 from base import build_module
 from fabrication import orient
-from surfaces import top_parts
 from layer_locks import REAR_LOCK_FILE,flat_layer_lock,layer_lock,check_layer_locks
 from multi_drawers import drawer_template,variant
 import compact,pegboard
@@ -27,7 +26,7 @@ def scene(parts):
         color=[157,182,184,255]
         if 'end_' in name or 'top_' in name:color=[205,211,215,255]
         if 'drawer_' in name:color=[204,181,145,255]
-        if 'lock' in name or name.startswith('ht_foot_'):color=[213,128,66,255]
+        if 'lock' in name:color=[213,128,66,255]
         m.visual.vertex_colors=color;m.apply_scale(.001)
         m.apply_transform(trimesh.transformations.rotation_matrix(-np.pi/2,[1,0,0]))
         result.add_geometry(m,node_name=name)
@@ -75,7 +74,7 @@ def build():
             for i,m in enumerate(compact.split_drawer(drawer),1):parts[f'drawer_half_{i}']=m
         layers.append((f'{count}-drawer-layer',60,parts))
         report.setdefault('drawer_travel',[]).extend({'count':count,**r} for r in tests)
-    tops=compact.top_parts(top_parts())
+    tops=compact.top_parts()
     layers.append(('device-top',26,{f'top_{i}':m for i,m in enumerate(tops,1)}))
     assembly={};peg_assembly={};z=0
     for layer_index,(slug,H,parts) in enumerate(layers):

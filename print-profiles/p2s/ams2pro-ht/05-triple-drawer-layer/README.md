@@ -10,7 +10,7 @@ P2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 [PETG Matte · 打开工程 / Open project](p2s-04-petg-matte.3mf)
 
-Matte · 3 盘 / plates · 47.17 h · 1744.48 g · 支撑 / support 19.46 g
+Matte · 3 盘 / plates · 46.28 h · 1730.82 g · 支撑 / support 9.80 g
 
 同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.
 
@@ -20,19 +20,19 @@ Matte · 3 盘 / plates · 47.17 h · 1744.48 g · 支撑 / support 19.46 g
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 10 | 3 |
-| Estimated hours | 63.562 | 44.693 |
-| PETG g | 1737.36 | 1591.68 |
-| Support extrusion g | 280.11 | 17.759 |
+| Plates | 3 | 3 |
+| Estimated hours | 44.693 | 43.846 |
+| PETG g | 1591.67 | 1579.22 |
+| Support extrusion g | 17.759 | 8.944 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](p2s-04-petg.3mf)
 
-预计 / Estimate: 44.7 h · 1591.7 g PETG
+预计 / Estimate: 43.8 h · 1579.2 g PETG
 
 | Plate | Parts | Preview |
 | --- | --- | --- |
-| 1 | 01 E14, E15, E03a, E04a, E08, E01a, E01b, E02a, E02b, E12, E13 | ![Plate 1](plate_1.png) |
-| 2 | 02 E05a, E03b, E04b, E05b, E10 | ![Plate 2](plate_2.png) |
-| 3 | 03 E09, E11, E06a, E06b, E07a, E07b | ![Plate 3](plate_3.png) |
+| 1 | 01 E14, E15, E06a, E07a, E03a, E01a, E01b, E02a, E12, E13 | ![Plate 1](plate_1.png) |
+| 2 | 02 E06b, E07b, E04a, E05a, E08, E02b | ![Plate 2](plate_2.png) |
+| 3 | 03 E03b, E04b, E05b, E10, E09, E11 | ![Plate 3](plate_3.png) |

@@ -82,7 +82,7 @@ def device(key,xcenter,z,rotate=False):
 device('ams-2-pro',.1995 if no_ht else .1875,top+.016)
 if not no_ht:device('ams-ht',.4308,top+.0105,rotate=True)
 floor=material('Studio background',(.78,.79,.75),.85)
-cube('Studio floor',(.25,.1,-.008),(200,200,.01),floor,0)
+cube('Studio floor',(.25,.1,-.005),(200,200,.01),floor,0)
 cam=bpy.data.objects.new('Camera',bpy.data.cameras.new('Camera'));scene.collection.objects.link(cam);scene.camera=cam
 center=Vector((.1995 if no_ht else .2475,.139,(top+.255)/2))
 cam.location=center+Vector((.88,-1.60,.89));cam.rotation_euler=(center-cam.location).to_track_quat('-Z','Y').to_euler()

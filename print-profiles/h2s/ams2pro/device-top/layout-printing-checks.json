@@ -1,13 +1,13 @@
 [
   {
     "id": "NE01",
-    "source_sha256": "a8d89d72db03f59cdae605537e5f0d2c6ce8417ed999c583dd5a469859ee9f56",
+    "source_sha256": "64b3bb2bdf613f0f0b19cb8e2bd7fb01ed7481981aca2c12d9df10e42e4004a7",
     "assembly_to_print": [
       [
-        6.123233995736766e-17,
+        1.0,
         0.0,
-        -1.0,
-        26.0
+        0.0,
+        0.0
       ],
       [
         0.0,
@@ -16,9 +16,9 @@
         0.0
       ],
       [
-        1.0,
         0.0,
-        6.123233995736766e-17,
+        0.0,
+        1.0,
         0.0
       ],
       [
@@ -31,18 +31,19 @@
     "status": "ok",
     "errors": [],
     "warnings": [
+      "printing.bridge_length",
       "printing.overhang_angle"
     ]
   },
   {
     "id": "NE02",
-    "source_sha256": "5e63b5e48ffb68f1b05ce6c46b2431433cbf7649b59e57f7fcd2db73a2ff9de9",
+    "source_sha256": "5c0196e3196a348de520ee2fbf1dc395a67249313694d2a53b6b2603f59816d0",
     "assembly_to_print": [
       [
-        6.123233995736766e-17,
-        0.0,
         1.0,
-        2.9999999999999765
+        0.0,
+        0.0,
+        -199.8000030517578
       ],
       [
         0.0,
@@ -51,10 +52,10 @@
         0.0
       ],
       [
-        -1.0,
         0.0,
-        6.123233995736766e-17,
-        399.0
+        0.0,
+        1.0,
+        0.0
       ],
       [
         0.0,
@@ -66,6 +67,7 @@
     "status": "ok",
     "errors": [],
     "warnings": [
+      "printing.bridge_length",
       "printing.overhang_angle"
     ]
   },
