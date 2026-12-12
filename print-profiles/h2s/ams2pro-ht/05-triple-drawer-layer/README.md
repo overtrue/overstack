@@ -16,20 +16,21 @@ H2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 4 | 4 |
-| Estimated hours | 54.038 | 51.147 |
-| PETG g | 1711.04 | 1688.78 |
-| Support extrusion g | 143.572 | 120.602 |
+| Plates | 4 | 3 |
+| Estimated hours | 51.147 | 39.521 |
+| PETG g | 1688.78 | 1590.89 |
+| Support extrusion g | 120.602 | 8.514 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](h2s-04-petg.3mf)
 
-预计 / Estimate: 51.1 h · 1688.8 g PETG
+预计 / Estimate: 39.5 h · 1590.9 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 E01, E02, E03, E06 | ![Plate 1](plate_1.png) |
-| 2 | 02 E04, E05, E12, E13 | ![Plate 2](plate_2.png) |
-| 3 | 03 E07, E08, E09, E10, E11 | ![Plate 3](plate_3.png) |
-| 4 | 04 E14, E15 | ![Plate 4](plate_4.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | E01, E02, E03, E04, E08, E12, E13 | 691.3 g · 16h 04m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |
+| 2 | E05, E06, E07, E14, E15 | 849.5 g · 21h 58m | ![Top 2](top_2.png) | ![Plate 2](plate_2.png) |
+| 3 | E09, E10, E11 | 50.1 g · 1h 29m | ![Top 3](top_3.png) | ![Plate 3](plate_3.png) |

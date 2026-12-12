@@ -12,9 +12,9 @@ Beds smaller than 256 × 256 mm are unsupported. Profiles cover 256 mm and H-ser
 
 All printers use the same layout priorities: stable bed contact, strength and printing efficiency. Thin connectors lie on broad faces, mirrored parts are checked separately, and overhang height and contact area are considered before standing a long part upright. Packing reserves brim and support clearance around projected outlines. For profiles with a previous revision, `layout-validation.json` compares sliced plate count, time, total material and support extrusion before and after the change. Orientation and packing are heuristics, not a proof of a global optimum.
 
-带凸台和导轨的侧板单独比较方向。H2S 单件侧板对比中，低侧放约 3.0 h、3.3 g 支撑；平放约 5.7 h、28.2 g 支撑，因此保留低侧放。以上均为相同工艺的切片估算，未实物验证。
+H 系列的双、三抽屉底面平放。隔板用中间底脚和两端定位舌着床。板托全部按前段 a、后段 b 打印，保持槽口竖直。带 J 的横梁是整件。单抽屉须成对打印同版 NC09、NC10。[各机型实切对比](../docs/print-optimization.md)
 
-Side panels with rails and protrusions are compared separately. An H2S single-panel comparison estimated 3.0 h and 3.3 g of support in the low side pose, versus 5.7 h and 28.2 g when laid flat, so the low side pose is retained. Both use the same process settings; neither is physically validated.
+H-series double and triple drawers rest on their floors. The divider foot and both tabs share a bed plane. All plate carriers use front (a) and rear (b) sections with vertical slots. Print J beams whole and NC09/NC10 as a matched pair. [Per-printer slice results](../docs/print-optimization.md)
 
 X2D、P2S 用 `fit-check/stack-seat` 试前角凹座。五种机型可用 `fit-check/ht-top` 试后锁槽和外轨，用 `fit-check/ht-rails` 试两根轨的拼缝。只换右侧顶件选 `replacement/ht-top-right`。
 

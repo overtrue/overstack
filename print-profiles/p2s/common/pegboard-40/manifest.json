@@ -7,7 +7,7 @@
   "layer_mm": 0.2,
   "end_style": null,
   "studio_version": "02.09.01.70",
-  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
+  "source_commit": "7ae0d2ee0c57bd966e44df2751138428a4cca2c8",
   "physical_fit": "not_verified",
   "load_test": "not_verified",
   "makerworld_ready": false,
@@ -19,21 +19,21 @@
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
-          -0.7071067811865475,
-          -0.7071067811865476,
-          232.21386802062153
-        ],
-        [
-          4.329780281177466e-17,
           0.7071067811865476,
           -0.7071067811865475,
-          29.274221820082385
+          0.0,
+          196.7264400637114
         ],
         [
-          1.0,
+          0.7071067811865475,
+          0.7071067811865476,
           0.0,
-          6.123233995736766e-17,
+          -6.2132034394294005
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
           -0.0
         ],
         [
@@ -44,12 +44,12 @@
         ]
       ],
       "bounds_mm": [
-        232.21386802062153,
-        232.21386802062153,
-        60.0
+        239.15284693490426,
+        239.1528496323026,
+        41.400001525878906
       ],
-      "downward_area_mm2": 5002.60413470215,
-      "bed_contact_area_mm2": 9641.031531961708,
+      "downward_area_mm2": 1327.443438645489,
+      "bed_contact_area_mm2": 5737.21252349714,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -64,22 +64,22 @@
       "quantity": 1,
       "assembly_to_print": [
         [
-          4.329780281177467e-17,
+          0.7071067811865476,
           -0.7071067811865475,
-          0.7071067811865476,
-          202.9396462005391
-        ],
-        [
-          4.329780281177466e-17,
-          0.7071067811865476,
-          0.7071067811865475,
-          -1.8834544223121976e-14
-        ],
-        [
-          -1.0,
           0.0,
-          6.123233995736766e-17,
-          495.0
+          -104.6518036156091
+        ],
+        [
+          0.7071067811865475,
+          0.7071067811865476,
+          0.0,
+          -307.59144981614816
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0
         ],
         [
           0.0,
@@ -89,12 +89,12 @@
         ]
       ],
       "bounds_mm": [
-        232.2138680206215,
-        232.21386802062153,
-        60.0
+        239.15284693490423,
+        239.15284423750597,
+        41.400001525878906
       ],
-      "downward_area_mm2": 5005.734486869635,
-      "bed_contact_area_mm2": 9636.2909553441,
+      "downward_area_mm2": 1302.189704896269,
+      "bed_contact_area_mm2": 5737.216869274276,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -118,12 +118,12 @@
   "model_source_hashes": {
     "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
     "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
-    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
+    "src/overstack/compact.py": "6855dbe73a6113803a7e418fc5e6df4aa485e797caa12d064b8129c5c8ecdd26",
     "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
     "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
     "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
     "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
-    "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
+    "src/overstack/multi_drawers.py": "b24172ae3dd1094aca5f3996db6e3162ae580a4ce055631cd23c510214a9f802",
     "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
     "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
     "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
@@ -133,17 +133,17 @@
     "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
     "tools/package.py": "06095ecfdc9dc674cd380564db94cb399b1dcd4a38d53e3febb297707abc49da",
     "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
-    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_variants.py": "824cf2ea7eded1239b95ac5faf343de9fb4aa2161872c4511ad552051eec0726",
     "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
-    "tools/build_small_bed.py": "61574f19b434c3f5fa7b12823409b23f9b2ea2bddd3bde54935967cecba7824e"
+    "tools/build_small_bed.py": "a18945083ac9dc29cf9bc0cb5249d5c4b8194a4a25aa9d712c8e9ed5fe31b683"
   },
   "layout_source_hashes": {
     "tools/print_layout.py": "084555f552e50dcbeffa45d956c0beee7b1b731585d518f756fe84d8377c0abe",
-    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
+    "tools/build_print_profiles.py": "4e26351a1ef7363288bf2c33d8e6f84a57fc1049a76b54f0899efd46deaa5562"
   },
   "validation_source": {
     "file": "models/ams2pro/printing.json",
-    "sha256": "3102015664fc5c4337939de53cd8edf895768acac1567148b16a34190635c559"
+    "sha256": "5e2d8fd55738af7ce0d7dd9f5dd0e70b529870a2aa00f843b79588070d0f7b66"
   },
   "preset_hashes": {
     "printer.json": "7e153a231548bcbaacc0754241d02a72450162456432532aa77153971ed81651",
@@ -159,7 +159,12 @@
     "enable_support": "1",
     "support_type": "tree(auto)",
     "brim_type": "outer_only",
-    "brim_width": "3"
+    "brim_width": "3",
+    "bridge_no_support": "1",
+    "max_bridge_length": "7",
+    "support_threshold_angle": "12",
+    "support_on_build_plate_only": "1",
+    "support_remove_small_overhang": "1"
   },
   "plates": [
     {
@@ -177,10 +182,10 @@
       ]
     }
   ],
-  "project_sha256": "f04cc79ac00a8d2be8fd3bdce5ec7b85619c8091313cb5aa8ce76dcbacb15fee",
+  "project_sha256": "1c22eb32f979908658dc52d136b3f6e1eac2b1415cf35fd5d165058df0fe5340",
   "slice_exit_code": 0,
   "gcode_files": [
-    "Metadata/plate_2.gcode",
-    "Metadata/plate_1.gcode"
+    "Metadata/plate_1.gcode",
+    "Metadata/plate_2.gcode"
   ]
 }

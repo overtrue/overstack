@@ -6,6 +6,7 @@ from geometry import *
 from base import build_module
 from fabrication import orient
 from layer_locks import REAR_LOCK_FILE,flat_layer_lock,layer_lock,check_layer_locks
+from small_bed import split
 from multi_drawers import drawer_template,variant
 import compact,pegboard
 from trimesh.exchange.threemf import export_3MF
@@ -71,7 +72,7 @@ def build():
         parts,tests=variant(count,template,width=399)
         if count==1:
             drawer=parts.pop('drawer_1')
-            for i,m in enumerate(compact.split_drawer(drawer),1):parts[f'drawer_half_{i}']=m
+            for i,m in enumerate(split(drawer,'drawer'),1):parts[f'drawer_half_{i}']=m
         layers.append((f'{count}-drawer-layer',60,parts))
         report.setdefault('drawer_travel',[]).extend({'count':count,**r} for r in tests)
     tops=compact.top_parts()

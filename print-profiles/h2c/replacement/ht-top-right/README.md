@@ -33,6 +33,8 @@ Print F02 and F05 flat and lower their T-heads together. Seat the top in the rec
 
 预计 / Estimate: 5.0 h · 165.0 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 F02, F04, F05 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | F02, F04, F05 | 165.0 g · 5h 01m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

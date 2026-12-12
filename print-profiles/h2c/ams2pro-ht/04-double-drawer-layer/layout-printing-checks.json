@@ -1,7 +1,7 @@
 [
   {
     "id": "D01",
-    "source_sha256": "a8ddd98564a01e71321e43c4040cfc78cc69f4cc1dbcc4303c027ab3cbe01a27",
+    "source_sha256": "7ab3d403f715c37a468a80f65d64b02fcda07a06defb6a2418670143b1c90a0b",
     "assembly_to_print": [
       [
         1.0,
@@ -36,7 +36,7 @@
   },
   {
     "id": "D02",
-    "source_sha256": "4dd76f7dca904ba41eb372675c4ee1f43cf1a582dc08054295ee0d1d60520710",
+    "source_sha256": "10b3aba50fd2a767b131d4de18f3f5674c909170eaea2518c80fdc1c774aec0e",
     "assembly_to_print": [
       [
         1.0,
@@ -54,7 +54,7 @@
         0.0,
         0.0,
         1.0,
-        -6.5
+        -8.5
       ],
       [
         0.0,
@@ -66,13 +66,12 @@
     "status": "ok",
     "errors": [],
     "warnings": [
-      "printing.bridge_length",
-      "printing.overhang_angle"
+      "printing.bridge_length"
     ]
   },
   {
     "id": "D03",
-    "source_sha256": "c460e6da412713764c2f8a1c3a7da3dd6434c3c61c01a703d7fd592ccff171cb",
+    "source_sha256": "68dee32d3af2741d9277f0db72ff15b9842521df9a93faa0bb7f06e4148f7422",
     "assembly_to_print": [
       [
         1.0,
@@ -90,7 +89,7 @@
         0.0,
         0.0,
         1.0,
-        -6.5
+        -8.5
       ],
       [
         0.0,
@@ -102,8 +101,7 @@
     "status": "ok",
     "errors": [],
     "warnings": [
-      "printing.bridge_length",
-      "printing.overhang_angle"
+      "printing.bridge_length"
     ]
   },
   {
@@ -183,16 +181,16 @@
     "source_sha256": "5bbc609edd07656490073cbaa324a1eb8e76e2e40b87733410390aa6bab13220",
     "assembly_to_print": [
       [
+        6.123233995736766e-17,
         1.0,
-        0.0,
-        0.0,
-        -63.5
+        1.2246467991473532e-16,
+        -4.133182947122317e-15
       ],
       [
-        0.0,
-        -1.0,
-        -1.2246467991473532e-16,
-        24.0
+        1.0,
+        -6.123233995736766e-17,
+        -7.498798913309288e-33,
+        -63.5
       ],
       [
         0.0,
@@ -254,16 +252,16 @@
     "source_sha256": "c524baf11b4502dbdbba2a77cb04c8afc4569846203fff8b5bd5931c421088cf",
     "assembly_to_print": [
       [
+        6.123233995736766e-17,
         1.0,
-        0.0,
-        0.0,
-        -63.5
+        1.2246467991473532e-16,
+        -263.0
       ],
       [
-        0.0,
-        -1.0,
-        -1.2246467991473532e-16,
-        287.0
+        1.0,
+        -6.123233995736766e-17,
+        -7.498798913309288e-33,
+        -63.499999999999986
       ],
       [
         0.0,
@@ -388,7 +386,7 @@
   },
   {
     "id": "D12",
-    "source_sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e",
+    "source_sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1",
     "assembly_to_print": [
       [
         1.0,
@@ -423,7 +421,7 @@
   },
   {
     "id": "D13",
-    "source_sha256": "bcc1e988e4086c84919424ba4853b073b163e7974092f38cbd4aa86cb53218fc",
+    "source_sha256": "afbe9847cfbbfe54db2e84f6a149ec743102ad6617c93edcb6308cda1f08163f",
     "assembly_to_print": [
       [
         1.0,

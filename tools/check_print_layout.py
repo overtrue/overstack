@@ -10,14 +10,14 @@ from print_layout import orient_for_area,pack,top_footprints,top_bed_bounds
 from print_profile_targets import TARGETS
 
 
-def validate(groups,parts,target,*,top=False):
+def validate(groups,parts,target,*,top=False,local_clearance=False):
     area=box(*target['area']);seen=[]
     for group in groups:
         shapes=[]
         for obj in group:
             m=trimesh.load_mesh(obj['path'])
             dx=obj.get('pos_x',[0])[0];dy=obj.get('pos_y',[0])[0]
-            bed,space=top_footprints(m,3) if top else (MultiPoint(m.vertices[:,:2]).convex_hull.buffer(3),)*2
+            bed,space=top_footprints(m,3,local_clearance=local_clearance) if top else (MultiPoint(m.vertices[:,:2]).convex_hull.buffer(3),)*2
             shape=translate(space,xoff=dx,yoff=dy)
             envelope=box(*top_bed_bounds(bed,space,target)) if top else bed
             assert area.buffer(.001).covers(translate(envelope,xoff=dx,yoff=dy)),('brim or support outside bed',obj['path'])
@@ -88,15 +88,37 @@ def validate_profile(manifest,recipes,pose_cache):
             assert np.allclose(part[field],pose[field],atol=.0001),(manifest,part['id'],'orientation changed')
         for field in ['supports_required','brim_mm']:
             assert part[field]==pose[field],(manifest,part['id'],'support settings changed')
+        normal=np.array(part['assembly_to_print'])[2,:3]
+        if report['profile'].startswith('common/pegboard-'):
+            assert np.allclose(normal,[0,0,1]) and part['bed_contact_area_mm2']>5500,(manifest,part['id'],'pegboard base')
+        if report['profile'].endswith('slot-plate-layer') and part['id'].rstrip('ab') in ('NA03','NA04','NB03','NB04','A01','A02','B03','B04'):
+            assert part['id'].endswith(('a','b')),(manifest,part['id'],'unsplit carrier')
+            sign=1 if part['id'].endswith('a') else -1
+            assert np.allclose(normal,[0,sign,0]) and part['bed_contact_area_mm2']>290,(manifest,part['id'],'carrier end')
+        if target['group']=='h-series' and report['profile'].endswith('drawer-layer'):
+            if source.stem.endswith(('drawer_1','drawer_2','drawer_3')):
+                footprint=np.prod(part['bounds_mm'][:2])
+                assert np.allclose(normal,[0,0,1]) and part['bed_contact_area_mm2']>.98*footprint,(manifest,part['id'],'suspended floor')
+            if 'divider_' in source.stem:
+                assert np.allclose(normal,[0,0,1]) and part['bed_contact_area_mm2']>2000,(manifest,part['id'],'divider rests on tabs')
         if target['group']=='h-series' and ('end_left' in source.stem or 'end_right' in source.stem):
             assert np.allclose(np.array(part['assembly_to_print'])[2,:3],[0,0,1]),(manifest,part['id'],'seat must face up')
             assert part['bed_contact_area_mm2']>8500,(manifest,part['id'],'insufficient flat base')
     folder=ROOT/'output/print-profiles'/key/report['profile']
     groups=[g['objects'] for g in json.loads((folder/'assembly.json').read_text())['plates']]
     paths=[str(folder/(p['id']+'-'+Path(p['source']).stem+'.stl')) for p in report['parts']]
-    top=builder.nested_layout(key,report['profile'])
-    validate(groups,paths,target,top=top)
-    expected=pack(paths,report['parts'],target,top=top,tall_first=report['profile']=='ams2pro-ht/06-device-top')
+    if target['group']=='256' and report['profile']=='ams2pro-ht/02-eight-slot-plate-layer':
+        assert len(groups)<=2,(manifest,'a carrier was left on a separate plate')
+    if target['group']=='h-series':
+        if report['profile']=='ams2pro-ht/01-five-slot-plate-layer':
+            assert len(groups)==1,(manifest,'five-slot layer split')
+        if report['profile']=='ams2pro/2-drawer-layer':
+            assert len(groups)==2,(manifest,'compact drawer grouping')
+        if report['profile']=='ams2pro/device-top' and key in ('h2s','h3c'):
+            assert len(groups)==1,(manifest,'top frames split')
+    options=builder.packing_options(key,report['profile'])
+    validate(groups,paths,target,top=options['top'],local_clearance=options['local_clearance'])
+    expected=pack(paths,report['parts'],target,**options)
     assert len(expected)==len(groups),(manifest,'layout no longer matches packing rules')
     for actual,wanted in zip(groups,expected):
         assert [o['path'] for o in actual]==[o['path'] for o in wanted],(manifest,'different grouping')
@@ -134,7 +156,11 @@ if __name__=='__main__':
     paths=[obj['path'] for group in groups for obj in group]
     validate(groups,paths,TARGETS['x2d'],top=True)
     assert any('NC05J-' in path for path in paths) and any('NC07J-' in path for path in paths),'compact beams missing'
-    assert len(groups)<=6,'AMS-only single drawer layout regressed'
+    assert len(groups)<=3,'AMS-only single drawer layout regressed'
+    for group in groups:
+        names=[Path(obj['path']).stem for obj in group]
+        if any('drawer_half_' in name for name in names):
+            assert sum(name.startswith(('NC05J-','NC07J-')) for name in names)==1,('missing flat beam',names)
     drawer_layer=ROOT/'models/ams2pro/1-drawer-layer'
     for name in ['front_beam_1','front_beam_2']:
         m=trimesh.load_mesh(drawer_layer/(name+'.stl'))
@@ -153,7 +179,7 @@ if __name__=='__main__':
         assert pose['bounds_mm'][2]<=height+.001,('unnecessary tall pose',source,pose)
     for name in ['E01-3drawers_divider_1.stl','E02-3drawers_divider_2.stl']:
         m=trimesh.load_mesh(ROOT/'models/ams2pro+ht/05-triple-drawer-layer/parts'/name)
-        _,pose=orient_for_area(m,TARGETS['h2s']['area'],340,rotation=([1,0,0],180))
+        _,pose=orient_for_area(m,TARGETS['h2s']['area'],340,rotation=([1,0,0],0))
         assert pose['bounds_mm'][2]<=58.001 and pose['bed_contact_area_mm2']>2000,pose
     # Two flat drawer bodies fit side by side on the larger bed. Starting in the
     # center used to waste both remaining strips of space and force two plates.

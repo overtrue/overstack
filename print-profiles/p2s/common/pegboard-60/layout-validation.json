@@ -1,0 +1,48 @@
+{
+  "printer": "p2s",
+  "profile": "common/pegboard-60",
+  "before": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 166.24,
+        "seconds": 24626.0,
+        "support_g": 21.18
+      },
+      {
+        "plate": 2,
+        "total_g": 166.12,
+        "seconds": 24615.0,
+        "support_g": 21.037
+      }
+    ],
+    "plate_count": 2,
+    "total_g": 332.36,
+    "hours": 13.678,
+    "support_g": 42.217
+  },
+  "after": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 168.24,
+        "seconds": 18181.0,
+        "support_g": 0.754
+      },
+      {
+        "plate": 2,
+        "total_g": 168.26,
+        "seconds": 18163.0,
+        "support_g": 0.769
+      }
+    ],
+    "plate_count": 2,
+    "total_g": 336.5,
+    "hours": 10.096,
+    "support_g": 1.523
+  },
+  "before_project_sha256": "70529aa4392f027b1893d4b8d4538386c6e00ed525c162472796012627b7b989",
+  "after_project_sha256": "ec613828dbaad4bb756f83e717dd6347df9af3bf116286d584e3823d806fa827",
+  "method": "Support and support interface positive XY extrusion with 1.75 mm PETG at 1.25 g/cm3.",
+  "baseline": "45-degree seat baseline at 7ae0d2e, same printer and PETG Basic filament"
+}

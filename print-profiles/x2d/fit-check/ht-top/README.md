@@ -24,6 +24,8 @@ Matte · 1 盘 / plates · 1.10 h · 30.80 g · 支撑 / support 0.00 g
 
 预计 / Estimate: 1.1 h · 28.1 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 HT01, HT02, HT03, HT05, HT06 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | HT01, HT02, HT03, HT05, HT06 | 28.1 g · 1h 04m | 30.8 g · 1h 06m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

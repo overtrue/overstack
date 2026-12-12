@@ -31,6 +31,8 @@ Matte · 1 盘 / plates · 9.26 h · 300.22 g · 支撑 / support 0.73 g
 
 预计 / Estimate: 8.8 h · 273.9 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 NE01a, NE01b, NE02a, NE02b, NE03, NE04 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | NE01a, NE01b, NE02a, NE02b, NE03, NE04 | 273.9 g · 8h 50m | 300.2 g · 9h 15m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

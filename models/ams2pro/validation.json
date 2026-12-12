@@ -172,12 +172,12 @@
     {
       "name": "1-drawer-layer/side_left",
       "file": "models/ams2pro/1-drawer-layer/side_left.stl",
-      "sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e"
+      "sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1"
     },
     {
       "name": "1-drawer-layer/side_right",
       "file": "models/ams2pro/1-drawer-layer/side_right.stl",
-      "sha256": "905ae193363d5632698269802682b13dae66b5dda4c47ddf658ff71fda00d9de"
+      "sha256": "bdda15434d518ff5712cf4d8f437eb116f3ab18dc29969f4e7b364a509445c7e"
     },
     {
       "name": "1-drawer-layer/front_beam_1",
@@ -202,27 +202,27 @@
     {
       "name": "1-drawer-layer/drawer_half_1",
       "file": "models/ams2pro/1-drawer-layer/drawer_half_1.stl",
-      "sha256": "85cce5feb25497609ccb85a70d30c1391cce8e34199ff937eabb27c3231cbf97"
+      "sha256": "88f4caa20640e3c265fbce29319a744fa936628be9f97e314ea6456811d3b26f"
     },
     {
       "name": "1-drawer-layer/drawer_half_2",
       "file": "models/ams2pro/1-drawer-layer/drawer_half_2.stl",
-      "sha256": "5338c7c3b4e01c3545dbe8d218bcb57b0e2e790e2d8352abd7fb8514209b72fc"
+      "sha256": "dbf4c2fd7a9db79daba87a40bc0c95d5c32aa493b3a6f72aedc34d52c3ca49c1"
     },
     {
       "name": "2-drawer-layer/side_left",
       "file": "models/ams2pro/2-drawer-layer/side_left.stl",
-      "sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e"
+      "sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1"
     },
     {
       "name": "2-drawer-layer/side_right",
       "file": "models/ams2pro/2-drawer-layer/side_right.stl",
-      "sha256": "905ae193363d5632698269802682b13dae66b5dda4c47ddf658ff71fda00d9de"
+      "sha256": "bdda15434d518ff5712cf4d8f437eb116f3ab18dc29969f4e7b364a509445c7e"
     },
     {
       "name": "2-drawer-layer/divider_1",
       "file": "models/ams2pro/2-drawer-layer/divider_1.stl",
-      "sha256": "6218488d0e4f2607ac97ae1558866f2e4d0ca10de579647f53048ab2376e587d"
+      "sha256": "d4482449a364056e7f393e7a78fc5595e5a99b2ff2f5e4fafb3e6a74975c9a40"
     },
     {
       "name": "2-drawer-layer/front_beam_1",
@@ -247,12 +247,12 @@
     {
       "name": "2-drawer-layer/drawer_1",
       "file": "models/ams2pro/2-drawer-layer/drawer_1.stl",
-      "sha256": "e59ccce935457c45042c0e2c0c3f9b462990ad9ddd50fc01c0f1864a7440b575"
+      "sha256": "4b7f2c535172308e8f6b2c597be13b72482e8484bc1e9d0ccf27c1e4815ad190"
     },
     {
       "name": "2-drawer-layer/drawer_2",
       "file": "models/ams2pro/2-drawer-layer/drawer_2.stl",
-      "sha256": "669105c754bf9a6d4c57dba97d6d4ff1621aa9bdc0e00a76deef62e43671307b"
+      "sha256": "ba2b86ed74c846bec817722a2a57528aac703d378c9aaca107966e3daaffd560"
     },
     {
       "name": "device-top/top_1",

@@ -11,8 +11,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="65715"/>
-    <metadata key="weight" value="637.11"/>
+    <metadata key="prediction" value="64905"/>
+    <metadata key="weight" value="639.03"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -33,7 +33,7 @@
     <object identify_id="331" name="ND05b-ND05b_1" skipped="false" />
     <object identify_id="332" name="ND12-lock_left_1" skipped="false" />
     <object identify_id="333" name="ND13-lock_right_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="211.90" used_g="637.11" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="212.54" used_g="639.03" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
       <layer_filament_list filament_list="0" layer_ranges="0 746" />
@@ -46,8 +46,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="16074"/>
-    <metadata key="weight" value="149.07"/>
+    <metadata key="prediction" value="28545"/>
+    <metadata key="weight" value="271.02"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -62,10 +62,11 @@
     <object identify_id="334" name="ND06J-ND06J_1" skipped="false" />
     <object identify_id="335" name="ND08J-ND08J_1" skipped="false" />
     <object identify_id="336" name="ND01b-ND01b_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="49.58" used_g="149.07" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <object identify_id="337" name="ND11a-ND11a_1" skipped="false" />
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="90.14" used_g="271.02" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
-      <layer_filament_list filament_list="0" layer_ranges="0 306" />
+      <layer_filament_list filament_list="0" layer_ranges="0 726" />
     </layer_filament_lists>
   </plate>
   <plate>
@@ -75,8 +76,8 @@
     <metadata key="printer_model_id" value=""/>
     <metadata key="nozzle_diameters" value="0.4"/>
     <metadata key="timelapse_type" value="0"/>
-    <metadata key="prediction" value="43211"/>
-    <metadata key="weight" value="456.94"/>
+    <metadata key="prediction" value="31712"/>
+    <metadata key="weight" value="332.70"/>
     <metadata key="pause_count" value="0"/>
     <metadata key="first_layer_time" value="0.000000"/>
     <metadata key="outside" value="false"/>
@@ -88,14 +89,13 @@
     <metadata key="multi_nozzle_diameter_mode" value="0"/>
     <metadata key="filament_maps" value="1"/>
     <metadata key="limit_filament_maps" value="0"/>
-    <object identify_id="337" name="ND02b-ND02b_1" skipped="false" />
-    <object identify_id="338" name="ND11a-ND11a_1" skipped="false" />
+    <object identify_id="338" name="ND02b-ND02b_1" skipped="false" />
     <object identify_id="339" name="ND10b-ND10b_1" skipped="false" />
     <object identify_id="340" name="ND11b-ND11b_1" skipped="false" />
-    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="151.98" used_g="456.94" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
+    <filament id="1" tray_info_idx="GFG00" type="PETG" color="#00AE42" used_m="110.65" used_g="332.70" group_id="0" nozzle_diameter="0.40" volume_type="Standard" used_for_object="true" used_for_support="true" directly_used="true" total_load_time="0.00" total_unload_time="0.00"/>
     <nozzle id="0" extruder_id="1" nozzle_diameter="0.4" volume_type="Standard"/>
     <layer_filament_lists>
-      <layer_filament_list filament_list="0" layer_ranges="0 726" />
+      <layer_filament_list filament_list="0" layer_ranges="0 675" />
     </layer_filament_lists>
   </plate>
 </config>

@@ -25,6 +25,8 @@ Images show the actual base geometry. Equipment scenes use the measured STEP mod
 
 The 256 mm X2D and P2S projects use printer-specific cutting lists. Each layer has PETG Basic and PETG Matte projects. [256 mm assembly and slice results](docs/256-printing.md)
 
+**Check the print IDs first.** On H-series printers, join the front (a) and rear (b) of each plate carrier vertically. Check each ledge is flush. A J suffix marks a one-piece beam on 399 mm layers. Print NC09 and NC10 as a matching pair for the new overlapping floor. [Slice comparisons and assembly checks](docs/print-optimization.md).
+
 ## AMS 2 Pro only
 
 ![AMS 2 Pro on the compact AMS-only stack](docs/images/showcase-no-ht.png)

@@ -1,22 +1,32 @@
-"""Build the 256 mm assembly previews, per-layer lists and the nesting-seat section."""
+"""Build printer-specific assembly previews, per-layer lists and the nesting-seat section."""
 import json,sys
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src/overstack'))
-from build_print_profiles import canonical_recipes
+from build_print_profiles import canonical_recipes,recipes
 from build_variants import scene
 from stack_seat import DEPTH, PLAY
 from geometry import box,intersection,move,np,trimesh
 OUT=ROOT/'output/small-illustrations';OUT.mkdir(exist_ok=True)
 jobs=[]
 
-for key,parents in canonical_recipes():
-    if not key.startswith(('ams2pro/','ams2pro-ht/')):continue
-    folder=ROOT/'models/256'/key;rows=json.loads((folder/'parts.json').read_text())
+def guide_for(key,parents,rows,group):
+    folder=ROOT/'models'/group/key
+    folder.mkdir(parents=True,exist_ok=True)
+    if group=='h-series':
+        (folder/'parts.json').write_text(json.dumps(rows,indent=2,ensure_ascii=False)+'\n')
+    label='256 mm' if group=='256' else 'H2S / H2C / H3C'
     original={r['id']:r for r in parents};assembled={};display={}
-    guide=['# '+key+' · 256 mm','','先将同编号的前段 a 与后段 b 错开高度，对准燕尾后竖直合拢。图中前段为青色，后段为浅灰色。J 是整根横梁。','',
+    guide=['# '+key+' · '+label,'','先将同编号的前段 a 与后段 b 错开高度，对准燕尾后竖直合拢。图中前段为青色，后段为浅灰色。J 是整根横梁。','',
            'Match the number, align the front (a) and rear (b) tails, then lower one section into the other. Front sections are teal and rear sections light grey. J identifies a one-piece beam.','',
            '![拆件图 / Cut parts](preview.png)','','[装配模型 / Assembly](layer-assembly.glb)','','| 打印编号 / Print ID | 装配编号 / Assembly ID | STL |','| --- | --- | --- |']
+    if group=='h-series' and key.endswith('drawer-layer'):
+        guide[2:5]=['前后横梁 J 各为整件，平放打印。隔板的两端定位舌对准横梁槽后竖直下放。' if key.endswith('/2-drawer-layer') else '前后横梁 J 各为整件，平放打印。图中 NC09 是青色前半，NC10 是浅灰后半。','',
+                    'Print both J beams flat in one piece each. Lower the divider tabs into the beam sockets.' if key.endswith('/2-drawer-layer') else 'Print both J beams flat in one piece each. NC09 is teal and NC10 is light grey.']
+    if key.endswith('drawer-layer') and (group=='256' or key.endswith('/1-drawer-layer')):
+        names='NC09 / NC10' if key.endswith('/1-drawer-layer') else 'a / b'
+        guide[6:6]=[f'{names} · 后半放平，前半从上方落入。两侧燕尾和底板搭边同时对齐，避免水平硬推。','',
+                    'Lay the rear half flat. Lower the front vertically, aligning the wall tails and overlapping floor together.','']
     for row in rows:
         ident=row['id'];ids=row.get('parent_ids',[ident]);parent=original[ids[0]]
         off=parent.get('offset_mm',[0,0,0])
@@ -29,6 +39,10 @@ for key,parents in canonical_recipes():
         style='body'
         if 'parent_ids' in row and len(ids)==1:
             front=ident.endswith('a');dy+=-28 if front else 28;dz=9 if front else 0;style='front' if front else 'rear'
+        if key=='ams2pro/1-drawer-layer' and ident in ('NC09','NC10'):
+            dy+=-28 if ident=='NC09' else 28
+            dz=9 if ident=='NC09' else 0
+            style='front' if ident=='NC09' else 'rear'
         if key=='ams2pro-ht/06-device-top':
             if ids==['F01']:dx=-22
             if ident in ('F02','F05'):
@@ -41,7 +55,7 @@ for key,parents in canonical_recipes():
     (folder/'README.md').write_text('\n'.join(guide)+'\n')
     scene(assembled).export(folder/'layer-assembly.glb')
     assert set(trimesh.load(folder/'layer-assembly.glb').graph.nodes_geometry)==set(assembled)
-    tag=key.replace('/','-');path=OUT/(tag+'.glb');scene(display).export(path)
+    tag=('h-' if group=='h-series' else '')+key.replace('/','-');path=OUT/(tag+'.glb');scene(display).export(path)
     vertices=np.vstack([p.vertices for p in display.values()]);target=(vertices.min(axis=0)+vertices.max(axis=0))/2
     az,el=np.radians([-62,35]);forward=np.array([np.cos(el)*np.cos(az),np.cos(el)*np.sin(az),np.sin(el)])
     right=np.cross(-forward,[0,0,1]);right/=np.linalg.norm(right);up=np.cross(right,-forward)
@@ -49,6 +63,12 @@ for key,parents in canonical_recipes():
     jobs.append({'key':tag,'scene':str(path),'image':str(folder/'preview.png'),'width':1050,'height':700,
                  'split_colors':True,'camera':{'position':(target+forward*1600).tolist(),'target':target.tolist(),
                                               'up':[0,0,1],'orthographicHalfHeight':float(half)}})
+large=dict(recipes('h2s'))
+for key,parents in canonical_recipes():
+    if not key.startswith(('ams2pro/','ams2pro-ht/')):continue
+    guide_for(key,parents,json.loads((ROOT/'models/256'/key/'parts.json').read_text()),'256')
+    if large[key]!=parents:
+        guide_for(key,parents,large[key],'h-series')
 (OUT/'jobs.json').write_text(json.dumps(jobs,indent=2))
 
 # Section the production end and F02 perpendicular to the long side.

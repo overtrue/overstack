@@ -1,0 +1,152 @@
+[
+  {
+    "id": "B01",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B01-seam_1_False_layer_lock.stl",
+    "print_file": "models/common/rear-lock.stl"
+  },
+  {
+    "id": "B02",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B02-seam_1_True_layer_lock.stl",
+    "print_file": "models/common/rear-lock.stl"
+  },
+  {
+    "id": "B03a",
+    "file": "models/256/ams2pro-ht/02-eight-slot-plate-layer/B03a.stl",
+    "parent_ids": [
+      "B03"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "B03b",
+    "file": "models/256/ams2pro-ht/02-eight-slot-plate-layer/B03b.stl",
+    "parent_ids": [
+      "B03"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "B04a",
+    "file": "models/256/ams2pro-ht/02-eight-slot-plate-layer/B04a.stl",
+    "parent_ids": [
+      "B04"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "B04b",
+    "file": "models/256/ams2pro-ht/02-eight-slot-plate-layer/B04b.stl",
+    "parent_ids": [
+      "B04"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        6.123233995736766e-17,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "B05",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B05-standard_1_cassette_plates_3.stl"
+  },
+  {
+    "id": "B06",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B06-standard_1_cassette_plates_4.stl"
+  },
+  {
+    "id": "B07",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B07-standard_1_end_left_1.stl"
+  },
+  {
+    "id": "B08",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B08-standard_1_end_right_1.stl"
+  },
+  {
+    "id": "B09",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B09-standard_1_side_bin_left_1.stl"
+  },
+  {
+    "id": "B10",
+    "file": "models/ams2pro+ht/02-eight-slot-plate-layer/parts/B10-standard_1_side_bin_right_1.stl"
+  }
+]

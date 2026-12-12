@@ -25,7 +25,9 @@ H2C · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 预计 / Estimate: 7.6 h · 248.0 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 NE01, NE03, NE04 | ![Plate 1](plate_1.png) |
-| 2 | 02 NE02 | ![Plate 2](plate_2.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | NE01, NE03, NE04 | 125.2 g · 3h 49m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |
+| 2 | NE02 | 122.7 g · 3h 44m | ![Top 2](top_2.png) | ![Plate 2](plate_2.png) |

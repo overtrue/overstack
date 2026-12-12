@@ -5,26 +5,6 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 471.23,
-        "seconds": 56185.0,
-        "support_g": 60.754
-      },
-      {
-        "plate": 2,
-        "total_g": 48.87,
-        "seconds": 4495.0,
-        "support_g": 0.0
-      }
-    ],
-    "plate_count": 2,
-    "total_g": 520.1,
-    "hours": 16.856,
-    "support_g": 60.754
-  },
-  "after": {
-    "plates": [
-      {
-        "plate": 1,
         "total_g": 469.0,
         "seconds": 49816.0,
         "support_g": 38.081
@@ -41,8 +21,22 @@
     "hours": 15.086,
     "support_g": 38.081
   },
-  "before_project_sha256": "37038fc305f3e9ce0e38d17270fa332b8f5ca937d9cfc78b2c7413f0282b4b76",
-  "after_project_sha256": "ea4488a887ea154270b1d7f89c23a7a8fc1bded3c3ed771ac4ce6902c0de487a",
+  "after": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 518.3,
+        "seconds": 47356.0,
+        "support_g": 6.719
+      }
+    ],
+    "plate_count": 1,
+    "total_g": 518.3,
+    "hours": 13.154,
+    "support_g": 6.719
+  },
+  "before_project_sha256": "ea4488a887ea154270b1d7f89c23a7a8fc1bded3c3ed771ac4ce6902c0de487a",
+  "after_project_sha256": "6a7377dcbfd51288f612740b61f327549987d521e9eaa5f3d1811e8e45b223aa",
   "method": "Support and support-interface positive XY extrusion; 1.75 mm PETG at 1.25 g/cm3, excluding retraction and purge.",
-  "baseline": "Previous round-pin project, same printer and PETG Basic settings"
+  "baseline": "45-degree seat baseline at 7ae0d2e, same printer and PETG Basic filament"
 }

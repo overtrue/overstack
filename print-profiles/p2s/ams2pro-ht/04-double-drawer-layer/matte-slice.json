@@ -1,50 +1,40 @@
 {
-  "base_project_sha256": "d7c1dc84f8d49192cf173633d33fcd9394d6e44ba63a1b4dc4122611f1dc9a1e",
+  "base_project_sha256": "c2832c0a6e56e0adc428e64665dbed7edb7e6db6a474cbb33b221284a47f5458",
   "filament_preset_sha256": "cfb9fe146043a10b36a20ad472de6c2c32ba9caa62dda321faff4ae14048495c",
   "filament": "Bambu PETG Matte @BBL P2S 0.4 nozzle",
   "filament_id": "GFG03",
   "density_g_cm3": 1.37,
   "project_file": "p2s-04-petg-matte.3mf",
-  "project_sha256": "678d81c5aa4aad3a19341d7266cf9827af5b0bf467b745b8eb97f68f0fdec93c",
+  "project_sha256": "3aa619d630327cdf6fed1b7197e920dcae00af8d1711fee69b2df4fb7342a222",
   "gcode": [
     {
       "plate": 1,
-      "gcode_sha256": "92acb4ba2e530b078e89503c5a4d199a3ed5c44a30241358584556a64f345077",
-      "bounds_mm": [
-        0.7207,
-        0.70757,
-        254.97528000000003,
-        241.89241
-      ]
-    },
-    {
-      "plate": 2,
-      "gcode_sha256": "3602c33e37a879ef787f1e420a0195f3353fc52f7b2b7e4d880d45c6605efd3c",
-      "bounds_mm": [
-        0.7075800000000001,
-        0.7075800000000001,
-        254.39243000000002,
-        254.39242000000002
-      ]
-    },
-    {
-      "plate": 3,
-      "gcode_sha256": "7b79813a9693bdfd7dcdfebd2b0d13a02c05f03b63e80024e1aef6603c37fee2",
+      "gcode_sha256": "e2396cb393f39c2caf0510f435b236765bff9ea97eba9e75e55c8cac202af140",
       "bounds_mm": [
         0.70757,
         0.7075800000000001,
         254.39242000000002,
-        224.39242000000002
+        245.39242000000002
       ]
     },
     {
-      "plate": 4,
-      "gcode_sha256": "3c9181fd9b9e19e05e62908a6376d8c11c1ec09ca7573009ddfaf26385d780b5",
+      "plate": 2,
+      "gcode_sha256": "1976a1b7cadd18d5583e0f7761320047d054a7b4c2b1ff383720a6c4c5a458ff",
       "bounds_mm": [
+        0.7207100000000001,
+        0.02145,
+        254.97529000000003,
+        241.89241
+      ]
+    },
+    {
+      "plate": 3,
+      "gcode_sha256": "0721920c2084860b2e6151e9f58e558f994bf5407078c943949fa2e4fb866a79",
+      "bounds_mm": [
+        0.70757,
         0.7075800000000001,
-        0.7075800000000001,
-        190.09244,
-        30.39242
+        254.39242000000002,
+        239.59243
       ]
     }
   ],
@@ -52,33 +42,27 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 562.8,
-        "seconds": 58071.0,
-        "support_g": 8.452
+        "total_g": 561.67,
+        "seconds": 53474.0,
+        "support_g": 0.823
       },
       {
         "plate": 2,
-        "total_g": 604.63,
-        "seconds": 54997.0,
-        "support_g": 0.25
+        "total_g": 507.31,
+        "seconds": 52197.0,
+        "support_g": 2.241
       },
       {
         "plate": 3,
-        "total_g": 297.79,
-        "seconds": 28431.0,
-        "support_g": 0.251
-      },
-      {
-        "plate": 4,
-        "total_g": 17.85,
-        "seconds": 1851.0,
-        "support_g": 0.0
+        "total_g": 412.61,
+        "seconds": 37558.0,
+        "support_g": 0.169
       }
     ],
-    "plate_count": 4,
-    "total_g": 1483.07,
-    "hours": 39.819,
-    "support_g": 8.953
+    "plate_count": 3,
+    "total_g": 1481.59,
+    "hours": 39.786,
+    "support_g": 3.233
   },
   "physical_print": "not_verified"
 }

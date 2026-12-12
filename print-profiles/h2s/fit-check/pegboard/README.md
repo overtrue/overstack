@@ -23,6 +23,8 @@ H2S · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 预计 / Estimate: 0.6 h · 19.9 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 FIT01 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | FIT01 | 19.9 g · 0h 36m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

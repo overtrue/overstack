@@ -18,6 +18,21 @@ assert {key for key in expected['x2d'] if 'drawer' in key}=={
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 
+def check_plates(config,report):
+    # Studio appends an instance suffix to each imported STL name. Comparing
+    # global quantities alone misses a swap between two plates.
+    def field(node,key):
+        return next(m.get('value') for m in node.findall('metadata') if m.get('key')==key)
+    names={o.get('id'):field(o,'name').removesuffix('_1') for o in config.findall('object')}
+    assigned=[]
+    for plate,expected in zip(config.findall('plate'),report['plates'],strict=True):
+        ids=[field(obj,'object_id') for obj in plate.findall('model_instance')]
+        assert field(plate,'plater_name')==expected['name'],(report['profile'],'plate name')
+        assert sorted(names[i] for i in ids)==sorted(expected['objects']),(report['profile'],expected['name'],'wrong plate')
+        assigned.extend(ids)
+    assert sorted(assigned)==sorted(names),(report['profile'],'duplicate or missing instance')
+
+
 current_model_digest=model_source_digest()
 spare=trimesh.load_mesh(ROOT/REAR_LOCK_FILE)
 spare=move(spare,-spare.bounds.mean(axis=0))
@@ -103,8 +118,7 @@ for path in sorted((ROOT/'print-profiles').rglob('manifest.json')):
             a=embedded.vertices-embedded.bounds.mean(axis=0);b=expected_mesh.vertices-expected_mesh.bounds.mean(axis=0)
             assert cKDTree(a).query(b)[0].max()<.0002 and cKDTree(b).query(a)[0].max()<.0002,(path,name,'vertex geometry')
         assert sorted(actual)==sorted(r['id'] for r in report['parts'])
-        assigned=[next(m.get('value') for m in i.findall('metadata') if m.get('key')=='object_id') for i in config.findall('./plate/model_instance')]
-        assert sorted(assigned)==sorted(o.get('id') for o in objects),(path,'plate coverage')
+        check_plates(config,report)
     if report['status']=='sliced_not_printed':
         if target['group']=='256':
             matte=json.loads((folder/'matte-slice.json').read_text())
@@ -114,6 +128,7 @@ for path in sorted((ROOT/'print-profiles').rglob('manifest.json')):
             with zipfile.ZipFile(folder/matte['project_file']) as z,zipfile.ZipFile(project) as basic:
                 config=json.loads(z.read('Metadata/project_settings.config'))
                 assert config['filament_ids']==['GFG03'] and config['printer_model']==target['printer']
+                check_plates(ET.fromstring(z.read('Metadata/model_settings.config')),report)
                 if keys:
                     from build_matte_profiles import model_payload
                     for member in basic.namelist():

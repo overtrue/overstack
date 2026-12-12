@@ -25,6 +25,8 @@
 
 256 mm 的 X2D、P2S 已分别重拆和切片。每层有 PETG Basic 和 PETG Matte 工程，拆件编号、装配方法和实切对照见[小板打印说明](docs/256-printing.md)。
 
+**打印前认编号。** H 系列的五槽、八槽承架也按 a 前段、b 后段打印。对齐燕尾后竖直合拢，逐条检查托面齐平。399 mm 前后梁带 J 的各打一整根。单抽屉 NC09 和 NC10 新增底板搭接，须同版成对打印。详见[切片对比与试装顺序](docs/print-optimization.md)。
+
 ## 无 HT 版摆放效果
 
 ![无 HT 底座摆上 AMS 2 Pro](docs/images/showcase-no-ht.png)

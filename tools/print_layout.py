@@ -52,13 +52,20 @@ def orient_for_area(mesh,area,height,preferred_yaw=None,rotation=None):
               'required_extruder_area_mm':[x1-x0,y1-y0]}
 
 
-def top_footprints(mesh,brim):
+def top_footprints(mesh,brim,*,local_clearance=False):
     """The open frame can share its plate with the rear keys in its cutouts."""
     faces=mesh.triangles[:,:,:2]
     outline=union_all(polygons(faces[mesh.face_normals[:,2]>.001]),grid_size=.001)
     bed=outline.simplify(.04).buffer(brim+.55)
     low=(mesh.face_normals[:,2]<-.7071)&(mesh.triangles_center[:,2]>.25)
     if not low.any():return bed,bed
+    if local_clearance:
+        # A high handle needs more room for trees than a low runner. Keep
+        # the same branch allowance, applied to each face at its highest point.
+        reach=np.ceil(np.minimum(12,mesh.triangles[low,:,2].max(axis=1)*.25))
+        roofs=faces[low]
+        return bed,union_all([bed]+[union_all(polygons(roofs[reach==h]),grid_size=.001).buffer(brim+.55+h)
+                                    for h in np.unique(reach)])
     roof=union_all(polygons(faces[low]),grid_size=.001)
     clearance=min(12,mesh.triangles_center[low,2].max()*.25)
     return bed,bed.union(roof.buffer(brim+.55+clearance))
@@ -74,23 +81,28 @@ def top_bed_bounds(bed,space,target):
     return tuple(s+margin if limit else b for b,s,limit,margin in zip(bed.bounds,space.bounds,restricted,extra))
 
 
-def pack(inputs,parts,target,*,top=False,tall_first=False):
+def pack(inputs,parts,target,*,top=False,tall_first=False,large_first=False,priority=(),local_clearance=False):
     """First-fit footprints, allowing clearance for brims and support branches."""
     x0,y0,x1,y1=target['area']
     plates=[];footprints=[]
     entries=list(zip(inputs,parts))
-    if top and target['group']=='256':
+    if top and (target['group']=='256' or large_first):
         # Give broad parts a choice of plates; keys and narrow beams can use
         # their openings. Each placed pair is tested against projected contours.
-        entries.sort(key=lambda item: (-(item[1]['bounds_mm'][2]>120) if tall_first else 0,
-                                      -np.prod(item[1]['bounds_mm'][:2])))
+        def order(item):
+            part=item[1]
+            # Reserve the diagonal strips and the side pockets before
+            # placing the rectangular frames. Preserve area order within each group.
+            rank=next((i for i,name in enumerate(priority) if name in part['source']),len(priority))
+            return (not (tall_first and part['bounds_mm'][2]>120),rank,-np.prod(part['bounds_mm'][:2]))
+        entries.sort(key=order)
     for path,part in entries:
         mesh=trimesh.load_mesh(path)
         height=part['bounds_mm'][2]
         clearance=part['brim_mm']+.5
         if part['supports_required'] and height>10:clearance+=min(12,height*.25)
         if top:
-            bed,hull=top_footprints(mesh,part['brim_mm'])
+            bed,hull=top_footprints(mesh,part['brim_mm'],local_clearance=local_clearance)
         else:
             hull=MultiPoint(mesh.vertices[:,:2]).convex_hull.buffer(clearance);bed=hull
         minx,miny,maxx,maxy=top_bed_bounds(bed,hull,target) if top else bed.bounds
@@ -113,7 +125,11 @@ def pack(inputs,parts,target,*,top=False,tall_first=False):
             # Start at the corner: centering the first item can prevent a second
             # identical part from fitting even when their combined width fits.
             if not separate:
-                dx=x0-minx;dy=y0-miny
+                # Diagonal drawer halves leave a parallel strip for a whole
+                # beam on the left only when anchored at the right bed edge.
+                right=target['group']=='256' and 'drawer_half_' in part['source']
+                dx=x1-maxx if right else x0-minx
+                dy=y0-miny
                 obj.update(pos_x=[float(dx)],pos_y=[float(dy)])
                 hull=translate(hull,xoff=dx,yoff=dy)
             obj['_exclusive']=separate

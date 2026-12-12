@@ -31,8 +31,10 @@ Matte · 3 盘 / plates · 10.26 h · 316.82 g · 支撑 / support 0.99 g
 
 预计 / Estimate: 10.0 h · 289.1 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 F01b, F01a, F03, F04 | ![Plate 1](plate_1.png) |
-| 2 | 02 F02 | ![Plate 2](plate_2.png) |
-| 3 | 03 F05 | ![Plate 3](plate_3.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | F01b, F01a, F03, F04 | 128.3 g · 5h 00m | 140.6 g · 5h 05m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |
+| 2 | F02 | 79.8 g · 2h 29m | 87.5 g · 2h 34m | ![Top 2](top_2.png) | ![Plate 2](plate_2.png) |
+| 3 | F05 | 80.9 g · 2h 31m | 88.7 g · 2h 37m | ![Top 3](top_3.png) | ![Plate 3](plate_3.png) |

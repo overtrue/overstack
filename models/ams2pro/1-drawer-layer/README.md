@@ -2,7 +2,7 @@
 
 ![装配预览 / Assembly preview](preview.png)
 
-60 mm；抽屉外宽 261 mm、内宽 249 mm，2 mm 实心底。前后两半通过两侧壁的竖向燕尾拼合；平整承托后向下合拢，不能沿抽拉方向硬压。 / 60 mm; 261 mm outer / 249 mm inner drawer width and a 2 mm floor. Lower the front half onto the rear half through the vertical wall dovetails before installing the drawer.
+60 mm；抽屉外宽 261 mm、内宽 249 mm，2 mm 实心底。先放平 NC10，将 NC09 的两侧燕尾和五处底板榫对齐，竖直落在搭边上。新旧半件不能混装。 / 60 mm; 261 mm outer / 249 mm inner drawer width and a 2 mm floor. Lay NC10 flat. Lower NC09 vertically, aligning both wall tails and all five floor fingers. Keep the two halves from the same revision.
 
 ![带编号的爆炸图 / Numbered exploded view](parts-numbered.png)
 

@@ -1,33 +1,16 @@
 {
   "printer": "Bambu Lab H2C",
-  "project_sha256": "10e80edc4c1b902b240638a31197e7b3a15a846101becba8268e645024f8adc9",
-  "sliced_archive_sha256": "3c87cd71a1b9f7ac32b2b091ba34bd7c2f36a6c1e085fc0cd91f3e030cb1e162",
+  "project_sha256": "c4e5c6b9c0bd978af6d8c96a8c176a0288cd8e8d0e7ec675e68aca090341e527",
+  "sliced_archive_sha256": "9cfd554e9e00a22c2449f9fc5609cca533c4d7798591caf9dde7123071d2bda1",
   "plates": [
     {
-      "file": "Metadata/plate_2.gcode",
-      "sha256": "ca7e1b1ca54002fce4869e06524f90781912fcbf32164e6871d884bd5ea5d600",
-      "bbox_xy_mm": [
-        25.657570000000003,
-        0.6575700000000001,
-        317.04243,
-        86.34241
-      ],
-      "first_extruder": 0,
-      "printer_model": "Bambu Lab H2C",
-      "filament_type": "PETG",
-      "nozzle_diameter": "0.4,0.4",
-      "nozzle_temperature": "250",
-      "bed_temperature": "70",
-      "filament_map": "1"
-    },
-    {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "422ff07359176e8ccc4a26d3ba7a46fedbb585b8b8551386ea3db069ae19a5c3",
+      "sha256": "87c9076b0c92ff9cc6125b51643a0e4aa5407ce54103a7acbf7ca52702b86203",
       "bbox_xy_mm": [
-        36.00757,
-        7.806960000000001,
-        317.31981,
-        303.69241000000005
+        32.79158,
+        0.70757,
+        310.02208,
+        293.39242
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab H2C",

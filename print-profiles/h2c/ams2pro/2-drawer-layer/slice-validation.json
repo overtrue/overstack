@@ -1,50 +1,16 @@
 {
   "printer": "Bambu Lab H2C",
-  "project_sha256": "b9c76e869da793f93dc22e45b62b8f933036008d286e03b07179a74be27cbe26",
-  "sliced_archive_sha256": "d2d8db746263aaa0978096a9fb76e6873d0cbb9bfc87ab0499f414adb0c09282",
+  "project_sha256": "e08e108ed370a7903e73d445cb6dd55521bf3f449a795865791bb30cdc4918f9",
+  "sliced_archive_sha256": "bb76c39f51e1f290eedc76d15bab6e0284b9d291a522e0e70d8fdf7483d17c3c",
   "plates": [
     {
       "file": "Metadata/plate_2.gcode",
-      "sha256": "95f34b6376288d7a294936d60ac586498acbdc477e25a90202330c03ed73b057",
+      "sha256": "734a81b59067b083ce661964b9d45656741d32846d49122feefcf8f8007e28e9",
       "bbox_xy_mm": [
-        37.29142,
-        0.6575700000000001,
-        261.34241000000003,
-        304.84433
-      ],
-      "first_extruder": 0,
-      "printer_model": "Bambu Lab H2C",
-      "filament_type": "PETG",
-      "nozzle_diameter": "0.4,0.4",
-      "nozzle_temperature": "250",
-      "bed_temperature": "70",
-      "filament_map": "1"
-    },
-    {
-      "file": "Metadata/plate_3.gcode",
-      "sha256": "972a7b0ee24f776f82f0b2a3cdec367eb1309d57395d952721abfb752f5465ba",
-      "bbox_xy_mm": [
-        37.65758,
-        2.63736,
-        169.34242,
-        289.27197
-      ],
-      "first_extruder": 0,
-      "printer_model": "Bambu Lab H2C",
-      "filament_type": "PETG",
-      "nozzle_diameter": "0.4,0.4",
-      "nozzle_temperature": "250",
-      "bed_temperature": "70",
-      "filament_map": "1"
-    },
-    {
-      "file": "Metadata/plate_4.gcode",
-      "sha256": "dad0a049b7ce0ad5ec8ea0af4ad768d5cf988b58b5503de75be7bb4ee6b8367a",
-      "bbox_xy_mm": [
-        37.65757,
-        2.63736,
-        169.34241,
-        289.27197
+        39.15757,
+        0.02145,
+        310.84241000000003,
+        277.39241000000004
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab H2C",
@@ -56,12 +22,12 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "33f09263f7c53fc090d035a65251093c93cfd815083abc48e017b14d71fc73d2",
+      "sha256": "8cdff3d73dabdfc11dae7eb6c8280b482c937f77ef12b8a798a5e02ddeafef2a",
       "bbox_xy_mm": [
-        37.65757,
-        12.657570000000002,
-        299.71986000000004,
-        309.00742
+        30.157570000000003,
+        0.02145,
+        320.84241000000003,
+        297.0174
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab H2C",

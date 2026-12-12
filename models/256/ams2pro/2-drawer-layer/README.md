@@ -4,6 +4,10 @@
 
 Match the number, align the front (a) and rear (b) tails, then lower one section into the other. Front sections are teal and rear sections light grey. J identifies a one-piece beam.
 
+a / b · 后半放平，前半从上方落入。两侧燕尾和底板搭边同时对齐，避免水平硬推。
+
+Lay the rear half flat. Lower the front vertically, aligning the wall tails and overlapping floor together.
+
 ![拆件图 / Cut parts](preview.png)
 
 [装配模型 / Assembly](layer-assembly.glb)

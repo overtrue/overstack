@@ -4,9 +4,9 @@ A layered storage base for build plates, tools, AMS 2 Pro and AMS HT. The comple
 
 Plate ledges run to integrated rear stops. The low layer has integral front closures. Lower each layer into the 45° recessed seat and slide in two identical rear bowties. The same key fits both widths and every layer.
 
-Overall size: 495 × 287 × 246 mm. The package contains 49 numbered parts, organized by layer, with separate Chinese and English assembly guides. STL units are millimetres. The 3MF files contain assembly geometry only, not sliced printer projects.
+The 495 × 287 × 246 mm assembly has 49 reference parts. The printer projects have their own cut lists. Join the front (a) and rear (b) carriers vertically. H-series double and triple drawers print on flat floors. The 256 mm projects split these drawers. Use the model files to view assembly and the print-profiles folder to slice.
 
-This is a digital prototype. All images are CAD renders. Assembly interference, drawer travel and generic PETG/FDM checks have been performed, but physical fit, load capacity and a complete print profile remain unverified. Add actual print settings, assembly photos and device-fit results before presenting this as a tested build.
+All images are CAD renders. The digital checks cover assembly interference, drawer travel and Bambu Studio slices for five printers. Physical fit, support removal and load capacity still need testing.
 
 Suggested tags: AMS, AMS HT, storage, drawer, build plate, modular.
 

@@ -143,7 +143,7 @@
   },
   {
     "id": "ND03",
-    "source_sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e",
+    "source_sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1",
     "assembly_to_print": [
       [
         0.7071067811865476,
@@ -178,7 +178,7 @@
   },
   {
     "id": "ND04",
-    "source_sha256": "905ae193363d5632698269802682b13dae66b5dda4c47ddf658ff71fda00d9de",
+    "source_sha256": "bdda15434d518ff5712cf4d8f437eb116f3ab18dc29969f4e7b364a509445c7e",
     "assembly_to_print": [
       [
         0.7071067811865476,
@@ -213,7 +213,7 @@
   },
   {
     "id": "ND05a",
-    "source_sha256": "8b00e715d066c7c39102040005bb2f4585ca806669f2fee14dc5cdb3d7266183",
+    "source_sha256": "ee8d610c85cb70496754feabc21b496a7dc57c144c7a4ea18f91ebc99e9949f3",
     "assembly_to_print": [
       [
         1.0,
@@ -248,7 +248,7 @@
   },
   {
     "id": "ND05b",
-    "source_sha256": "9db570dba3d9950c55943fe08d7addeb9bef1e187631d03068c798484f8c9b8e",
+    "source_sha256": "69f00d17f07bfe4bfc987643d44f583a58fe5ecabe6236b6277ec80a982df34a",
     "assembly_to_print": [
       [
         1.0,
@@ -260,7 +260,7 @@
         0.0,
         6.123233995736766e-17,
         1.0,
-        -2.0000000000000164
+        -2.000000000000009
       ],
       [
         0.0,
@@ -353,7 +353,7 @@
   },
   {
     "id": "ND10a",
-    "source_sha256": "449d7ca652caa1bf854bb022596c72dc936f9af5f24eab775ae38b569134d4ff",
+    "source_sha256": "f7563b319d0ca4fbe08bb87e96283f3a5a64abddc4eb3a51b0cfcfd00a81d22a",
     "assembly_to_print": [
       [
         1.0,
@@ -371,7 +371,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -386,7 +386,7 @@
   },
   {
     "id": "ND10b",
-    "source_sha256": "4c3f4f5cb6fec48468593d94f3a7f2faf5feb731afc473b125fce6a852d42eab",
+    "source_sha256": "76ac5702f7ca1a6073f6f31b1f4ea60cf8907c8830211559a5e0e35003e3606e",
     "assembly_to_print": [
       [
         1.0,
@@ -421,7 +421,7 @@
   },
   {
     "id": "ND11a",
-    "source_sha256": "e5b04d512f91504839feb06fafd88d12d4ab95ce4699dfb8d73e9cc39b635840",
+    "source_sha256": "4fcef4d5cdb286cb215e26ea26497ff25d826467e15eb7d5a24faf3ccae0b2a2",
     "assembly_to_print": [
       [
         1.0,
@@ -439,7 +439,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -454,7 +454,7 @@
   },
   {
     "id": "ND11b",
-    "source_sha256": "01196c11c65798fe00588928eb8d95cc151653816f4331346d08d4eca5c3bd07",
+    "source_sha256": "0145ca245d842ef77a6b4f2e4cdc6c4b5248e1965c71e03ab51aff766cd0298a",
     "assembly_to_print": [
       [
         1.0,

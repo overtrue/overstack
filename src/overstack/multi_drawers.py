@@ -30,16 +30,19 @@ def orient_candidate(mesh):
 
 def drawer(x,w):
     from surfaces import solid_floor
+    # One continuous bed plane. A dropped fascia suspends the entire floor.
     floor=solid_floor(x,w)
     walls=[box(x,0,8.5,w,8,51),box(x,0,8.5,6,271,51),
-           box(x+w-6,0,8.5,6,271,51),box(x,265,8.5,w,6,51),
-           box(x,0,6.5,w,2,2.1)]
+           box(x+w-6,0,8.5,6,271,51),box(x,265,8.5,w,6,51)]
     m=union([floor,*walls])
     handle=min(70,w-30)
     m=cut(m,rounded_xz(x+(w-handle)/2,38,handle,14,4,-1,10))
+    # Leave the stop and lower running surface intact. Open the groove roof
+    # outwards at 45 degrees instead of bridging a blind 202 mm channel.
+    groove=xz_extrude(Polygon([(x-.1,10),(x+2.1,10),(x+2.1,15),(x-.1,17.2)]),2,202)
     for left in [True,False]:
         gx=x-.1 if left else x+w-2.1
-        m=cut(m,box(gx,2,10,2.2,202,5))
+        m=cut(m,groove if left else mirror_x(groove,2*x+w))
         m=cut(m,box(gx,195.65,8.4,2.2,8.35,1.7))
     assert m.is_watertight and len(m.split())==1
     return m
@@ -51,7 +54,11 @@ def divider(x):
     # Match the original groove/toe interface on both faces.
     toes=[box(x-2.15,20,10.35,2.65,4,4.3),box(x+7.5,20,10.35,2.65,4,4.3)]
     tabs=[box(x+1.3,y,2,5.4,12,4.1) for y in [8,267]]
-    m=union([wall,*shelves,*toes,*tabs])
+    # Match the tab bed plane between the beams. Two 45-degree flanks
+    # support the shelves without filling either mounting socket.
+    shoe=xz_extrude(Polygon([(x,2),(x+8,2),(x+12,6),(x+12,6.1),
+                             (x-4,6.1),(x-4,6)]),24.3,238.4)
+    m=union([wall,shoe,*shelves,*toes,*tabs])
     assert m.is_watertight and len(m.split())==1
     return m
 
@@ -66,7 +73,10 @@ def middle_side(right,width=495):
     # Preserve the original vertical dovetails and the separate outer end frames.
     old=template['cassette_drawer_1']
     side=intersection(old,box(50,-1,-1,14.5,290,62))
-    side=union([side,box(64.4,0,0,4.1,287,60),
+    # Brace the runner between the beam sockets. Leave both insertion
+    # paths clear and retain the original flat 8.5 mm bearing datum.
+    brace=xz_extrude(Polygon([(68.4,0),(69,0),(75,6),(75,6.1),(68.4,6.1)]),24.3,238.4)
+    side=union([side,brace,box(64.4,0,0,4.1,287,60),
                 box(68.4,8,6,6.6,255,2.5),box(64.4,14,8.4,4.6,16,51.6),
                 box(68,20,10.35,2.65,4,4.3)])
     for y in [-.1,266.7]:side=cut(side,box(63.2,y,2,6,20.4,4.1))

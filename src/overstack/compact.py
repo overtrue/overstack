@@ -43,21 +43,6 @@ def plate_layer(module):
     return parts
 
 
-def split_drawer(mesh):
-    # Vertical wall dovetails join two printable halves. The installed carrier
-    # supports their common 2 mm floor; remove the drawer before separating them.
-    x=mesh.bounds[0,0];w=mesh.extents[0]
-    mask=rectangle(-10,-10,410,135.5)
-    for cx in [x+3,x+w-3]:
-        mask=mask.union(Polygon([(cx-.6,135.4),(cx-1.6,137.5),(cx+1.6,137.5),(cx+.6,135.4)]))
-    parts=[intersection(mesh,extrude(mask,-20,100)),cut(mesh,extrude(mask.buffer(.3,join_style=2),-20,100))]
-    assert len(parts)==2
-    for dz in [0,.5,2,10,30,60]:assert overlap(move(parts[0],[0,0,dz]),parts[1])<.02
-    for d in [[0,-1,0],[1,0,0],[-1,0,0]]:
-        assert overlap(move(parts[0],d),parts[1])>.1,('compact drawer seam retention',d)
-    return parts
-
-
 def top_parts():
     outer=rounded_rectangle(0,0,WIDTH,287,15)
     opening=rounded_rectangle(30.5,17.5,338,254,8)

@@ -1,20 +1,32 @@
 """Package only successfully sliced projects; retain a separate blocked-status index."""
 from pathlib import Path
 import argparse,hashlib,json,subprocess,sys,zipfile,re,posixpath,xml.etree.ElementTree as ET
-from build_print_profiles import REAR_LOCK_FILE
+from build_print_profiles import REAR_LOCK_FILE,recipes
 from print_profile_targets import TARGETS
 ROOT=Path(__file__).resolve().parents[1];P=ROOT/'print-profiles'
 parser=argparse.ArgumentParser();parser.add_argument('--group',choices=['256','h-series']);group_filter=parser.parse_args().group
 printers=[key for key,t in TARGETS.items() if not group_filter or t['group']==group_filter]
 for flags in ([['--printer',key] for key in printers] if group_filter else [[]]):
  subprocess.run([sys.executable,str(ROOT/'tools/check_print_profiles.py'),*flags],check=True)
-files=[ROOT/'LICENSE',ROOT/'docs/drawer-repair.md',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/stack-seat-section.png',P/'README.md',*sorted(P.glob('**/presets/*.json')),*(ROOT/'models/fit-check').glob('*')];lines=['# 配置索引 / Profile index','','所有项目尚未实物验收，不可标记为 MakerWorld 已验证配置。 / None is physically validated.','',
+files=[ROOT/'LICENSE',ROOT/'docs/print-optimization.md',ROOT/'docs/drawer-repair.md',ROOT/'docs/ht-top-printing.md',ROOT/'docs/images/stack-seat-section.png',P/'README.md',*sorted(P.glob('**/presets/*.json')),*(ROOT/'models/fit-check').glob('*')];lines=['# 配置索引 / Profile index','','所有项目尚未实物验收，不可标记为 MakerWorld 已验证配置。 / None is physically validated.','',
  '小于 256 × 256 mm 的打印板不支持，不提供小板工程。 / Beds smaller than 256 × 256 mm are unsupported; no small-bed projects are provided.',''];records=[]
 files.append(ROOT/REAR_LOCK_FILE)
+large_files=set()
+for key,rows in recipes('h2s'):
+ folder=ROOT/'models/h-series'/key
+ if not folder.exists():continue
+ assert json.loads((folder/'parts.json').read_text())==rows,(key,'refresh H-series guide')
+ large_files.update(folder/name for name in ('README.md','parts.json','preview.png','layer-assembly.glb'))
+ large_files.update(ROOT/r.get('print_file',r['file']) for r in rows)
 small_files={ROOT/'docs/256-printing.md',ROOT/'docs/images/stack-seat-section.png'}
 small_files.update(p for p in (ROOT/'models/256').rglob('*') if p.is_file())
 for bom in (ROOT/'models/256').glob('*/*/parts.json'):
  small_files.update(ROOT/r['file'] for r in json.loads(bom.read_text()))
+def estimate(grams,seconds):
+ minutes=round(seconds/60)
+ return f'{grams:.1f} g · {minutes//60}h {minutes%60:02d}m'
+
+
 current_group=None
 paths=sorted(P.rglob('manifest.json'),key=lambda p:(['256','h-series'].index(json.loads(p.read_text()).get('bed_group','256')),str(p)))
 for p in paths:
@@ -31,6 +43,11 @@ for p in paths:
  if r['profile'] in ('fit-check/ht-top','replacement/ht-top-right'):
   readme+=['旧 F02 的 PETG Matte 实打遇到支撑难拆，层间定位脚和圆角有缝。请选择与耗材匹配的工程或预设。','',
            'The original matte PETG print had stuck supports and gaps at the stacking foot and corners. Choose the project or filament preset for your spool.','']
+ if group=='h-series' and (ROOT/'models/h-series'/r['profile']/'README.md') in large_files:
+  readme+=[f"[打印编号与装配图 / Print IDs and assembly](../../../../models/h-series/{r['profile']}/README.md)",'']
+ if r['profile'].startswith('common/pegboard-'):
+  readme+=['保持底面贴板，凹座朝上。5 mm 挂孔短跨桥接，清除尾锁槽内的支撑后再试装。','',
+           'Keep the recessed seat facing up. The 5 mm holes bridge across the short span. Clear the rear key recess before assembly.','']
  if group=='h-series' and any('end_left' in part['source'] for part in r['parts']):
   readme+=['端框底面贴板，45° 凹口朝上。 / Print the end frames on their flat bases with the recessed seats facing up.','']
  if group=='256':
@@ -39,6 +56,8 @@ for p in paths:
   files.extend([matte_project,p.parent/'matte-slice.json'])
   readme += [f"[PETG Matte · 打开工程 / Open project]({matte_project.name})", '',
              f"Matte · {matte['metrics']['plate_count']} 盘 / plates · {matte['metrics']['hours']:.2f} h · {matte['metrics']['total_g']:.2f} g · 支撑 / support {matte['metrics']['support_g']:.2f} g",'']
+  if r['profile']=='ams2pro/1-drawer-layer':
+   readme+=['NC09 与 NC10 分盘打印，须用同一版。将 NC10 放平，NC09 从上方落入。 / Use matching NC09 and NC10 from their respective plates. Lay NC10 flat and lower NC09 into it.','']
   if r['profile'].startswith(('ams2pro/','ams2pro-ht/')):
    readme+=['同编号的 a 和 b 竖直合拢。J 是整根横梁。 / Lower matching a/b sections together. J denotes a one-piece beam.','']
   if r['profile']=='fit-check/stack-seat':
@@ -55,8 +74,10 @@ for p in paths:
   readme+=['F02、F05 平放打印，竖直合拢两处 T 形榫。把整块顶件放入下层的 45° 凹口，从后方插入 F04。','',
            'Print F02 and F05 flat and lower their T-heads together. Seat the top in the recessed frame, then insert F04 from the rear.','']
  if r['status']=='sliced_not_printed':
+  estimates={}
   for plate in ET.parse(p.parent/'slice-info.xml').findall('plate'):
    m={x.get('key'):x.get('value') for x in plate.findall('metadata')};hours+=float(m['prediction'])/3600;weight+=float(m['weight'])
+   estimates[int(m['index'])]=estimate(float(m['weight']),float(m['prediction']))
   files.extend([p,p.parent/project_name,p.parent/'slice-info.xml'])
   files.extend(p.parent/f"plate_{q['number']}.png" for q in r['plates'])
   if (p.parent/'printing-checks.json').exists():files.append(p.parent/'printing-checks.json')
@@ -72,9 +93,24 @@ for p in paths:
         [('Plates','plate_count'),('Estimated hours','hours'),('PETG g','total_g'),('Support extrusion g','support_g')]],
       '', '支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.', '']
   readme += [f'[打开摆盘工程 / Open project]({project_name})','',f'预计 / Estimate: {hours:.1f} h · {weight:.1f} g PETG','',
-     '| Plate | Parts | Preview |','| --- | --- | --- |']
-  for plate in r['plates']:
-   readme.append(f"| {plate['number']} | {plate['name']} | ![Plate {plate['number']}](plate_{plate['number']}.png) |")
+     '每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.','']
+  columns=['盘 / Plate','零件 / Parts','Basic']
+  if group=='256':columns.append('Matte')
+  columns+=['俯视 / Top','立体图 / 3D']
+  readme+=['| '+' | '.join(columns)+' |','| '+' | '.join(['---']*len(columns))+' |']
+  with zipfile.ZipFile(p.parent/project_name) as project:
+   for plate in r['plates']:
+    n=plate['number']
+    top=p.parent/f'top_{n}.png'
+    top.write_bytes(project.read('Metadata/'+top.name))
+    files.append(top)
+    row=[str(n),plate['name'].partition(' ')[2],estimates[n]]
+    if group=='256':
+     mp=matte['metrics']['plates'][n-1]
+     assert mp['plate']==n
+     row.append(estimate(mp['total_g'],mp['seconds']))
+    row+=[f'![Top {n}]({top.name})',f'![Plate {n}](plate_{n}.png)']
+    readme.append('| '+' | '.join(row)+' |')
   link=f"[{r['profile']}]({relative}/README.md)"
  else:
   files.append(p);link=r['profile']
@@ -107,7 +143,7 @@ def bundle(name,selected,index=None,guide=None):
     assert target in z.namelist() or any(p.startswith(target.rstrip('/')+'/') for p in z.namelist()),(n,link)
  print(archive,hashlib.sha256(archive.read_bytes()).hexdigest())
 
-if not group_filter:bundle('overstack-print-profiles-preview.zip',set(files)|small_files)
+if not group_filter:bundle('overstack-print-profiles-preview.zip',set(files)|small_files|large_files)
 intro,*sections=('\n'.join(lines)+'\n').split('## ')
 for group,section in zip(dict.fromkeys(TARGETS[key]['group'] for key in printers),sections,strict=True):
  selected=[]
@@ -117,7 +153,7 @@ for group,section in zip(dict.fromkeys(TARGETS[key]['group'] for key in printers
    selected.append(p)
   elif TARGETS[rel[1]]['group']==group:
    selected.append(p)
- bundle('overstack-print-profiles-'+group+'.zip',set(selected)|(small_files if group=='256' else set()),intro+'## '+section)
+ bundle('overstack-print-profiles-'+group+'.zip',set(selected)|(small_files if group=='256' else large_files),intro+'## '+section)
 
 # Separate the corner trials, rail coupons and matching HT-side replacement parts.
 for slug,profile,title in [('stack-seat','fit-check/stack-seat','45° 前角凹座 / Front seat test'),

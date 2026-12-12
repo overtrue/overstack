@@ -73,7 +73,7 @@
   },
   {
     "id": "NC03",
-    "source_sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e",
+    "source_sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1",
     "assembly_to_print": [
       [
         1.0,
@@ -108,7 +108,7 @@
   },
   {
     "id": "NC04",
-    "source_sha256": "905ae193363d5632698269802682b13dae66b5dda4c47ddf658ff71fda00d9de",
+    "source_sha256": "bdda15434d518ff5712cf4d8f437eb116f3ab18dc29969f4e7b364a509445c7e",
     "assembly_to_print": [
       [
         1.0,
@@ -142,8 +142,8 @@
     ]
   },
   {
-    "id": "NC05",
-    "source_sha256": "b6972413cbbbeb14893fa4347cbe34efcfe003131206c9ddf5529f31d6d6dff1",
+    "id": "NC05J",
+    "source_sha256": "6972a3cc97060364d21328c02e0f8877bbb3769e576da43425eb67e930da02d7",
     "assembly_to_print": [
       [
         1.0,
@@ -175,80 +175,14 @@
     "warnings": []
   },
   {
-    "id": "NC06",
-    "source_sha256": "aec073b8183a372e7a3010eb85e61b8a9285eed08c5a1cc3b5e96b3b3d519269",
-    "assembly_to_print": [
-      [
-        1.0,
-        0.0,
-        0.0,
-        -199.8000030517578
-      ],
-      [
-        0.0,
-        -1.0,
-        -1.2246467991473532e-16,
-        24.0
-      ],
-      [
-        0.0,
-        1.2246467991473532e-16,
-        -1.0,
-        6.0
-      ],
-      [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "errors": [],
-    "warnings": []
-  },
-  {
-    "id": "NC07",
-    "source_sha256": "3797f8a25e099f9953c82e8a40f149e4d2475b2fa0f24e7e31ec3c74367c2eba",
+    "id": "NC07J",
+    "source_sha256": "d4da9926bf144741cdb699ae6455fa79717655de8f286afa730d9375dfea9ffe",
     "assembly_to_print": [
       [
         1.0,
         0.0,
         0.0,
         -63.5
-      ],
-      [
-        0.0,
-        -1.0,
-        -1.2246467991473532e-16,
-        287.0
-      ],
-      [
-        0.0,
-        1.2246467991473532e-16,
-        -1.0,
-        5.999999999999968
-      ],
-      [
-        0.0,
-        0.0,
-        0.0,
-        1.0
-      ]
-    ],
-    "status": "ok",
-    "errors": [],
-    "warnings": []
-  },
-  {
-    "id": "NC08",
-    "source_sha256": "a54499b1d94352a0f353d25398f08c48395267798725d2d57a8bda7b7e6ba9be",
-    "assembly_to_print": [
-      [
-        1.0,
-        0.0,
-        0.0,
-        -199.8000030517578
       ],
       [
         0.0,
@@ -275,7 +209,7 @@
   },
   {
     "id": "NC09",
-    "source_sha256": "85cce5feb25497609ccb85a70d30c1391cce8e34199ff937eabb27c3231cbf97",
+    "source_sha256": "88f4caa20640e3c265fbce29319a744fa936628be9f97e314ea6456811d3b26f",
     "assembly_to_print": [
       [
         1.0,
@@ -293,7 +227,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -308,7 +242,7 @@
   },
   {
     "id": "NC10",
-    "source_sha256": "5338c7c3b4e01c3545dbe8d218bcb57b0e2e790e2d8352abd7fb8514209b72fc",
+    "source_sha256": "dbf4c2fd7a9db79daba87a40bc0c95d5c32aa493b3a6f72aedc34d52c3ca49c1",
     "assembly_to_print": [
       [
         1.0,

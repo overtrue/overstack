@@ -20,6 +20,8 @@ Lower HT05 into HT06 for the outer rail and HT07 into HT08 for the inner rail. P
 
 预计 / Estimate: 0.7 h · 13.8 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 HT05, HT06, HT07, HT08 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | HT05, HT06, HT07, HT08 | 13.8 g · 0h 42m | 15.1 g · 0h 42m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

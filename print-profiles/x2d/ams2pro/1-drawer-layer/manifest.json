@@ -7,7 +7,7 @@
   "layer_mm": 0.2,
   "end_style": "plain",
   "studio_version": "02.09.01.70",
-  "source_commit": "8caa44d6fd6801f7233c1392d775c138cd4c1aa2",
+  "source_commit": "7ae0d2ee0c57bd966e44df2751138428a4cca2c8",
   "physical_fit": "not_verified",
   "load_test": "not_verified",
   "makerworld_ready": false,
@@ -195,7 +195,7 @@
     {
       "id": "NC03",
       "source": "models/ams2pro/1-drawer-layer/side_left.stl",
-      "sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e",
+      "sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -228,9 +228,9 @@
         208.59650045003153,
         60.0
       ],
-      "downward_area_mm2": 1990.8799201202546,
-      "bed_contact_area_mm2": 2295.999999999994,
-      "support_column_estimate_mm3": 11773.168487202753,
+      "downward_area_mm2": 2464.1710254877667,
+      "bed_contact_area_mm2": 2415.20000648498,
+      "support_column_estimate_mm3": 8544.241550390845,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -241,7 +241,7 @@
     {
       "id": "NC04",
       "source": "models/ams2pro/1-drawer-layer/side_right.stl",
-      "sha256": "905ae193363d5632698269802682b13dae66b5dda4c47ddf658ff71fda00d9de",
+      "sha256": "bdda15434d518ff5712cf4d8f437eb116f3ab18dc29969f4e7b364a509445c7e",
       "quantity": 1,
       "assembly_to_print": [
         [
@@ -274,9 +274,9 @@
         208.59650045003153,
         60.0
       ],
-      "downward_area_mm2": 1990.8796309663503,
-      "bed_contact_area_mm2": 2296.000000000001,
-      "support_column_estimate_mm3": 11773.166179845883,
+      "downward_area_mm2": 2464.1707363338596,
+      "bed_contact_area_mm2": 2415.200006484991,
+      "support_column_estimate_mm3": 8544.239243033966,
       "supports_required": true,
       "brim_mm": 3,
       "required_extruder_area_mm": [
@@ -379,14 +379,14 @@
     {
       "id": "NC09",
       "source": "models/ams2pro/1-drawer-layer/drawer_half_1.stl",
-      "sha256": "85cce5feb25497609ccb85a70d30c1391cce8e34199ff937eabb27c3231cbf97",
+      "sha256": "88f4caa20640e3c265fbce29319a744fa936628be9f97e314ea6456811d3b26f",
       "quantity": 1,
       "assembly_to_print": [
         [
           0.7071067811865476,
           -4.329780281177466e-17,
           0.7071067811865475,
-          -53.38656197958434
+          -54.80077554195743
         ],
         [
           0.7071067811865475,
@@ -398,7 +398,7 @@
           0.0,
           1.0,
           6.123233995736766e-17,
-          -3.9801020972288977e-16
+          -5.204748896376251e-16
         ],
         [
           0.0,
@@ -408,12 +408,12 @@
         ]
       ],
       "bounds_mm": [
-        222.03152929257593,
-        222.0315292925759,
-        137.5
+        220.61731573020285,
+        220.61731573020282,
+        145.5
       ],
       "downward_area_mm2": 0.0,
-      "bed_contact_area_mm2": 12867.056889319443,
+      "bed_contact_area_mm2": 12345.056889319447,
       "support_column_estimate_mm3": 0.0,
       "supports_required": false,
       "brim_mm": 3,
@@ -425,14 +425,14 @@
     {
       "id": "NC10",
       "source": "models/ams2pro/1-drawer-layer/drawer_half_2.stl",
-      "sha256": "5338c7c3b4e01c3545dbe8d218bcb57b0e2e790e2d8352abd7fb8514209b72fc",
+      "sha256": "dbf4c2fd7a9db79daba87a40bc0c95d5c32aa493b3a6f72aedc34d52c3ca49c1",
       "quantity": 1,
       "assembly_to_print": [
         [
           0.7071067811865476,
           -4.329780281177466e-17,
           -0.7071067811865475,
-          -6.717514421272197
+          -6.7175144212721944
         ],
         [
           0.7071067811865475,
@@ -580,12 +580,12 @@
   "model_source_hashes": {
     "src/overstack/__init__.py": "3082997d1be57229174d22c627cde0d5fb6b69f512c22c71591e746cd7cf9a90",
     "src/overstack/base.py": "ca14608bd80700215fafb1690433b18c8c087bed813a212f19f6c914e81e7981",
-    "src/overstack/compact.py": "c7531a4c91ebc7b89bfdf751064316eee49953e474e04fd58f1d27f78b787232",
+    "src/overstack/compact.py": "6855dbe73a6113803a7e418fc5e6df4aa485e797caa12d064b8129c5c8ecdd26",
     "src/overstack/fabrication.py": "d47e771c8c7bd5d05597b02a5ecb07702d2a37269836ce7a5a826de22b137682",
     "src/overstack/geometry.py": "aa7508b5521f4d59c292d30eac10420ce5ab49c1b316ebe2e471092ecf032acb",
     "src/overstack/ht_top.py": "3683d4efe8958abb7c646d86e7b297ff90fe2fea4f4b3e1cad3fdd6d6cd95498",
     "src/overstack/layer_locks.py": "13eb942bd275356ebff3285bcef1c8a9956d3a2ae91609236ccc06143f848498",
-    "src/overstack/multi_drawers.py": "96eea12275cdd7a593ee986a3566875c33c3f63a8538cf7dd11896324df1c1c0",
+    "src/overstack/multi_drawers.py": "b24172ae3dd1094aca5f3996db6e3162ae580a4ce055631cd23c510214a9f802",
     "src/overstack/pegboard.py": "0e8426f00fffe1d13447425ae9f1042e1ba9a864330d5e2e8ca7778a5128da40",
     "src/overstack/small_bed.py": "308754fdd61c884bb587c8589ee6dfacdf0b1b3e508c4601f091744a5064914c",
     "src/overstack/stack_seat.py": "a7a6b0267e67f809d4f9303b29e100d893fdb36efd75733d81a9459f5b74e7cc",
@@ -593,19 +593,19 @@
     "src/overstack/structure.py": "f337da75356151d47c9314a39ce1b58edc2f8488d90b1166c11b89595c2557df",
     "src/overstack/surfaces.py": "4fa162276988d324f2347494743311dafcc44636dcf1b37dd426704e55de348a",
     "tools/ht_layers.py": "1a9d9deab87b940f7d3a352e94ce5c2691c7b1ba9d64e45eb31e300681bf4b10",
-    "tools/package.py": "68864e03f1eb1eadd9da1af4533849e78547a94b08b97817b70a853cbde0c34e",
+    "tools/package.py": "06095ecfdc9dc674cd380564db94cb399b1dcd4a38d53e3febb297707abc49da",
     "tools/build.py": "f166a699f6636c560ddaacbafc6fc67838b15cc9bacd49861ad6d949a81f1773",
-    "tools/build_variants.py": "57290616e3b5894350acdd162212366274c602170ce65f1fe776ac1508a1d416",
+    "tools/build_variants.py": "824cf2ea7eded1239b95ac5faf343de9fb4aa2161872c4511ad552051eec0726",
     "tools/build_fit_checks.py": "fef703e54f2bfd04d989342a948f937be8baffff3cb82cd00f86666c13274ca9",
-    "tools/build_small_bed.py": "8c39cf04de536191b0699c77409af5cc2229127e9c29155af2e3eabdaae3fa7a"
+    "tools/build_small_bed.py": "a18945083ac9dc29cf9bc0cb5249d5c4b8194a4a25aa9d712c8e9ed5fe31b683"
   },
   "layout_source_hashes": {
-    "tools/print_layout.py": "084555f552e50dcbeffa45d956c0beee7b1b731585d518f756fe84d8377c0abe",
-    "tools/build_print_profiles.py": "544e2833ab083465acff3fd43966cf87c96f67b28e86976b119aa503d4d28456"
+    "tools/print_layout.py": "8ff3d8794ecb278bc8bf2ec714228fe44fc75d1844b604b839b7ab2e684f3288",
+    "tools/build_print_profiles.py": "21a80d25131f914d4ef1e853f0aa711bddfa92f8c6a120c6b51f35f57c266eb3"
   },
   "validation_source": {
     "file": "models/ams2pro/printing.json",
-    "sha256": "3102015664fc5c4337939de53cd8edf895768acac1567148b16a34190635c559"
+    "sha256": "5e2d8fd55738af7ce0d7dd9f5dd0e70b529870a2aa00f843b79588070d0f7b66"
   },
   "preset_hashes": {
     "printer.json": "89f2c1aff1e56fdde096ee7e98eb50462d8b42b8975c0840184990092f8b1205",
@@ -626,9 +626,10 @@
   "plates": [
     {
       "number": 1,
-      "name": "01 NC09, NC02a, NC01b, NC11, NC12",
+      "name": "01 NC10, NC05J, NC02a, NC01b, NC11, NC12",
       "objects": [
-        "NC09-drawer_half_1",
+        "NC10-drawer_half_2",
+        "NC05J-NC05J",
         "NC02a-NC02a",
         "NC01b-NC01b",
         "NC11-lock_left",
@@ -637,9 +638,10 @@
     },
     {
       "number": 2,
-      "name": "02 NC10",
+      "name": "02 NC09, NC07J",
       "objects": [
-        "NC10-drawer_half_2"
+        "NC09-drawer_half_1",
+        "NC07J-NC07J"
       ]
     },
     {
@@ -651,20 +653,11 @@
         "NC01a-NC01a",
         "NC02b-NC02b"
       ]
-    },
-    {
-      "number": 4,
-      "name": "04 NC05J, NC07J",
-      "objects": [
-        "NC05J-NC05J",
-        "NC07J-NC07J"
-      ]
     }
   ],
-  "project_sha256": "a10a1109bf2fea6ce7bd1361c53ad53484a88d8c9d85f7a9f76497064078e813",
+  "project_sha256": "f8aac84f754392086f128a522062b5b6c1c44482f6b3f5ebe98cf92c73907128",
   "slice_exit_code": 0,
   "gcode_files": [
-    "Metadata/plate_4.gcode",
     "Metadata/plate_2.gcode",
     "Metadata/plate_1.gcode",
     "Metadata/plate_3.gcode"

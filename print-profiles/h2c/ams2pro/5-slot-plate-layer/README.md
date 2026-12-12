@@ -8,6 +8,8 @@ H2C · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 尚未实物试装、测试承重或上传 MakerWorld。 / Not physically validated or published to MakerWorld.
 
+[打印编号与装配图 / Print IDs and assembly](../../../../models/h-series/ams2pro/5-slot-plate-layer/README.md)
+
 端框底面贴板，45° 凹口朝上。 / Print the end frames on their flat bases with the recessed seats facing up.
 
 每道接缝左右各用一片，所有层通用。 / Use two identical bowties per seam, one on each side. [通用尾锁 / Rear key STL](../../../../models/common/rear-lock.stl)
@@ -16,18 +18,19 @@ H2C · 0.4 mm · PETG Basic · Textured PEI · 0.20 mm
 
 | Metric | Before | After |
 | --- | ---: | ---: |
-| Plates | 2 | 2 |
-| Estimated hours | 20.575 | 18.193 |
-| PETG g | 531.04 | 528.77 |
-| Support extrusion g | 62.035 | 38.883 |
+| Plates | 2 | 1 |
+| Estimated hours | 18.193 | 16.038 |
+| PETG g | 528.77 | 529.22 |
+| Support extrusion g | 38.883 | 6.879 |
 
 支撑重量按 G-code 挤出量估算；未实物验证。 / Support mass is estimated from G-code extrusion; not physically validated.
 
 [打开摆盘工程 / Open project](h2c-04-petg.3mf)
 
-预计 / Estimate: 18.2 h · 528.8 g PETG
+预计 / Estimate: 16.0 h · 529.2 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 NA01, NA02, NA03, NA04 | ![Plate 1](plate_1.png) |
-| 2 | 02 NA05, NA06, NA07, NA08, KEY-left, KEY-right | ![Plate 2](plate_2.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | NA01, NA02, NA05J, NA07J, NA04b, NA03b, NA04a, NA03a, KEY-left, KEY-right | 529.2 g · 16h 02m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

@@ -29,6 +29,8 @@ Matte · 1 盘 / plates · 1.90 h · 51.95 g · 支撑 / support 3.63 g
 
 预计 / Estimate: 1.9 h · 47.4 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 FIT02, FIT03, FIT04, FIT05, FIT06, FIT07, FIT08, FIT09 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | FIT02, FIT03, FIT04, FIT05, FIT06, FIT07, FIT08, FIT09 | 47.4 g · 1h 52m | 52.0 g · 1h 54m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

@@ -20,6 +20,8 @@ The original matte PETG print had stuck supports and gaps at the stacking foot a
 
 预计 / Estimate: 0.9 h · 28.1 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 HT01, HT02, HT03, HT05, HT06 | ![Plate 1](plate_1.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- |
+| 1 | HT01, HT02, HT03, HT05, HT06 | 28.1 g · 0h 55m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |

@@ -11,38 +11,6 @@
       },
       {
         "plate": 2,
-        "total_g": 547.26,
-        "seconds": 55868.0,
-        "support_g": 54.101
-      },
-      {
-        "plate": 3,
-        "total_g": 276.37,
-        "seconds": 27436.0,
-        "support_g": 11.804
-      },
-      {
-        "plate": 4,
-        "total_g": 215.15,
-        "seconds": 18729.0,
-        "support_g": 6.622
-      }
-    ],
-    "plate_count": 4,
-    "total_g": 1474.47,
-    "hours": 40.606,
-    "support_g": 121.153
-  },
-  "after": {
-    "plates": [
-      {
-        "plate": 1,
-        "total_g": 435.69,
-        "seconds": 44150.0,
-        "support_g": 48.626
-      },
-      {
-        "plate": 2,
         "total_g": 536.17,
         "seconds": 51698.0,
         "support_g": 42.647
@@ -65,8 +33,34 @@
     "hours": 38.261,
     "support_g": 98.183
   },
-  "before_project_sha256": "254bab420bb339491bf5731ffc9c3752c7ac9bb24e1209283388c949795837d5",
-  "after_project_sha256": "2d15b734def0eca3a6516415621eb932e232fe87ef9f5a90fca7508e664a8986",
+  "after": {
+    "plates": [
+      {
+        "plate": 1,
+        "total_g": 611.06,
+        "seconds": 47282.0,
+        "support_g": 2.582
+      },
+      {
+        "plate": 2,
+        "total_g": 722.98,
+        "seconds": 56321.0,
+        "support_g": 3.199
+      },
+      {
+        "plate": 3,
+        "total_g": 32.87,
+        "seconds": 3036.0,
+        "support_g": 0.074
+      }
+    ],
+    "plate_count": 3,
+    "total_g": 1366.91,
+    "hours": 29.622,
+    "support_g": 5.855
+  },
+  "before_project_sha256": "2d15b734def0eca3a6516415621eb932e232fe87ef9f5a90fca7508e664a8986",
+  "after_project_sha256": "bc48be73da5cbac4799f9b605c98fba33e63a3b7acff67564c97b613dba96c9f",
   "method": "Support and support-interface positive XY extrusion; 1.75 mm PETG at 1.25 g/cm3, excluding retraction and purge.",
-  "baseline": "Previous round-pin project, same printer and PETG Basic settings"
+  "baseline": "45-degree seat baseline at 7ae0d2e, same printer and PETG Basic filament"
 }

@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ND01",
+    "name": "end_left_1",
+    "file": "models/common/end_left_60_plain.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "左端框"
+  },
+  {
+    "id": "ND02",
+    "name": "end_right_1",
+    "file": "models/common/end_right_60_plain.stl",
+    "offset_mm": [
+      -96,
+      0,
+      0
+    ],
+    "label": "右端框"
+  },
+  {
+    "id": "ND03",
+    "name": "side_left",
+    "file": "models/ams2pro/2-drawer-layer/side_left.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "左抽屉承架"
+  },
+  {
+    "id": "ND04",
+    "name": "side_right",
+    "file": "models/ams2pro/2-drawer-layer/side_right.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "右抽屉承架"
+  },
+  {
+    "id": "ND05",
+    "name": "divider_1",
+    "file": "models/ams2pro/2-drawer-layer/divider_1.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "中间隔墙"
+  },
+  {
+    "id": "ND06J",
+    "file": "models/256/ams2pro/2-drawer-layer/ND06J.stl",
+    "parent_ids": [
+      "ND06",
+      "ND07"
+    ]
+  },
+  {
+    "id": "ND08J",
+    "file": "models/256/ams2pro/2-drawer-layer/ND08J.stl",
+    "parent_ids": [
+      "ND08",
+      "ND09"
+    ]
+  },
+  {
+    "id": "ND10",
+    "name": "drawer_1",
+    "file": "models/ams2pro/2-drawer-layer/drawer_1.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "左抽屉"
+  },
+  {
+    "id": "ND11",
+    "name": "drawer_2",
+    "file": "models/ams2pro/2-drawer-layer/drawer_2.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "右抽屉"
+  },
+  {
+    "id": "ND12",
+    "name": "lock_left",
+    "file": "models/common/lock_left.stl",
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "label": "通用蝴蝶锁片",
+    "print_file": "models/common/rear-lock.stl"
+  },
+  {
+    "id": "ND13",
+    "name": "lock_right",
+    "file": "models/common/lock_right.stl",
+    "offset_mm": [
+      -96,
+      0,
+      0
+    ],
+    "label": "通用蝴蝶锁片",
+    "print_file": "models/common/rear-lock.stl"
+  }
+]

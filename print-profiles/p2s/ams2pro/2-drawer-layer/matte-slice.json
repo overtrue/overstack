@@ -1,40 +1,40 @@
 {
-  "base_project_sha256": "ccb4844394e805a250c9fb04333671e933c4005a8d8eb7095d17c81f6cdbb5cd",
+  "base_project_sha256": "02ab7daf61394fa9e7f0b5768e03c16da94971700ff1c3ae9d8399c270562779",
   "filament_preset_sha256": "cfb9fe146043a10b36a20ad472de6c2c32ba9caa62dda321faff4ae14048495c",
   "filament": "Bambu PETG Matte @BBL P2S 0.4 nozzle",
   "filament_id": "GFG03",
   "density_g_cm3": 1.37,
   "project_file": "p2s-04-petg-matte.3mf",
-  "project_sha256": "cefa868bc410d75777a0b9a731ad64b358ba62a64d6bf5e6af47549c47ea9ddc",
+  "project_sha256": "2817dbdc1728fe4e2dc59b0a936e7dbbd6bc4043879d217e9ea395b5be669d9c",
   "gcode": [
     {
       "plate": 1,
-      "gcode_sha256": "c460a958f7848f1263e6ffc21357ced8c5b1d11774746f15781633651e72dce0",
+      "gcode_sha256": "d3ed4506fdd9339e325462f5cf9111c33ebb51ce3ce29fc9f2f6216fbbd729a4",
       "bounds_mm": [
         0.7207,
-        0.70757,
+        0.02145,
         254.97528000000003,
         241.89241
       ]
     },
     {
       "plate": 2,
-      "gcode_sha256": "e0f0d539e3fd37d7641ca0ed2c68507f82e3d9ce543e66971b291c6bf03399d2",
+      "gcode_sha256": "21986566c5a93a11835b05b7c0ce9a94a4c2d81548f6524b6f569ef8554c91fc",
       "bounds_mm": [
-        0.72138,
+        0.7075800000000001,
         0.59824,
         234.39243000000002,
-        252.85463000000001
+        253.39242000000002
       ]
     },
     {
       "plate": 3,
-      "gcode_sha256": "063ab9379ead521b72c99fb942400c61667a906d818b0f1dc3fe4f4d8e257dd6",
+      "gcode_sha256": "1936597c465565feab3c05072f6a5526ecb73f3ed9b76752a34c41d8102fa4df",
       "bounds_mm": [
         0.7075800000000001,
         0.60201,
         214.39241,
-        203.39241
+        149.59243
       ]
     }
   ],
@@ -42,27 +42,27 @@
     "plates": [
       {
         "plate": 1,
-        "total_g": 698.27,
-        "seconds": 69150.0,
-        "support_g": 8.452
+        "total_g": 700.38,
+        "seconds": 68275.0,
+        "support_g": 2.733
       },
       {
         "plate": 2,
-        "total_g": 163.38,
-        "seconds": 16770.0,
+        "total_g": 297.04,
+        "seconds": 29612.0,
         "support_g": 0.367
       },
       {
         "plate": 3,
-        "total_g": 500.81,
-        "seconds": 45961.0,
+        "total_g": 364.63,
+        "seconds": 33660.0,
         "support_g": 0.169
       }
     ],
     "plate_count": 3,
-    "total_g": 1362.46,
-    "hours": 36.634,
-    "support_g": 8.988
+    "total_g": 1362.05,
+    "hours": 36.541,
+    "support_g": 3.269
   },
   "physical_print": "not_verified"
 }

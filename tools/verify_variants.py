@@ -6,6 +6,7 @@ from geometry import *
 from layer_locks import layer_lock
 from pegboard import slot_centers,yz_extrude
 from shapely.geometry import LineString
+from shapely import polygons,union_all
 
 report=json.loads((ROOT/'models/ams2pro/validation.json').read_text());layers={}
 for row in report['parts']:
@@ -22,7 +23,13 @@ for lift in [0,.5,2,10,30,60]:
     assert overlap(move(front,[0,0,lift]),rear)<.02,('single drawer vertical assembly',lift)
 for offset in [[0,-1,0],[-1,0,0],[1,0,0]]:
     assert overlap(move(front,offset),rear)>.1,('single drawer seam retention',offset)
-print('PASS: AMS-only single drawer, both 261 mm halves and their vertical dovetails')
+# Project the actual overlap, including the spaces between the five tongues.
+# A straight slot across the former 2 mm floor fails this test.
+band=box(75.5,134.5,8.49,248,13,2.02)
+sections=[intersection(part,band) for part in (front,rear)]
+cover=union_all(polygons(np.concatenate([m.triangles[m.face_normals[:,2]>.001,:,:2] for m in sections])),grid_size=.00001)
+assert rectangle(75.51,134.51,323.49,147.49).difference(cover).area<.01,'open single-drawer floor seam'
+print('PASS: 261 mm single drawer, vertical dovetails and continuous floor overlap')
 pairs=0
 for lower,(H,lp) in layers.items():
     if lower=='device-top':continue

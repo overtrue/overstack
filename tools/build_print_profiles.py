@@ -53,6 +53,27 @@ def recipes(printer=None):
     for key,rows in canonical_recipes():
         if small and key.startswith(('ams2pro/','ams2pro-ht/')):
             rows=json.loads((ROOT/'models/256'/key/'parts.json').read_text())
+        elif printer and key.endswith(('slot-plate-layer','drawer-layer')):
+            # Use the proven front/back carrier cuts on H beds too: vertical
+            # slots keep trees out of the stack. Compact beams fit in one piece.
+            cuts=json.loads((ROOT/'models/256'/key/'parts.json').read_text())
+            combined=[]
+            for row in rows:
+                name=Path(row['file']).stem
+                if key.startswith('ams2pro/') and '_beam_' in name:
+                    if name.endswith('_1'):
+                        combined.append(next(r for r in cuts if r['id']==row['id']+'J'))
+                elif 'plate_carrier_' in name or name.endswith(('cassette_plates_1','cassette_plates_2')):
+                    pair=[r for r in cuts if r.get('parent_ids')==[row['id']]]
+                    assert [r['id'] for r in pair]==[row['id']+suffix for suffix in 'ab']
+                    if key=='ams2pro-ht/01-five-slot-plate-layer':
+                        # Keep the grooves vertical. Turn the carriers into the
+                        # strip left alongside the two full-length beams.
+                        for r in pair:
+                            r['print_rotation']=(np.array([[0,-1,0],[1,0,0],[0,0,1]])@r['print_rotation']).tolist()
+                    combined.extend(pair)
+                else:combined.append(row)
+            rows=combined
         yield key,rows
     if small:
         for key in ['fit-check/stack-seat','fit-check/256-joints','common/pegboard-40','common/pegboard-60']:
@@ -60,8 +81,19 @@ def recipes(printer=None):
 
 
 def nested_layout(printer,key):
-    return key in TOP_PROFILES or TARGETS[printer]['group']=='256' and (
+    return key in TOP_PROFILES or (key=='ams2pro/device-top' and printer in ('h2s','h3c')) or key.endswith(('slot-plate-layer','drawer-layer')) or TARGETS[printer]['group']=='256' and (
         key.startswith(('ams2pro/','ams2pro-ht/','common/')) or key in ('fit-check/256-joints','fit-check/stack-seat'))
+
+
+def packing_options(printer,key):
+    first=()
+    if TARGETS[printer]['group']=='256':
+        if key=='ams2pro-ht/04-double-drawer-layer':first=('_beam_',)
+        if key=='ams2pro-ht/02-eight-slot-plate-layer':first=('cassette_plates_', 'side_bin_')
+    return dict(top=nested_layout(printer,key),local_clearance=printer=='h2c' and key=='ams2pro/2-drawer-layer',
+                tall_first=key=='ams2pro-ht/06-device-top',
+                large_first=key in ('ams2pro-ht/01-five-slot-plate-layer','ams2pro/5-slot-plate-layer','ams2pro/8-slot-plate-layer'),
+                priority=first)
 
 
 def run(args,folder,log):
@@ -73,10 +105,25 @@ def orient_for_target(mesh,source):
     # These thin drawer edges were manufacturing-checked at a 40-degree bed yaw.
     small_bed=TARGET['area'][2]-TARGET['area'][0]<=256 and TARGET['area'][3]-TARGET['area'][1]<=256
     yaw=40 if small_bed and '3drawers_drawer_' in source.stem else None
-    # Divider candidates were sliced separately: this stable 58 mm pose is
-    # faster and uses less support than broad-face printing; it avoids the
-    # support collision found with the tall end pose.
-    rotation=([1,0,0],180) if '3drawers_divider_' in source.stem else None
+    # A whole compact beam fits alongside the end frames, parallel to them.
+    if not small_bed and source.stem in ('NA05J','NA07J','NB05J','NB07J','ND06J','ND08J'):
+        yaw=90
+    if not small_bed and source.stem.startswith(('A03-','A04-')):
+        yaw=90
+    # Interleave the open sides of the two AMS-only frames on the wide beds.
+    if TARGET in (TARGETS['h2s'],TARGETS['h3c']) and source.stem in ('top_1','top_2'):
+        yaw=90
+    # On the H2C use the depth alongside the drawers. The double takes
+    # one half of each beam lengthwise, the triple fits all four that way.
+    if TARGET==TARGETS['h2c'] and '_beam_' in source.stem:
+        if '3drawers_' in source.stem or ('2drawers_' in source.stem and source.stem.endswith('_1')):
+            yaw=90
+    rotation=None
+    if 'divider_' in source.stem:
+        # The foot and both locating tabs now share one flat bed plane.
+        rotation=([1,0,0],0)
+    elif source.stem.endswith('cassette_plates_3'):
+        rotation=([1,0,0],180)  # Keep support out of the spring clearance.
     if source.parent.parent.name=='06-device-top':
         rotation=print_rotation(source.stem.partition('-')[2])
     elif TARGET['group']=='h-series' and ('end_left' in source.stem or 'end_right' in source.stem):
@@ -143,13 +190,20 @@ def build(key,rows,slice_project):
     preset=OUT/'presets';process=json.loads((preset/'process.json').read_text())
     process.update(curr_bed_type='Textured PEI Plate',wall_loops='4',sparse_infill_density='20%',sparse_infill_pattern='gyroid',
                    enable_support='1' if any(r['supports_required'] for r in report['parts']) else '0',support_type='tree(auto)',brim_type='outer_only',brim_width='3')
+    # Crown span is 5 mm. Retain tree support for the wider rear key recess.
+    pegboard={}
+    if key.startswith('common/pegboard-'):
+        pegboard=dict(bridge_no_support='1',max_bridge_length='7',support_threshold_angle='12',
+                      support_on_build_plate_only='1',support_remove_small_overhang='1')
+        process.update(pegboard)
     (work/'process.json').write_text(json.dumps(process,indent=2))
     report['preset_hashes']={p.name:digest(p) for p in preset.glob('*.json')}
     report['process_overrides']={k:process[k] for k in ['curr_bed_type','wall_loops','sparse_infill_density','sparse_infill_pattern','enable_support','support_type','brim_type','brim_width']}
-    top=nested_layout(PRINTER_KEY,key)
-    groups=pack(inputs,report['parts'],TARGET,top=top,tall_first=key=='ams2pro-ht/06-device-top')
+    report['process_overrides'].update(pegboard)
+    options=packing_options(PRINTER_KEY,key)
+    groups=pack(inputs,report['parts'],TARGET,**options)
     from check_print_layout import validate
-    validate(groups,inputs,TARGET,top=top)
+    validate(groups,inputs,TARGET,top=options['top'],local_clearance=options['local_clearance'])
     identifiers={path:r['id'] for path,r in zip(inputs,report['parts'])}
     assembly={'plates':[{'plate_name':f'{i+1:02d} '+', '.join(identifiers[o['path']] for o in group),
         'need_arrange':False,'objects':group} for i,group in enumerate(groups)]}

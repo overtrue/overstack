@@ -1,33 +1,16 @@
 {
   "printer": "Bambu Lab X2D",
-  "project_sha256": "a10a1109bf2fea6ce7bd1361c53ad53484a88d8c9d85f7a9f76497064078e813",
-  "sliced_archive_sha256": "55f5c171c128fc37052e80c6eb94aa9f9867495dd2aa0f4f3875e725b6765fac",
+  "project_sha256": "f8aac84f754392086f128a522062b5b6c1c44482f6b3f5ebe98cf92c73907128",
+  "sliced_archive_sha256": "3fa0612632796c7743ba9754c4dbbbf601b9304c2f9a6eeb917e046c94b7650f",
   "plates": [
     {
-      "file": "Metadata/plate_4.gcode",
-      "sha256": "e6db1077f08b33503fa3ca07fa24d705661761d92911c80f5273c5081dd759da",
+      "file": "Metadata/plate_2.gcode",
+      "sha256": "9e06409b817e41cc32e9761264a20050a9729ce389300d3f5fc77b481db13f95",
       "bbox_xy_mm": [
         0.72138,
-        0.7213700000000001,
-        212.85464000000002,
-        252.85463000000001
-      ],
-      "first_extruder": 0,
-      "printer_model": "Bambu Lab X2D",
-      "filament_type": "PETG",
-      "nozzle_diameter": "0.4,0.4",
-      "nozzle_temperature": "250",
-      "bed_temperature": "70",
-      "filament_map": "1"
-    },
-    {
-      "file": "Metadata/plate_2.gcode",
-      "sha256": "6c9317b387b4f097e36118846a5c9ed5971e10724398562821b28b5c39a09f76",
-      "bbox_xy_mm": [
-        0.72131,
         0.7213,
-        226.99668000000003,
-        226.99668000000003
+        255.27869,
+        244.85463000000001
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab X2D",
@@ -39,12 +22,12 @@
     },
     {
       "file": "Metadata/plate_1.gcode",
-      "sha256": "297b36f69f1fabb389d21851b6ea41f69259130c75a8c6486111594212791e18",
+      "sha256": "b6e6137645c166aa7d7584828306c438e38abf394cce2f838c916e5bf6fb42f2",
       "bbox_xy_mm": [
         0.7075800000000001,
         0.70757,
-        228.41079000000002,
-        228.41079000000002
+        255.27868,
+        250.85463000000001
       ],
       "first_extruder": 0,
       "printer_model": "Bambu Lab X2D",
@@ -56,7 +39,7 @@
     },
     {
       "file": "Metadata/plate_3.gcode",
-      "sha256": "3c75afa5dc849cef25efb8d63f130021c325ef0b65691c9fb6137249d6e92cc4",
+      "sha256": "71792274f606a58c76e317b194a18d236fc249b413bbd69f5a845ccef8bc6c14",
       "bbox_xy_mm": [
         0.7207,
         0.70757,

@@ -1,4 +1,16 @@
-# 45° 层间凹座 / Recessed stacking seat
+# 减少打印支撑 / Reducing print supports
+
+双、三抽屉采用平底和 45° 导槽，隔板新增斜撑底脚。单抽屉 NC09、NC10 需使用同一版。H 系列板架承架分成前后段，399 mm 横梁改为整件。层间凹座、尾锁、HT 顶件拼缝沿用上一版。
+
+重切 42 个工程，X2D、P2S 各 8 个 Basic 和 8 个 Matte 版本，H2S、H3C 各 9 个 Basic 版本，H2C 为 8 个 Basic 版本。合计 58 组、123 盘。其余工程沿用既有切片，按当前规则复核。详见[打印对比与试装](print-optimization.md)。实物装配和承重待验证。
+
+Drawers now have flush floors, sloped guide roofs and braced runners. Use a matched set of NC09 and NC10. H-series plate carriers print in two sections. The 399 mm beams print whole. The recessed seats, rear keys and HT rail seam remain compatible. The 42 updated projects cover 58 printer and filament combinations across 123 plates. [Slice comparisons](print-optimization.md). Physical fit and load tests are pending.
+
+83 个工程均按单色摆盘，新增每盘俯视图、耗材和时间。已核对 121 组切片共 212 盘的零件编号、首层外墙和裙边。以上包括可选层、试件和不同机型，同一套底座只需打印所选组合。 / The guides for all 83 projects now show the top view, material and duration per single-color plate. Checks covered part assignments, first-layer walls and brims on 212 plates from 121 slices. These include optional modules, test parts and alternative machines. Print only the modules for your chosen stack.
+
+## 过往改版 / Earlier revisions
+
+### 45° 层间凹座 / Recessed stacking seat
 
 399 mm 和 495 mm 的普通、洞洞板端框和设备顶件现以 45° 斜面直接堆叠。端框顶面凹深 1.4 mm，单侧水平余量 0.30 mm，平面承重。旧弧脚与圆销工程退出当前下载。HT 整套现有 49 件，四层加顶件总高 246 mm。X2D PETG Matte 前角试件为 10.05 g、32 分 35 秒，整盘零支撑。
 
@@ -7,8 +19,6 @@ Both widths use mating 45° seats instead of separate stacking pins. The layers 
 已重切 78 个受影响工程。X2D、P2S 各 18 个，分别切 PETG Basic 和 Matte。H2S、H2C、H3C 各 14 个，切 PETG Basic。按机型和耗材合计 114 组、244 盘。 / The 78 revised projects were sliced in Bambu Studio for these five printers. The material variants bring the total to 114 slices covering 244 plates. [整层切片对照 / Layer comparisons](256-printing.md)
 
 X2D 的无 HT 顶件用 PETG Matte 比圆销版多约 20 分钟。60 mm 选装洞洞板保留外侧贴板的摆向以减少孔内支撑，两块合计比圆销版多 0.68 g 支撑。
-
-## 过往改版 / Earlier revisions
 
 ### 层间销斜倒角 / Chamfered stacking pins
 

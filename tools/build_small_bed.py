@@ -11,7 +11,7 @@ from print_layout import orient_for_area
 from print_profile_targets import TARGETS
 
 DEST=ROOT/'models/256'
-X,Y=[1,0,0],[0,1,0]
+X=[1,0,0]
 
 
 def cut_family(name):
@@ -87,9 +87,8 @@ def build():
         for right,hand in enumerate(['left','right']):
             source=ROOT/'models/common'/f'end_{hand}_{h}_pegboard.stl'
             mesh=trimesh.load_mesh(source)
-            # The perforated exterior is a continuous first layer. Separate
-            # left/right transforms keep the visible face on the build plate.
-            _,pose=orient_for_area(mesh,TARGETS['x2d']['area'],256,rotation=(Y,90 if right else -90))
+            # Use the broad bottom rails. The 5 mm slot crowns bridge in XY.
+            _,pose=orient_for_area(mesh,TARGETS['x2d']['area'],256,rotation=(X,0))
             rows.append({'id':f'G{h}'+hand[:1].upper(),'file':str(source.relative_to(ROOT)),
                          'parent_ids':[source.stem],'print_rotation':np.array(pose['assembly_to_print'])[:3,:3].tolist()})
         write(folder,rows)

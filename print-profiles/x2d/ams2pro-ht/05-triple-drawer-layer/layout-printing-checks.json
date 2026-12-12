@@ -1,7 +1,7 @@
 [
   {
     "id": "E01a",
-    "source_sha256": "5636a07d2a9dae72e4b4ed065cc97fb4c4b0d209b5eb234aa697a95df8b62ed7",
+    "source_sha256": "8e55ed7091dfdb433479ea138719cd4c8cd588441fd4b8917ea5c1e6b8fd338f",
     "assembly_to_print": [
       [
         1.0,
@@ -36,7 +36,7 @@
   },
   {
     "id": "E01b",
-    "source_sha256": "3e685462f0d9915258fa90ff35ba4f499dbf7f6062de33072a4941f502f537bb",
+    "source_sha256": "b1d619b4a232210b6e45c3819646b59ab01f60a17e8c4f760591b7d7023757a8",
     "assembly_to_print": [
       [
         1.0,
@@ -48,7 +48,7 @@
         0.0,
         6.123233995736766e-17,
         1.0,
-        -2.0000000000000164
+        -2.000000000000009
       ],
       [
         0.0,
@@ -71,7 +71,7 @@
   },
   {
     "id": "E02a",
-    "source_sha256": "372e8f0c3a8bb8c994924c9e4b0cb873657a1fd5c3acac232ab0c05163e50ddd",
+    "source_sha256": "77fc8e7918eacc5ed5a587b29bc19c654ba6bbc9ccd84546aac75ff1dfbcafaf",
     "assembly_to_print": [
       [
         1.0,
@@ -106,7 +106,7 @@
   },
   {
     "id": "E02b",
-    "source_sha256": "425eb44dbf9457c7a56de2fad8545b7ee3c0ba44c7b5502073ffa2417a3679a5",
+    "source_sha256": "724d7194fac065c734828140b20a0acf2c860968303a7da1fb3e33d7e91a0e48",
     "assembly_to_print": [
       [
         1.0,
@@ -118,7 +118,7 @@
         0.0,
         6.123233995736766e-17,
         1.0,
-        -2.0000000000000164
+        -2.000000000000009
       ],
       [
         0.0,
@@ -141,7 +141,7 @@
   },
   {
     "id": "E03a",
-    "source_sha256": "4c5e7dbe208b6773871811a5321678b9985d7ecd42fd3b5113a34404acb18310",
+    "source_sha256": "21b442a971afb16fbfaa7be63fdfa93c490289e666199096098d73d8551a022e",
     "assembly_to_print": [
       [
         1.0,
@@ -159,7 +159,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -174,7 +174,7 @@
   },
   {
     "id": "E03b",
-    "source_sha256": "2a66b394054b375392003e72e4579fe17ca6c6a567be342dd5d7dfa859318ca6",
+    "source_sha256": "cdb659f8980e02720a6c2865aa8f6adc55779ab68bc6f0092427b5cae5dbca7a",
     "assembly_to_print": [
       [
         1.0,
@@ -209,7 +209,7 @@
   },
   {
     "id": "E04a",
-    "source_sha256": "85fe58a3db8143c0130d55695f2661efdd3d29e526f9aa306812e19daad49901",
+    "source_sha256": "e6e3130f5698eed811f4a1973e4802f017707bc770f17d79b36afe19fc49700d",
     "assembly_to_print": [
       [
         1.0,
@@ -227,7 +227,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -242,7 +242,7 @@
   },
   {
     "id": "E04b",
-    "source_sha256": "1a8577e749bfeb24b2adb0bc4637a917b63783b3ae085385001fad312bf51304",
+    "source_sha256": "78cae9c48a0738c292e2ba1246bba7910126ecac424ed57815e5ba1bd9e595dd",
     "assembly_to_print": [
       [
         1.0,
@@ -277,7 +277,7 @@
   },
   {
     "id": "E05a",
-    "source_sha256": "78320ab54620f8308682a432b5c02568d2e21a58b69cf76aa02264c52b8dd6e4",
+    "source_sha256": "cf50544e7b42b16b3e130965d49ba7885b34cb14f49ab4280700c2b43ccb117e",
     "assembly_to_print": [
       [
         1.0,
@@ -295,7 +295,7 @@
         0.0,
         1.0,
         6.123233995736766e-17,
-        -3.9801020972288977e-16
+        -5.204748896376251e-16
       ],
       [
         0.0,
@@ -310,7 +310,7 @@
   },
   {
     "id": "E05b",
-    "source_sha256": "144bf17e5107f21faeb3b28323e57470163d1fe9517810438e462de53f3ddb1d",
+    "source_sha256": "860821a4882761ee4366c37a98a66cf6c7b3d81d7394d0f36c25b6998f73fa9e",
     "assembly_to_print": [
       [
         1.0,
@@ -693,7 +693,7 @@
   },
   {
     "id": "E14",
-    "source_sha256": "b8a8e78b0c06ec624c360181b30704719ec69bf238520b18eaf29efaa3e4874e",
+    "source_sha256": "2daa35a4b0a018b3918fad29dcec57df4fb53c0595145f71947e1f22425f20b1",
     "assembly_to_print": [
       [
         0.7071067811865476,
@@ -728,7 +728,7 @@
   },
   {
     "id": "E15",
-    "source_sha256": "bcc1e988e4086c84919424ba4853b073b163e7974092f38cbd4aa86cb53218fc",
+    "source_sha256": "afbe9847cfbbfe54db2e84f6a149ec743102ad6617c93edcb6308cda1f08163f",
     "assembly_to_print": [
       [
         0.7071067811865476,

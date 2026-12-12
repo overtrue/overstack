@@ -31,7 +31,9 @@ Matte · 2 盘 / plates · 16.77 h · 572.96 g · 支撑 / support 7.43 g
 
 预计 / Estimate: 16.1 h · 522.8 g PETG
 
-| Plate | Parts | Preview |
-| --- | --- | --- |
-| 1 | 01 NA05J, NA07J, NA01a, NA01b, NA04b, NA03b, NA04a, NA03a, KEY-left, KEY-right | ![Plate 1](plate_1.png) |
-| 2 | 02 NA02a, NA02b | ![Plate 2](plate_2.png) |
+每盘使用一种颜色。按编号核对俯视图，保留原有摆放方向。 / One color per plate. Check the part IDs against the top view and keep the saved orientation.
+
+| 盘 / Plate | 零件 / Parts | Basic | Matte | 俯视 / Top | 立体图 / 3D |
+| --- | --- | --- | --- | --- | --- |
+| 1 | NA05J, NA07J, NA01a, NA01b, NA04b, NA03b, NA04a, NA03a, KEY-left, KEY-right | 381.5 g · 11h 51m | 418.1 g · 12h 19m | ![Top 1](top_1.png) | ![Plate 1](plate_1.png) |
+| 2 | NA02a, NA02b | 141.3 g · 4h 16m | 154.8 g · 4h 27m | ![Top 2](top_2.png) | ![Plate 2](plate_2.png) |

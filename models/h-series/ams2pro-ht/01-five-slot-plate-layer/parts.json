@@ -1,0 +1,144 @@
+[
+  {
+    "id": "A01a",
+    "file": "models/256/ams2pro-ht/01-five-slot-plate-layer/A01a.stl",
+    "parent_ids": [
+      "A01"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        0.0,
+        -6.123233995736766e-17,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "A01b",
+    "file": "models/256/ams2pro-ht/01-five-slot-plate-layer/A01b.stl",
+    "parent_ids": [
+      "A01"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        0.0,
+        -6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "A02a",
+    "file": "models/256/ams2pro-ht/01-five-slot-plate-layer/A02a.stl",
+    "parent_ids": [
+      "A02"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        0.0,
+        -6.123233995736766e-17,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "A02b",
+    "file": "models/256/ams2pro-ht/01-five-slot-plate-layer/A02b.stl",
+    "parent_ids": [
+      "A02"
+    ],
+    "offset_mm": [
+      0,
+      0,
+      0
+    ],
+    "print_rotation": [
+      [
+        0.0,
+        -6.123233995736766e-17,
+        -1.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        6.123233995736766e-17
+      ]
+    ]
+  },
+  {
+    "id": "A03",
+    "file": "models/ams2pro+ht/01-five-slot-plate-layer/parts/A03-low_0_cassette_plates_3.stl"
+  },
+  {
+    "id": "A04",
+    "file": "models/ams2pro+ht/01-five-slot-plate-layer/parts/A04-low_0_cassette_plates_4.stl"
+  },
+  {
+    "id": "A05",
+    "file": "models/ams2pro+ht/01-five-slot-plate-layer/parts/A05-low_0_end_left_1.stl"
+  },
+  {
+    "id": "A06",
+    "file": "models/ams2pro+ht/01-five-slot-plate-layer/parts/A06-low_0_end_right_1.stl"
+  },
+  {
+    "id": "KEY-left",
+    "file": "models/common/lock_left.stl",
+    "print_file": "models/common/rear-lock.stl"
+  },
+  {
+    "id": "KEY-right",
+    "file": "models/common/lock_right.stl",
+    "print_file": "models/common/rear-lock.stl"
+  }
+]

@@ -1,5 +1,5 @@
-"""Test the shipped 256 mm parts in assembly coordinates, including the seating surfaces."""
-import json,sys
+"""Test both production cutting lists in assembly coordinates, including the seating surfaces."""
+import sys
 from itertools import product
 from pathlib import Path
 from shapely import polygons,union_all,box as window
@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT/'src/oversta
 from geometry import box,cut,extrude,intersection,mirror_x,move,np,overlap,trimesh,union
 from stack_seat import DEPTH, RIM, PLAY
 from shapely.geometry import LineString, MultiLineString
-from build_print_profiles import canonical_recipes
+from build_print_profiles import canonical_recipes,recipes
 
 
 def mesh(row):return trimesh.load_mesh(ROOT/row['file'])
@@ -22,11 +22,12 @@ def projection(p):
     return union_all(polygons(triangles),grid_size=.00001)
 
 
-def check_layers():
+def check_layers(printer):
+    profiles=dict(recipes(printer))
     total=0
     for key,parents in canonical_recipes():
         if not key.startswith(('ams2pro/','ams2pro-ht/')):continue
-        rows=json.loads((ROOT/'models/256'/key/'parts.json').read_text())
+        rows=profiles[key]
         original={r['id']:r for r in parents};pieces={}
         assert {i for row in rows for i in row.get('parent_ids',[row['id']])}==set(original),(key,'coverage')
         for row in rows:
@@ -140,4 +141,6 @@ def check_seats():
 
 
 if __name__=='__main__':
-    pairs=check_layers();check_seats();print('PASS:',pairs,'assembled part pairs')
+    for printer in ('x2d','h2s'):
+        print('PASS:',printer,check_layers(printer),'assembled part pairs')
+    check_seats()
